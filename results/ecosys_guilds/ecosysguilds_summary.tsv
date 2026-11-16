@@ -35,17 +35,3 @@ A5_hydrogenotrophic_methanogens	variant	A5	H2-trophic methanogens	7	0.11	7	0.05
 heterotrophy_core	component			2121	34.12	4275	33.14
 heterotrophy_weak	component			4060	65.32	8420	65.28
 terminal_oxidase	component			3279	52.75	7082	54.91
-ETC	previous			6056	97.43	12626	97.89
-acetoclastic_methanogenesis	previous			9	0.14	15	0.12
-aerobic_diazotroph	previous			122	1.96	236	1.83
-ammonia_oxidation	previous			260	4.18	539	4.18
-anaerobic_diazotroph	previous			1	0.02	1	0.01
-denitrification	previous			1833	29.49	4396	34.08
-fermentation	previous			1034	16.63	2242	17.38
-heterotroph	previous			4534	72.94	9303	72.13
-heterotroph_withETC	previous			4524	72.78	9283	71.97
-hydrogenotrophic_methanogenesis	previous			9	0.14	15	0.12
-methane_oxidation	previous			61	0.98	128	0.99
-nitrite_oxidation	previous			372	5.98	961	7.45
-nitrogenfixation	previous			123	1.98	237	1.84
-noETC	previous			160	2.57	272	2.11

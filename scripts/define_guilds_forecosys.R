@@ -780,7 +780,14 @@ out = g %>%
   dplyr::left_join(g %>% dplyr::select(id, dplyr::all_of(select_traits), dplyr::all_of(rule_cols), dplyr::all_of(gene_cols)), by = "id") %>%
   dplyr::rename(genome = id)
 stopifnot(nrow(out) == 12898, !anyNA(out[c(guild_cols, hcore_cols)]))
-write.table(out, file.path(out_dir, "genome2ecosysguilds.tsv"), sep = "\t", quote = FALSE, row.names = FALSE, na = "")
+# the previous calls of section 3 (ETC, heterotroph, ..., hydrogenotrophic_methanogenesis) are used inside this script
+# (comparisons, summary) but are not written to genome2ecosysguilds.tsv
+previous_cols = c("ETC", "heterotroph", "fermentation", "denitrification", "ammonia_oxidation", "nitrite_oxidation",
+                  "nitrogenfixation", "aerobic_diazotroph", "anaerobic_diazotroph", "methane_oxidation",
+                  "acetoclastic_methanogenesis", "hydrogenotrophic_methanogenesis", "noETC", "heterotroph_withETC")
+stopifnot(all(previous_cols %in% colnames(out)))
+write.table(out %>% dplyr::select(-dplyr::all_of(previous_cols)), file.path(out_dir, "genome2ecosysguilds.tsv"),
+            sep = "\t", quote = FALSE, row.names = FALSE, na = "")
 
 ########################
 # 6. summary: genomes per guild
@@ -788,27 +795,24 @@ write.table(out, file.path(out_dir, "genome2ecosysguilds.tsv"), sep = "\t", quot
 #      role   = "final"     the ECOSYS guild column (H1, H2, H4-H7, A1-A3, A5; follows the switches above)
 #               "variant"   an alternative definition written for comparison (see each section's switches)
 #               "component" an intermediate call used to build the guilds (heterotrophy_core, terminal_oxidase, ...)
-#               "previous"  the earlier calls of section 3 (archived script; Li et al. 2025 style)
-#      ecosys_guild = the ECOSYS guild a column belongs to (from the column name), NA for previous/component calls
+#      ecosys_guild = the ECOSYS guild a column belongs to (from the column name), NA for component calls
+#    The previous calls of section 3 are not included (as in genome2ecosysguilds.tsv).
 #    Counts are given for the 6,216 dRep winners (the evaluation set) and for all 12,898 genomes.
 ########################
 final_cols = c("H1", "H2", "H4", "H5", "H6", "H7", "A1", "A2", "A3", "A5")
-previous_cols = c("ETC", "heterotroph", "fermentation", "denitrification", "ammonia_oxidation", "nitrite_oxidation",
-                  "nitrogenfixation", "aerobic_diazotroph", "anaerobic_diazotroph", "methane_oxidation",
-                  "acetoclastic_methanogenesis", "hydrogenotrophic_methanogenesis", "noETC", "heterotroph_withETC")
 component_cols = c("heterotrophy_core", "heterotrophy_weak", "terminal_oxidase")
 stopifnot(all(c(final_cols, previous_cols, component_cols) %in% guild_cols))
-role_of = function(x) ifelse(x %in% final_cols, "final", ifelse(x %in% previous_cols, "previous",
-                        ifelse(x %in% component_cols, "component", "variant")))
+summary_cols = setdiff(guild_cols, previous_cols)
+role_of = function(x) ifelse(x %in% final_cols, "final", ifelse(x %in% component_cols, "component", "variant"))
 guild_of = function(x) { m = regmatches(x, regexpr("^[HA][0-9]", x)); out = rep(NA_character_, length(x)); out[grepl("^[HA][0-9]", x)] = m; out }
 win_out = out %>% dplyr::filter(drep_winner)
-summary_tbl = tibble::tibble(guild = guild_cols, role = role_of(guild_cols), ecosys_guild = guild_of(guild_cols)) %>%
+summary_tbl = tibble::tibble(guild = summary_cols, role = role_of(summary_cols), ecosys_guild = guild_of(summary_cols)) %>%
   dplyr::left_join(ecosys_guild_key %>% dplyr::select(guild_id, ecosys_name), by = c("ecosys_guild" = "guild_id")) %>%
   dplyr::mutate(winners_n = sapply(guild, function(x) sum(win_out[[x]])),
                 winners_pct = round(100 * winners_n / nrow(win_out), 2),
                 all_n = sapply(guild, function(x) sum(out[[x]])),
                 all_pct = round(100 * all_n / nrow(out), 2),
-                role = factor(role, levels = c("final", "variant", "component", "previous"))) %>%
+                role = factor(role, levels = c("final", "variant", "component"))) %>%
   dplyr::arrange(role, match(ecosys_guild, final_cols), dplyr::desc(guild %in% final_cols), guild) %>%
   dplyr::mutate(role = as.character(role))
 write.table(summary_tbl, file.path(out_dir, "ecosysguilds_summary.tsv"), sep = "\t", quote = FALSE, row.names = FALSE, na = "")

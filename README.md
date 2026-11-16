@@ -257,18 +257,18 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   `a2_putative`, `a3_rule`, `a5_rule`. Every alternative is also written as its own column.
 - **Section order:** 3 previous calls; 3b–3d heterotrophy core, H1, H2; 4a–4c A1–A3 (before H4–H7, whose
   not-autotroph exclusion uses them); 5a–5f H4, H5, H6, H7, exclusivity options, A5; 6 summary.
-- **Previous calls** (section 3; archived NEON-only rules, Li et al. 2025 style) are still written for comparison:
+- **Previous calls** (section 3; archived NEON-only rules, Li et al. 2025 style) are still computed inside the script for comparison, but not written to the outputs:
   ETC, heterotroph, fermentation, denitrification, ammonia/nitrite/methane oxidation, nitrogen fixation,
   aerobic/anaerobic diazotroph, acetoclastic/hydrogenotrophic methanogenesis. Main problems they had: "ETC" = any of
   complexes I–IV (98% of genomes), `nxr` hits in 86 families for nitrite oxidation, Actinomycetota copper
   monooxygenases without methanol dehydrogenase as methane oxidizers, ANME and *Methanothrix* as hydrogenotrophic
   methanogens.
 - Outputs (`results/ecosys_guilds/`):
-  - `genome2ecosysguilds.tsv`: 12,898 genomes × 428 columns: taxonomy, CheckM completeness/contamination
+  - `genome2ecosysguilds.tsv`: 12,898 genomes × 414 columns: taxonomy, CheckM completeness/contamination
     and pass flags, dRep-winner flag, genome length, min. generation time, optimum temperature, guild calls
-    (final, variants, components with prefixes such as `ferm:`, `tox:`, `nfix:`, `a1:`–`a5:`, and previous calls),
-    and the traits, rules (`rule:` prefix) and genes (`gene:` prefix) behind them.
-  - `ecosysguilds_summary.tsv`: one row per guild column, with `role` (final / variant / component / previous),
+    (final, variants, components with prefixes such as `ferm:`, `tox:`, `nfix:`, `a1:`–`a5:`), and the traits,
+    rules (`rule:` prefix) and genes (`gene:` prefix) behind them. The previous calls are not written to the outputs.
+  - `ecosysguilds_summary.tsv`: one row per guild column, with `role` (final / variant / component),
     the ECOSYS guild and name, and counts for the dRep winners and all genomes.
   - `ecosys_guild_key.tsv`: ECOSYS guild ↔ `nitro.f` lines ↔ Li et al. group ↔ output column.
   - `heterotrophy_core_vs_LiEtAl.tsv`, `heterotrophy_core_sensitivity_winners.tsv`: heterotrophy core checks.
