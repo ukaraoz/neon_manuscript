@@ -33,7 +33,7 @@ min_trait_genomes = min_bicluster_genomes   # traits present in fewer genomes ar
 # ecologically key traits kept regardless of prevalence (unless constant or duplicate)
 keep_always = c(
   "Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:aerobic methane oxidation pathway",
-  "Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:anaerobic methane oxidation pathway",
+  "Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:soluble methane monooxygenase (sMMO)",  # formerly mislabelled "anaerobic methane oxidation pathway"
   "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:hydrogenotrophic methanogenesis",
   "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:acetoclastic methanogenesis",
   "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:methylotrophic methanogenesis:from trimethylamine",

@@ -8,5 +8,5 @@ H6	heterotroph	0-4	6	aerobic N2 fixers	L698; L2111	aerobic diazotroph	H6
 H7	heterotroph	0-4	7	anaerobic (acetogenic) N2 fixers	L782; L2111	anaerobic diazotroph	H7
 A1	autotroph	5	1	NH4 oxidizers	L909-916; L1635	ammonia oxidation	A1
 A2	autotroph	5	2	NO2 oxidizers	L909-910; L1015	nitrite oxidation	A2
-A3	autotroph	5	3	CH4 oxidizers	L909-910; L1126	methane oxidation	
-A5	autotroph	5	5	H2-trophic methanogens	L909-910; L1093	hydrogenotrophic methanogenesis	
+A3	autotroph	5	3	CH4 oxidizers	L909-910; L1126	methane oxidation	A3
+A5	autotroph	5	5	H2-trophic methanogens	L909-910; L1093	hydrogenotrophic methanogenesis	A5

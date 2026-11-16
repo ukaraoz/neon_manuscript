@@ -129,7 +129,12 @@ bins2traits_final_temp = bins2traitshmm_megamatrix %>%
   # rename pmo as aerobic methane oxidation pathway
   dplyr::rename(`Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:aerobic methane oxidation pathway` = 
     `Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:methane oxidation pathway`) %>%
-  dplyr::mutate(`Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:anaerobic methane oxidation pathway` = 
+  # soluble methane monooxygenase (sMMO, mmoXYZCD). This column was previously named "anaerobic methane oxidation
+  # pathway", which was wrong: sMMO is an AEROBIC (O2-dependent) enzyme, like pMMO. Anaerobic methane oxidation
+  # (ANME reverse methanogenesis via mcr; NC10 intra-aerobic) is not captured by these genes. Renamed 2026-11-15.
+  # Note: mmoX-like hits also come from related soluble di-iron monooxygenases that act on other substrates, so this
+  # column alone does not indicate methanotrophy (in dRep winners it hits Methylophilaceae, Rhodocyclaceae, ...).
+  dplyr::mutate(`Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:soluble methane monooxygenase (sMMO)` =
                                        case_when(((`mmoX` == 1) |
                                                   (`mmoY` == 1) |
                                                   (`mmoZ` == 1) |

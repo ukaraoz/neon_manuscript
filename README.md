@@ -153,6 +153,11 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   - Column 190 has a duplicated prefix: `Resource Use:Amino acid utilization:Resource Use:Amino acid utilization:Ornithine/...`.
   - Several stress traits share names that differ only by parent category.
   - The genomes are **not dereplicated** (see above).
+  - The methanotrophy column built from sMMO genes (`mmoXYZCD`) was mislabelled "anaerobic methane oxidation pathway".
+    It was renamed "soluble methane monooxygenase (sMMO)" on 2026-11-15 (sMMO is aerobic), in
+    `prepare_analysis_inputs_traits.R`, `bins_biclustering.R` and the headers of `bins2traits_final.txt`/`.xls`,
+    `bins2traits_final_temp.xls` and `bins2traits_final_wcoverage.txt`. A real anaerobic methane oxidation trait
+    (ANME reverse methanogenesis; NC10 with an NO-dismutase HMM) is still to be built.
 - **Companions:**
   - `bins2traits_final.xls`: the same table.
   - `bins2traits_final_temp.xls`: all columns before selection.
@@ -230,20 +235,44 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   - Supplement to the preprint: https://bg.copernicus.org/preprints/bg-2020-177/bg-2020-177-supplement.pdf
   - Supplement to the final article: https://bg.copernicus.org/articles/17/5849/2020/bg-17-5849-2020-supplement.pdf
 - `scripts/define_guilds_forecosys.R` assigns each of the 12,898 pooled genomes to ECOSYS functional guilds
-  (0/1 calls; nothing filtered). It reuses the guild rules of the earlier NEON-only version
-  (`scripts/archive/define_guilds_forecosys.R`) with the current trait names in `bins2traits_final.txt`
-  (updated denitrification steps, curated aerobic methane oxidation, calcium/lanthanide methanol oxidation).
-  Trait/rule/gene groups come from `select_traitsrulesgenes()` in `../../misc.R`.
-- Guilds: ETC, heterotroph, heterotroph with ETC, fermentation, denitrification, ammonia oxidation,
-  nitrite oxidation, nitrogen fixation, aerobic/anaerobic diazotroph, methane oxidation,
-  acetoclastic and hydrogenotrophic methanogenesis (pathway trait + `mcrA/B/G`), no ETC.
+  (0/1 calls; nothing filtered). Rules were evaluated on the 6,216 dRep winners. Each guild section documents the
+  ECOSYS basis (`nitro.f` lines), the genome rule, the counts behind it and its switches. Fungi (H3) are not called.
+
+  | guild | ECOSYS population | default rule | winners |
+  |---|---|---|---|
+  | H1 | obligate aerobes | heterotrophy core (sugar/acid catabolism) & complete terminal oxidase (heme-Cu or *bd*) | 1,414 |
+  | H2 | facultative anaerobes | H1 & ≥ 1 complete denitrification step | 379 |
+  | H4 | acetogenic fermenters | (PFOR ∣ PFL) & (`ackA` ∣ `acdA`) & no heme-Cu oxidase & not autotroph (no `aclAB`; not A1–A3) | 404 |
+  | H5 | acetotrophic methanogens | `mcrABG` & CODH/ACS & `mtr` & family Methanotrichaceae/Methanosarcinaceae | 1 |
+  | H6 | aerobic N₂ fixers | `nifH` & (`nifD` ∣ `nifK`) & H1 & not autotroph | 13 |
+  | H7 | anaerobic N₂ fixers | `nifH` & (`nifD` ∣ `nifK`) & H4 | 17 |
+  | A1 | NH₄⁺ oxidizers | curated amo call (`bin2amopmo.txt`): AOA + comammox | 260 |
+  | A2 | NO₂⁻ oxidizers | `nxrA` ∣ `nxrB` & family Nitrospiraceae & not comammox | 31 |
+  | A3 | CH₄ oxidizers | curated pmo call & methanol dehydrogenase (`mxa` ∣ `xoxF`) | 24 |
+  | A5 | H₂-trophic methanogens | methanogen genes & hydrogenotrophic methanogen family | 7 |
+
+- **Switches** (top of each section; defaults keep overlap between guilds): `h2_nitrate`, `h4_products`,
+  `h4_require_h2`, `h5_taxonomy`, `h6_nitrogenase`, `h7_require_acetate`, `oxidase_exclusive` and `h1_exclusive`
+  (exclusivity between H1/H4 and H6/H7, and of H1 vs H2/H6/H7), `a1_taxonomy_rescue`, `comammox_guild`,
+  `a2_putative`, `a3_rule`, `a5_rule`. Every alternative is also written as its own column.
+- **Section order:** 3 previous calls; 3b–3d heterotrophy core, H1, H2; 4a–4c A1–A3 (before H4–H7, whose
+  not-autotroph exclusion uses them); 5a–5f H4, H5, H6, H7, exclusivity options, A5; 6 summary.
+- **Previous calls** (section 3; archived NEON-only rules, Li et al. 2025 style) are still written for comparison:
+  ETC, heterotroph, fermentation, denitrification, ammonia/nitrite/methane oxidation, nitrogen fixation,
+  aerobic/anaerobic diazotroph, acetoclastic/hydrogenotrophic methanogenesis. Main problems they had: "ETC" = any of
+  complexes I–IV (98% of genomes), `nxr` hits in 86 families for nitrite oxidation, Actinomycetota copper
+  monooxygenases without methanol dehydrogenase as methane oxidizers, ANME and *Methanothrix* as hydrogenotrophic
+  methanogens.
 - Outputs (`results/ecosys_guilds/`):
-  - `genome2ecosysguilds.tsv`: 12,898 genomes × 325 columns: taxonomy, CheckM completeness/contamination
-    and pass flags, dRep-winner flag, genome length, min. generation time, optimum temperature, guild calls,
+  - `genome2ecosysguilds.tsv`: 12,898 genomes × 428 columns: taxonomy, CheckM completeness/contamination
+    and pass flags, dRep-winner flag, genome length, min. generation time, optimum temperature, guild calls
+    (final, variants, components with prefixes such as `ferm:`, `tox:`, `nfix:`, `a1:`–`a5:`, and previous calls),
     and the traits, rules (`rule:` prefix) and genes (`gene:` prefix) behind them.
-  - `ecosysguilds_summary.tsv`: genomes per guild for all genomes, comp ≥ 50/cont ≤ 25, and the 6,216 dRep winners.
-- Definitions to keep in mind: "ETC" = any of complexes I–IV (98% of genomes, since complex I alone is in 95%),
-  and "denitrification" = any one denitrification step.
+  - `ecosysguilds_summary.tsv`: one row per guild column, with `role` (final / variant / component / previous),
+    the ECOSYS guild and name, and counts for the dRep winners and all genomes.
+  - `ecosys_guild_key.tsv`: ECOSYS guild ↔ `nitro.f` lines ↔ Li et al. group ↔ output column.
+  - `heterotrophy_core_vs_LiEtAl.tsv`, `heterotrophy_core_sensitivity_winners.tsv`: heterotrophy core checks.
+  - `ecosys_guild_web.html` / `.png`: substrate and product links among the ECOSYS guilds, drawn only from `nitro.f`.
 
 ## Caveats when combining resources
 

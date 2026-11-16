@@ -51,8 +51,8 @@ ecosys_guild_key = tibble::tribble(
   "H7",      "heterotroph",   "0-4",     7L,        "anaerobic (acetogenic) N2 fixers", "L782; L2111", "anaerobic diazotroph",      "H7",
   "A1",      "autotroph",     "5",       1L,        "NH4 oxidizers",          "L909-916; L1635", "ammonia oxidation",               "A1",
   "A2",      "autotroph",     "5",       2L,        "NO2 oxidizers",          "L909-910; L1015", "nitrite oxidation",               "A2",
-  "A3",      "autotroph",     "5",       3L,        "CH4 oxidizers",          "L909-910; L1126", "methane oxidation",               NA,
-  "A5",      "autotroph",     "5",       5L,        "H2-trophic methanogens", "L909-910; L1093", "hydrogenotrophic methanogenesis", NA)
+  "A3",      "autotroph",     "5",       3L,        "CH4 oxidizers",          "L909-910; L1126", "methane oxidation",               "A3",
+  "A5",      "autotroph",     "5",       5L,        "H2-trophic methanogens", "L909-910; L1093", "hydrogenotrophic methanogenesis", "A5")
 # autotroph N = 4 is not used in nitro.f; Li et al. building blocks "ETC" and "nitrogen fixation" are not guilds
 #
 # H4 acetogenic fermenters as coded in nitro.f (GitHub 50573b6f; shares the branch with H7 anaerobic N2 fixers):
@@ -225,9 +225,9 @@ guilds = dplyr::bind_cols(guilds, hcore)
 #     Two variants (both written):
 #       H1_obligate_aerobes            = heterotrophy_core & terminal_oxidase              [DEFAULT]
 #       H1_obligate_aerobes_exclusive  = ... & not H2 & not H6 & not H7, as separate ECOSYS populations;
-#                                        computed in 3i, after H6/H7 are defined
-#     h1_exclusive = TRUE makes the exclusive variant the `H1` guild column (set in 3i; `H1` is provisionally
-#     H1_obligate_aerobes until then). See 3i also for the bd-oxidase exclusivity option (H1 vs H4).
+#                                        computed in 5e, after H6/H7 are defined
+#     h1_exclusive = TRUE makes the exclusive variant the `H1` guild column (set in 5e; `H1` is provisionally
+#     H1_obligate_aerobes until then). See 5e also for the bd-oxidase exclusivity option (H1 vs H4).
 ########################
 h1_exclusive = FALSE
 heme_copper_rules = c("cytochromeoubiquinol_and", "cytochromec_and", "cytochromeaa3600menaquinol_and", "cytochromeccbb3oxidase_and")
@@ -273,7 +273,7 @@ guilds = dplyr::bind_cols(guilds, dnf) %>%
   dplyr::mutate(H2_facultative_anaerobes = as.integer(heterotrophy_core == 1 & terminal_oxidase == 1 & `dnf:nsteps_complete` >= 1),
                 H2_facultative_anaerobes_catalyticNO3 = as.integer(heterotrophy_core == 1 & terminal_oxidase == 1 & `dnf:nsteps_catalytic` >= 1),
                 H2 = if (h2_nitrate == "catalytic") H2_facultative_anaerobes_catalyticNO3 else H2_facultative_anaerobes,
-                H1 = H1_obligate_aerobes)   # provisional; final H1 (exclusive / bd-oxidase options) is set in 3i
+                H1 = H1_obligate_aerobes)   # provisional; final H1 (exclusive / bd-oxidase options) is set in 5e
 hcore_cols = c(hcore_cols, colnames(dnf))
 wn = guilds$id %in% drep_winners
 pw = function(v) 100 * mean(v[wn] == 1)
@@ -287,222 +287,15 @@ message(sprintf("winners: H1 %.1f%%; H1 & H2 overlap %.1f%%",
                 pw(guilds$H1_obligate_aerobes), pw(guilds$H1_obligate_aerobes == 1 & guilds$H2 == 1)))
 
 ########################
-# 3e. H4 acetogenic fermenters
-#     ECOSYS N = 4 (nitro.f, see guild-key notes above): strictly anaerobic (no O2 uptake, O2-inhibited),
-#     ferments DOC -> 67% acetate + 33% CO2 + H2 (fixed 0.111 x respired C; H2 is not tied to any enzyme and is
-#     consumed only by H2-trophic methanogens). Li et al. 2025 have no fermenter group.
-#     Genome rule (HMMs checked against ST2/KEGG):
-#       acetylCoA_formation = PFOR: por (K03737) | (porA K00169 & porB K00170)   pyruvate -> acetyl-CoA + CO2
-#                           | PFL:  pflD (K00656)                                 pyruvate -> acetyl-CoA + formate
-#                             (2-oxoacid:ferredoxin oxidoreductases oforA-D are broader and not used)
-#       acetate_formation   = ackA (K00925)                                       acetyl-P -> acetate (bacteria)
-#                           | acdA (K01905, ADP-forming acetyl-CoA synthetase)    acetyl-CoA -> acetate (archaea)
-#                             acdA is not in the microTrait output (no rule uses it); it is read from the
-#                             additional-HMM table (data/additional_hmms/bins2additionaltraits.txt,
-#                             Fermentation__acdA__K01905); acdB (K22224) is not available.
-#                             pta (K00625/K13788) is not required: only ~14% of ackA genomes have a pta hit.
-#       anaerobe            = no complete heme-copper oxidase (tox:heme_copper = 0); bd oxidase allowed
-#       not_autotroph       = not ATP-citrate lyase aclA|aclB (K15230/K15231; PFOR runs in reverse in rTCA
-#                             autotrophs) and not in the ammonia-, nitrite- or methane-oxidizer guilds
-#                             (current calls; provisional until A1-A3 are refactored)
-#     The current `fermentation` guild (any of 8 microTrait fermentation traits) is not used: it is driven by
-#     poxB (aerobic pyruvate oxidase) and 43% of its genomes have a heme-copper oxidase.
-#     Reported, not required:
-#       ferm:H2_evolving   = [FeFe] group A | [NiFe] group 4 hydrogenase (METABOLIC HMMs, additional-HMM table);
-#                            consistent with ECOSYS's H2 output but found in only ~3% of winners
-#       ferm:alt_products  = bins2traits_final fermentation traits for lactate+ethanol, alcohols, butylene glycol,
-#                            acetone; used in the option H4_fermenters_altproducts (acetate | other product)
-#     h4_products = "acetate" (DEFAULT) or "any" selects which variant is the `H4` column.
-#     h4_require_h2 = TRUE (option; DEFAULT FALSE) additionally requires an H2-evolving hydrogenase
-#       (ferm:H2_evolving), matching ECOSYS's H2 output with a genome feature; written as H4_fermenters_H2evolving
-#       (acetate products) regardless of the switch. Few winners qualify (~0.8%) because these hydrogenase
-#       groups are rare in the MAGs.
+# 4. Autotroph guilds A1-A3 (defined before H4-H7, whose not-autotroph exclusion uses them)
 ########################
-h4_products = "acetate"
-h4_require_h2 = FALSE
+# additional-HMM table (METABOLIC HMMs and others; data/additional_hmms/bins2additionaltraits.txt) and GTDB family
 addhmm = read_tsv(file.path(data_dir, "additional_hmms/bins2additionaltraits.txt"))
 addhmm = addhmm[match(guilds$id, addhmm$id), ]
 stopifnot(identical(addhmm$id, guilds$id))
 add01 = function(x) { stopifnot(all(x %in% colnames(addhmm))); as.matrix(addhmm[x]) > 0 }
-ru = "Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation of pyruvate to "
-alt_traits = paste0(ru, c("lactate and ethanol", "alcohols", "butylene glycol", "acetone"))
-stopifnot(all(alt_traits %in% colnames(traits)), identical(traits$id, guilds$id))
-ferm = tibble::tibble(
-  `ferm:PFOR` = any_of01(cbind(hmm01("por"), all_of01(hmm01(c("porA", "porB"))) == 1)),
-  `ferm:PFL` = any_of01(hmm01("pflD")),
-  `ferm:ackA` = any_of01(hmm01("ackA")),
-  `ferm:acdA` = any_of01(add01("Fermentation__acdA__K01905")),
-  `ferm:rTCA_aclAB` = any_of01(hmm01(c("aclA", "aclB"))),
-  `ferm:H2_evolving` = any_of01(add01(grep("^Hydrogenases__(fefe-group-a|nife-group-4)", colnames(addhmm), value = TRUE))),
-  `ferm:alt_products` = any_of01(as.matrix(traits[alt_traits]) == 1))
-ferm$`ferm:acetylCoA_formation` = as.integer(ferm$`ferm:PFOR` == 1 | ferm$`ferm:PFL` == 1)
-ferm$`ferm:acetate_formation` = as.integer(ferm$`ferm:ackA` == 1 | ferm$`ferm:acdA` == 1)
-guilds = dplyr::bind_cols(guilds, ferm) %>%
-  dplyr::mutate(
-    `ferm:not_autotroph` = as.integer(`ferm:rTCA_aclAB` == 0 & ammonia_oxidation == 0 & nitrite_oxidation == 0 & methane_oxidation == 0),
-    H4_acetogenic_fermenters = as.integer(`ferm:acetylCoA_formation` == 1 & `ferm:acetate_formation` == 1 &
-                                          `tox:heme_copper` == 0 & `ferm:not_autotroph` == 1),
-    H4_fermenters_altproducts = as.integer(`ferm:acetylCoA_formation` == 1 & (`ferm:acetate_formation` == 1 | `ferm:alt_products` == 1) &
-                                           `tox:heme_copper` == 0 & `ferm:not_autotroph` == 1),
-    H4_fermenters_H2evolving = as.integer(H4_acetogenic_fermenters == 1 & `ferm:H2_evolving` == 1),
-    H4 = if (h4_products == "any") H4_fermenters_altproducts else H4_acetogenic_fermenters,
-    H4 = if (h4_require_h2) as.integer(H4 == 1 & `ferm:H2_evolving` == 1) else H4)
-hcore_cols = c(hcore_cols, colnames(ferm), "ferm:acetylCoA_formation", "ferm:acetate_formation", "ferm:not_autotroph")
-hcore_cols = unique(hcore_cols)
-message(sprintf("winners: H4 %.1f%% (acetate) / %.1f%% (any product) / %.1f%% (acetate + H2-evolving hydrogenase); H4 = %s, require H2 = %s; acdA %.1f%%, acdA-only (no ackA) H4 %.1f%%; H4 with H2-evolving hydrogenase %.1f%%; H4 & H1 %.1f%%",
-                pw(guilds$H4_acetogenic_fermenters), pw(guilds$H4_fermenters_altproducts), pw(guilds$H4_fermenters_H2evolving), h4_products, h4_require_h2, pw(guilds$`ferm:acdA`),
-                pw(guilds$H4_acetogenic_fermenters == 1 & guilds$`ferm:ackA` == 0),
-                pw(guilds$H4 == 1 & guilds$`ferm:H2_evolving` == 1), pw(guilds$H4 == 1 & guilds$H1 == 1)))
-
-########################
-# 3f. H5 acetotrophic (acetoclastic) methanogens
-#     ECOSYS N = 5 (nitro.f L849-903, L1394-1401): uses only acetate from the complex's acetate pool (FGOAP = 1;
-#     Michaelis-Menten OQKAM, rate VMXM), acetate -> 50% CH4 + 50% CO2; no O2 uptake (ROXYM = 0) and no O2-inhibition
-#     term in this branch; energy yield set by acetate concentration (GOMX). Its acetate comes from the H4 fermenters.
-#     Li et al. 2025 (= `acetoclastic_methanogenesis` above): 'acetoclastic methanogenesis_key' (cdhC | acsC | acsD)
-#       & (mcrA | mcrB | mcrG). Any CODH/ACS subunit is not specific: CODH/ACS is used by all methanogens and ANME
-#       for carbon assimilation, and by Wood-Ljungdahl bacteria. In winners it flags 9 genomes: 1 Methanotrichaceae
-#       (true acetoclast), 4 Methanoperedenaceae (ANME-2d, anaerobic methane OXIDIZERS by reverse methanogenesis),
-#       3 Methanospirillaceae (hydrogenotrophic), 1 Methanomassiliicoccales (methyl-reducing); 8 of the 9 are also
-#       called hydrogenotrophic.
-#     Genes cannot separate these groups with the available HMMs: the Methanothrix, Methanoperedens and
-#     Methanospirillum MAGs share complete mcrABG, mtr, CODH/ACS (cdhABC, acsC), acss and the C1 pathway
-#     (fwdA, ftr, mtd, mer); acetate activation does not help (ackA & pta absent in all 10 mcr genomes; acss, AMP-
-#     forming acetyl-CoA synthetase, is in 55% of winners incl. bacteria).
-#     Acetoclastic methanogenesis is known only from two families of the Methanosarcinales: Methanosarcinaceae
-#     (Methanosarcina; acetate kinase + phosphotransacetylase) and Methanotrichaceae (Methanothrix; acetyl-CoA
-#     synthetase). So taxonomy (GTDB family) decides acetoclasty, on top of genome evidence for methanogenesis:
-#       H5 = mcr complete (mcrA & mcrB & mcrG)                               methyl-CoM -> CH4
-#            & CODH/ACS (cdhA | cdhB | cdhC)                                  acetyl-CoA cleavage
-#            & methyl transfer to CoM (any tmtrA-H)                           CH3-H4MPT -> CH3-CoM
-#            & family in {Methanotrichaceae, Methanosarcinaceae}             [DEFAULT, h5_taxonomy = TRUE]
-#       H5_genome_only (option, h5_taxonomy = FALSE): same genome evidence & acetate activation
-#            (ackA & (pta1 | pta2) | acss) instead of the family filter; not recommended (picks up ANME and
-#            hydrogenotrophs).
-#     Reported: meth:ANME flags Methanoperedenaceae (no ECOSYS guild: ECOSYS methanotrophs are aerobic, A3);
-#     Methanospirillaceae / Methanoflorentaceae belong to A5 (hydrogenotrophic); Methanomassiliicoccales
-#     (methyl-reducing) have no ECOSYS guild.
-########################
-h5_taxonomy = TRUE
 stopifnot(identical(traits$id, guilds$id))
 family = traits$family
-meth = tibble::tibble(
-  `meth:mcr_complete` = all_of01(hmm01(c("mcrA", "mcrB", "mcrG"))),
-  `meth:CODH_ACS` = any_of01(hmm01(c("cdhA", "cdhB", "cdhC"))),
-  `meth:mtr` = any_of01(hmm01(c("tmtrA", "tmtrB", "tmtrC", "tmtrD", "tmtrE", "tmtrF", "tmtrG", "tmtrH"))),
-  `meth:acetate_activation` = as.integer((all_of01(hmm01("ackA")) == 1 & any_of01(hmm01(c("pta1", "pta2"))) == 1) | any_of01(hmm01("acss")) == 1),
-  `meth:acetoclastic_family` = as.integer(grepl("__(Methanotrichaceae|Methanosarcinaceae)$", family)),
-  `meth:ANME` = as.integer(grepl("__Methanoperedenaceae$", family)))
-meth$`meth:methanogen_core` = as.integer(meth$`meth:mcr_complete` == 1 & meth$`meth:CODH_ACS` == 1 & meth$`meth:mtr` == 1)
-guilds = dplyr::bind_cols(guilds, meth) %>%
-  dplyr::mutate(H5_acetotrophic_methanogens = as.integer(`meth:methanogen_core` == 1 & `meth:acetoclastic_family` == 1),
-                H5_genome_only = as.integer(`meth:methanogen_core` == 1 & `meth:acetate_activation` == 1),
-                H5 = if (h5_taxonomy) H5_acetotrophic_methanogens else H5_genome_only)
-hcore_cols = unique(c(hcore_cols, colnames(meth)))
-message(sprintf("winners: H5 %d genomes (taxonomy) / %d (genome only); H5 = %s; Li et al. acetoclastic %d; mcr complete %d; methanogen core %d; ANME (Methanoperedenaceae) %d",
-                sum(guilds$H5_acetotrophic_methanogens[wn] == 1), sum(guilds$H5_genome_only[wn] == 1),
-                if (h5_taxonomy) "taxonomy" else "genome only", sum(guilds$acetoclastic_methanogenesis[wn] == 1),
-                sum(guilds$`meth:mcr_complete`[wn] == 1), sum(guilds$`meth:methanogen_core`[wn] == 1), sum(guilds$`meth:ANME`[wn] == 1)))
-
-########################
-# 3g. H6 aerobic N2 fixers
-#     ECOSYS N = 6: an aerobic DOC heterotroph (same O2 block as N = 1-3, nitro.f L698-712; growth efficiency ENFX,
-#     EOMN = 75, i.e. lower than H1) that also fixes N2 (L2111-2148): part of growth respiration (RGN2F) is diverted
-#     to N2 fixation when biomass N is below its maximum N:C, limited by dissolved N2 (Km ZFKM) and nonstructural C;
-#     yield EN2F(6) = EN2X = GO2X/GN2X (0.2 g N per g C respired; 8x the anaerobic N2 fixers, EN2Y, N = 7).
-#     So in genome terms: H6 = H1 (aerobic DOC respiration) + nitrogenase.
-#     Li et al. 2025 (= `aerobic_diazotroph` above): nitrogen fixation (any of nifD/K/H, anfG, vnfDGKH) & ETC (~97% of
-#       winners); 54% of its winner members have no terminal oxidase (e.g. Geobacteraceae, Methanoperedenaceae).
-#     Nitrogenase (hmm_matrix; winners): nifH 92, nifD 84, nifK 84, nifHDK 57; vnf/anf 0; nifENB not in the HMM set.
-#       nifH-only genomes (24) are mostly lineages that also have complete nifHDK and lower completeness (median
-#       CheckM 74% vs 92%), i.e. likely incomplete MAGs, BUT include 5 Methanospirillaceae with nifH only: NifH-like
-#       paralogs of methanogens (e.g. CfbC, coenzyme F430 biosynthesis) that the nifH HMM can pick up. Requiring a MoFe
-#       subunit removes these while tolerating one missing MoFe subunit (e.g. the only Alphaproteobacterium,
-#       Xanthobacteraceae, has nifH & nifD without nifK).
-#       H6 = nitrogenase: nifH & (nifD | nifK)                     [DEFAULT, h6_nitrogenase = "partial"; 68 winners]
-#            & H1_obligate_aerobes (heterotrophy_core & terminal_oxidase)
-#            & not autotroph (ferm:not_autotroph: no aclA/aclB; not ammonia/nitrite/methane oxidizer guild)
-#       h6_nitrogenase = "complete" uses nifH & nifD & nifK (57 winners).
-#     Caveats: Rhizobiales nif genes often sit on symbiosis islands/plasmids that are rarely binned, so H6 is likely
-#     under-called; the strict terminal-oxidase rules miss some aerobes in incomplete MAGs (affects H1/H2/H6 alike).
-########################
-h6_nitrogenase = "partial"
-nfix = tibble::tibble(
-  `nfix:nifH` = all_of01(hmm01("nifH")),
-  `nfix:nitrogenase_partial` = as.integer(all_of01(hmm01("nifH")) == 1 & any_of01(hmm01(c("nifD", "nifK"))) == 1),
-  `nfix:nitrogenase_complete` = all_of01(hmm01(c("nifH", "nifD", "nifK"))))
-nfix$`nfix:nitrogenase` = if (h6_nitrogenase == "complete") nfix$`nfix:nitrogenase_complete` else nfix$`nfix:nitrogenase_partial`
-guilds = dplyr::bind_cols(guilds, nfix) %>%
-  dplyr::mutate(H6_aerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & H1_obligate_aerobes == 1 & `ferm:not_autotroph` == 1),
-                H6 = H6_aerobic_N2_fixers)
-hcore_cols = unique(c(hcore_cols, colnames(nfix)))
-message(sprintf("winners: H6 %d genomes (nitrogenase = %s); nitrogenase partial %d / complete %d; nitrogenase & H1 %d; Li et al. aerobic diazotroph %d",
-                sum(guilds$H6[wn] == 1), h6_nitrogenase, sum(guilds$`nfix:nitrogenase_partial`[wn] == 1), sum(guilds$`nfix:nitrogenase_complete`[wn] == 1),
-                sum(guilds$`nfix:nitrogenase`[wn] == 1 & guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$aerobic_diazotroph[wn] == 1)))
-
-########################
-# 3h. H7 anaerobic (acetogenic) N2 fixers
-#     ECOSYS N = 7 shares the fermentation code with N = 4 (nitro.f L782-800, L1382-1393): DOC -> 33.3% CO2 +
-#     66.7% acetate, + H2 (11.1% of respired C); energy yield depends on H2 and acetate concentrations; only the
-#     growth-efficiency term differs from N = 4 (L798-800). N2 fixation uses the same code as H6 (L2127-2137) but
-#     yield EN2F(7) = EN2Y = GCHX/GN2X (0.024 g N per g C respired, vs 0.2 for H6).
-#     So in genome terms: H7 = H4 + nitrogenase (as H6 = H1 + nitrogenase).
-#     Li et al. 2025 (= `anaerobic_diazotroph` above): N fixation & no ETC subunit -> 1 winner (nearly all genomes
-#       have some ETC subunit); not usable.
-#     Winners: nitrogenase 68 -> & PFOR|PFL 59 -> & ackA|acdA 30 -> & no heme-Cu 19 -> & not autotroph 17 (= H4).
-#       Acetate formation removes most candidates: of 26 nitrogenase genomes that are anaerobic (no heme-Cu) and not
-#       autotrophs but not H4, 20 have PFOR/PFL and only 4 have ackA/acdA (mostly Nitrospirota UBA9217); they include
-#       3 Methanoperedenaceae (ANME), hence the methanogen/ANME exclusion in the option.
-#       H7 = nfix:nitrogenase (nifH & (nifD | nifK), see h6_nitrogenase)
-#            & H4 (PFOR|PFL & ackA|acdA & no heme-Cu oxidase & not autotroph; follows the h4_* switches)
-#                                                                      [DEFAULT, h7_require_acetate = TRUE; 17 winners]
-#       H7_no_acetate (option, h7_require_acetate = FALSE): nfix:nitrogenase & acetyl-CoA formation (PFOR|PFL)
-#            & no heme-Cu oxidase & not autotroph & not methanogen core & not ANME (tolerates a missed ackA call).
-#     Caveats: many members are Fe(III)-reducing Desulfuromonadia (Geobacteraceae, DSM-12255, Pseudopelobacteraceae),
-#     i.e. anaerobic respirers; ECOSYS has no iron-reducer guild, so H7 (or H4) is the closest home. Genomes with a bd
-#     oxidase only can meet both H6 and H7 (3 winners); see the exclusivity notes in H1.
-########################
-h7_require_acetate = TRUE
-guilds = guilds %>%
-  dplyr::mutate(H7_anaerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & H4 == 1),
-                H7_no_acetate = as.integer(`nfix:nitrogenase` == 1 & `ferm:acetylCoA_formation` == 1 & `tox:heme_copper` == 0 &
-                                             `ferm:not_autotroph` == 1 & `meth:methanogen_core` == 0 & `meth:ANME` == 0),
-                H7 = if (h7_require_acetate) H7_anaerobic_N2_fixers else H7_no_acetate)
-message(sprintf("winners: H7 %d genomes (%s); with acetate %d / without acetate requirement %d; H6 & H7 overlap %d; Li et al. anaerobic diazotroph %d",
-                sum(guilds$H7[wn] == 1), if (h7_require_acetate) "acetate required" else "no acetate requirement",
-                sum(guilds$H7_anaerobic_N2_fixers[wn] == 1), sum(guilds$H7_no_acetate[wn] == 1),
-                sum(guilds$H6[wn] == 1 & guilds$H7[wn] == 1), sum(guilds$anaerobic_diazotroph[wn] == 1)))
-
-########################
-# 3i. Exclusivity between guilds (options; overlap is allowed by default)
-#     (a) bd-oxidase exclusivity, oxidase_exclusive = TRUE: H1/H6 (aerobic) need ANY terminal oxidase, bd included,
-#         while H4/H7 (fermenters) only forbid a HEME-COPPER oxidase, so every genome in both H1 & H4, or both
-#         H6 & H7, has a bd oxidase as its only terminal oxidase. bd oxidase has high O2 affinity and is common in
-#         anaerobes and microaerophiles, often scavenging O2 (e.g. protecting nitrogenase) rather than powering aerobic
-#         growth. So, by oxidase type: heme-copper -> aerobic guild; bd only + fermentation genes -> fermenter guild:
-#           H1_not_bd_fermenter = H1_obligate_aerobes & not H4            (winners: H1 & H4 overlap 79)
-#           H6_not_bd_fermenter = H6_aerobic_N2_fixers & not H7           (winners: H6 & H7 overlap 3, all bd only)
-#         Caveat: some bd-only genomes are normally aerobes (e.g. Kineosporiaceae, Actinomycetota), so this may send
-#         them to the fermenter guild; leaving the overlap lets ECOSYS O2 competition sort it out. H2 & H4 overlap
-#         (also bd only) is not touched by this option.
-#     (b) h1_exclusive = TRUE (set in 3c): H1 also excludes H2, H6 and H7 (separate ECOSYS populations):
-#           H1_obligate_aerobes_exclusive = H1_obligate_aerobes & not H2 & not H6 & not H7
-#         (replaces the provisional exclusion of the old `nitrogenfixation` call).
-#     Final columns: H1 = H1_obligate_aerobes, minus H4 if (a), minus H2/H6/H7 if (b); H6 = minus H7 if (a).
-########################
-oxidase_exclusive = FALSE
-guilds = guilds %>%
-  dplyr::mutate(H1_not_bd_fermenter = as.integer(H1_obligate_aerobes == 1 & H4 == 0),
-                H6_not_bd_fermenter = as.integer(H6_aerobic_N2_fixers == 1 & H7 == 0),
-                H1_obligate_aerobes_exclusive = as.integer(H1_obligate_aerobes == 1 & H2 == 0 & H6 == 0 & H7 == 0),
-                H1 = if (oxidase_exclusive) H1_not_bd_fermenter else H1_obligate_aerobes,
-                H1 = if (h1_exclusive) as.integer(H1 == 1 & H2 == 0 & H6 == 0 & H7 == 0) else H1,
-                H6 = if (oxidase_exclusive) H6_not_bd_fermenter else H6_aerobic_N2_fixers)
-message(sprintf("winners: H1 %d (default %d; not bd-fermenter %d; exclusive of H2/H6/H7 %d) | H6 %d (default %d; not bd-fermenter %d) | oxidase_exclusive = %s, h1_exclusive = %s; overlaps H1&H4 %d, H6&H7 %d",
-                sum(guilds$H1[wn] == 1), sum(guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$H1_not_bd_fermenter[wn] == 1),
-                sum(guilds$H1_obligate_aerobes_exclusive[wn] == 1), sum(guilds$H6[wn] == 1), sum(guilds$H6_aerobic_N2_fixers[wn] == 1),
-                sum(guilds$H6_not_bd_fermenter[wn] == 1), oxidase_exclusive, h1_exclusive,
-                sum(guilds$H1[wn] == 1 & guilds$H4[wn] == 1), sum(guilds$H6[wn] == 1 & guilds$H7[wn] == 1)))
 
 ########################
 # 4a. A1 ammonia (NH4) oxidizers
@@ -620,6 +413,312 @@ message(sprintf("winners: A2 %d (%s; comammox_guild = %s); Nitrospiraceae canoni
                 sum(guilds$`a2:putative_NOB`[wn] == 1), sum(guilds$nitrite_oxidation[wn] == 1),
                 sum(guilds$A2[wn] == 1 & guilds$`a2:co2_fixation`[wn] == 1), sum(guilds$A1[wn] == 1 & guilds$A2[wn] == 1)))
 
+########################
+# 4c. A3 methane (CH4) oxidizers
+#     ECOSYS autotroph N = 3 (nitro.f L1126-1216): aerobic CH4 oxidizer. CH4 comes from methanogenesis (TCH4H from H5 +
+#     TCH4A from A5) plus CH4 dissolving from soil air / atmosphere; Michaelis-Menten on aqueous CH4 (CCK4 = 1.2e-3,
+#     high affinity); O2 demand 5.33 g O2 per g C oxidized + 2.67 per g C respired, and N = 3 is on the O2-uptake list,
+#     so no activity without O2; cell C comes from CH4 itself (ECHO = 0.75), no CO2 limitation term. ECOSYS has no
+#     anaerobic methane oxidizer guild.
+#     Gene signature: methane monooxygenase (pmoCAB, or sMMO mmoXYZ) + methanol dehydrogenase (MDH: mxaF | xoxF) +
+#     formaldehyde oxidation/assimilation (H4MPT, RuMP, serine or Calvin).
+#     Previous call `methane_oxidation` = curated pmo (data/bin2amopmo.txt) & an ETC subunit = 61 winners (the ETC
+#       condition removes nothing). By family: Methylomonadaceae 14 (canonical type I methanotrophs; MDH 14, H4MPT 13,
+#       RuMP 12), Beijerinckiaceae 4 (Methylocapsa), CALGFH01/HRBIN12/ZC4RG35 (Actinomycetota) 30 with NO MDH, H4MPT or
+#       RuMP (likely copper monooxygenases for other substrates, e.g. short alkanes), Binataceae/Bin18 8 (MDH 2;
+#       uncertain), 5 single genomes in other families (all with MDH).
+#     A methanotroph must oxidize the methanol its monooxygenase makes, so MDH is required:
+#       A3 = curated pmo & MDH (mxa "methanol oxidation pathway calcium" | xoxF "... lanthanide")
+#                                                                           [DEFAULT, a3_rule = "pmo_mdh"; 24 winners]
+#       a3_rule = "pmo":      curated pmo only (previous call; 61)
+#       a3_rule = "taxonomy": curated pmo & known methanotroph family (Methylomonadaceae, Methylococcaceae,
+#                             Methylocystaceae, Beijerinckiaceae, Methylacidiphilaceae; 18)
+#     Not used:
+#       - terminal oxidase: 27 of 61 lack a complete-oxidase call (incl. 10 of 14 Methylomonadaceae; MAG incompleteness)
+#       - sMMO (mmoX & (mmoY | mmoZ)): 3 winners, none a canonical methanotroph (Methylophilaceae, Rhodocyclaceae);
+#         reported as a3:sMMO. The bins2traits column built from mmo genes was mislabelled "anaerobic methane oxidation
+#         pathway" and is now "soluble methane monooxygenase (sMMO)" (prepare_analysis_inputs_traits.R).
+#       - serine-pathway trait (81% of winners; glyA alone counts), uninformative.
+#     Reported, not in A3: a3:ANME = Methanoperedenaceae (anaerobic CH4 oxidation by reverse methanogenesis, mcr; no
+#       ECOSYS guild). NC10 Methylomirabilaceae (48 winners) have no pmo hit, so are not called.
+########################
+a3_rule = "pmo_mdh"
+a3 = tibble::tibble(
+  `a3:pmo` = as.integer(traits[[paste0(mt, "aerobic methane oxidation pathway")]] == 1),
+  `a3:MDH` = as.integer(traits[[paste0(mt, "methanol oxidation pathway calcium")]] == 1 |
+                          traits[[paste0(mt, "methanol oxidation pathway lanthanide")]] == 1),
+  `a3:sMMO` = as.integer(all_of01(hmm01("mmoX")) == 1 & any_of01(hmm01(c("mmoY", "mmoZ"))) == 1),
+  `a3:H4MPT` = as.integer(traits[[paste0(mt, "H4MPT pathway")]] == 1),
+  `a3:RuMP` = as.integer(traits[[paste0(mt, "formaldehyde assimilation with RuMP pathway")]] == 1),
+  `a3:methanotroph_family` = as.integer(grepl("__(Methylomonadaceae|Methylococcaceae|Methylocystaceae|Beijerinckiaceae|Methylacidiphilaceae)$", family)),
+  `a3:ANME` = as.integer(grepl("__Methanoperedenaceae$", family)))
+guilds = dplyr::bind_cols(guilds, a3) %>%
+  dplyr::mutate(A3_methane_oxidizers = as.integer(`a3:pmo` == 1 & `a3:MDH` == 1),
+                A3_pmo_only = `a3:pmo`,
+                A3_known_families = as.integer(`a3:pmo` == 1 & `a3:methanotroph_family` == 1),
+                A3 = switch(a3_rule, pmo_mdh = A3_methane_oxidizers, pmo = A3_pmo_only, taxonomy = A3_known_families))
+hcore_cols = unique(c(hcore_cols, colnames(a3)))
+message(sprintf("winners: A3 %d (a3_rule = %s); pmo & MDH %d, pmo only %d, pmo & known family %d; sMMO %d; ANME %d",
+                sum(guilds$A3[wn] == 1), a3_rule, sum(guilds$A3_methane_oxidizers[wn] == 1), sum(guilds$A3_pmo_only[wn] == 1),
+                sum(guilds$A3_known_families[wn] == 1), sum(guilds$`a3:sMMO`[wn] == 1), sum(guilds$`a3:ANME`[wn] == 1)))
+
+########################
+# 5a. H4 acetogenic fermenters
+#     ECOSYS N = 4 (nitro.f, see guild-key notes above): strictly anaerobic (no O2 uptake, O2-inhibited),
+#     ferments DOC -> 67% acetate + 33% CO2 + H2 (fixed 0.111 x respired C; H2 is not tied to any enzyme and is
+#     consumed only by H2-trophic methanogens). Li et al. 2025 have no fermenter group.
+#     Genome rule (HMMs checked against ST2/KEGG):
+#       acetylCoA_formation = PFOR: por (K03737) | (porA K00169 & porB K00170)   pyruvate -> acetyl-CoA + CO2
+#                           | PFL:  pflD (K00656)                                 pyruvate -> acetyl-CoA + formate
+#                             (2-oxoacid:ferredoxin oxidoreductases oforA-D are broader and not used)
+#       acetate_formation   = ackA (K00925)                                       acetyl-P -> acetate (bacteria)
+#                           | acdA (K01905, ADP-forming acetyl-CoA synthetase)    acetyl-CoA -> acetate (archaea)
+#                             acdA is not in the microTrait output (no rule uses it); it is read from the
+#                             additional-HMM table (data/additional_hmms/bins2additionaltraits.txt,
+#                             Fermentation__acdA__K01905); acdB (K22224) is not available.
+#                             pta (K00625/K13788) is not required: only ~14% of ackA genomes have a pta hit.
+#       anaerobe            = no complete heme-copper oxidase (tox:heme_copper = 0); bd oxidase allowed
+#       not_autotroph       = not ATP-citrate lyase aclA|aclB (K15230/K15231; PFOR runs in reverse in rTCA
+#                             autotrophs) and not in the A1, A2 or A3 guilds (section 4; follows their switches)
+#     The current `fermentation` guild (any of 8 microTrait fermentation traits) is not used: it is driven by
+#     poxB (aerobic pyruvate oxidase) and 43% of its genomes have a heme-copper oxidase.
+#     Reported, not required:
+#       ferm:H2_evolving   = [FeFe] group A | [NiFe] group 4 hydrogenase (METABOLIC HMMs, additional-HMM table);
+#                            consistent with ECOSYS's H2 output but found in only ~3% of winners
+#       ferm:alt_products  = bins2traits_final fermentation traits for lactate+ethanol, alcohols, butylene glycol,
+#                            acetone; used in the option H4_fermenters_altproducts (acetate | other product)
+#     h4_products = "acetate" (DEFAULT) or "any" selects which variant is the `H4` column.
+#     h4_require_h2 = TRUE (option; DEFAULT FALSE) additionally requires an H2-evolving hydrogenase
+#       (ferm:H2_evolving), matching ECOSYS's H2 output with a genome feature; written as H4_fermenters_H2evolving
+#       (acetate products) regardless of the switch. Few winners qualify (~0.8%) because these hydrogenase
+#       groups are rare in the MAGs.
+########################
+h4_products = "acetate"
+h4_require_h2 = FALSE
+ru = "Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation of pyruvate to "
+alt_traits = paste0(ru, c("lactate and ethanol", "alcohols", "butylene glycol", "acetone"))
+stopifnot(all(alt_traits %in% colnames(traits)), identical(traits$id, guilds$id))
+ferm = tibble::tibble(
+  `ferm:PFOR` = any_of01(cbind(hmm01("por"), all_of01(hmm01(c("porA", "porB"))) == 1)),
+  `ferm:PFL` = any_of01(hmm01("pflD")),
+  `ferm:ackA` = any_of01(hmm01("ackA")),
+  `ferm:acdA` = any_of01(add01("Fermentation__acdA__K01905")),
+  `ferm:rTCA_aclAB` = any_of01(hmm01(c("aclA", "aclB"))),
+  `ferm:H2_evolving` = any_of01(add01(grep("^Hydrogenases__(fefe-group-a|nife-group-4)", colnames(addhmm), value = TRUE))),
+  `ferm:alt_products` = any_of01(as.matrix(traits[alt_traits]) == 1))
+ferm$`ferm:acetylCoA_formation` = as.integer(ferm$`ferm:PFOR` == 1 | ferm$`ferm:PFL` == 1)
+ferm$`ferm:acetate_formation` = as.integer(ferm$`ferm:ackA` == 1 | ferm$`ferm:acdA` == 1)
+guilds = dplyr::bind_cols(guilds, ferm) %>%
+  dplyr::mutate(
+    `ferm:not_autotroph` = as.integer(`ferm:rTCA_aclAB` == 0 & A1 == 0 & A2 == 0 & A3 == 0),
+    H4_acetogenic_fermenters = as.integer(`ferm:acetylCoA_formation` == 1 & `ferm:acetate_formation` == 1 &
+                                          `tox:heme_copper` == 0 & `ferm:not_autotroph` == 1),
+    H4_fermenters_altproducts = as.integer(`ferm:acetylCoA_formation` == 1 & (`ferm:acetate_formation` == 1 | `ferm:alt_products` == 1) &
+                                           `tox:heme_copper` == 0 & `ferm:not_autotroph` == 1),
+    H4_fermenters_H2evolving = as.integer(H4_acetogenic_fermenters == 1 & `ferm:H2_evolving` == 1),
+    H4 = if (h4_products == "any") H4_fermenters_altproducts else H4_acetogenic_fermenters,
+    H4 = if (h4_require_h2) as.integer(H4 == 1 & `ferm:H2_evolving` == 1) else H4)
+hcore_cols = c(hcore_cols, colnames(ferm), "ferm:acetylCoA_formation", "ferm:acetate_formation", "ferm:not_autotroph")
+hcore_cols = unique(hcore_cols)
+message(sprintf("winners: H4 %.1f%% (acetate) / %.1f%% (any product) / %.1f%% (acetate + H2-evolving hydrogenase); H4 = %s, require H2 = %s; acdA %.1f%%, acdA-only (no ackA) H4 %.1f%%; H4 with H2-evolving hydrogenase %.1f%%; H4 & H1 %.1f%%",
+                pw(guilds$H4_acetogenic_fermenters), pw(guilds$H4_fermenters_altproducts), pw(guilds$H4_fermenters_H2evolving), h4_products, h4_require_h2, pw(guilds$`ferm:acdA`),
+                pw(guilds$H4_acetogenic_fermenters == 1 & guilds$`ferm:ackA` == 0),
+                pw(guilds$H4 == 1 & guilds$`ferm:H2_evolving` == 1), pw(guilds$H4 == 1 & guilds$H1 == 1)))
+
+########################
+# 5b. H5 acetotrophic (acetoclastic) methanogens
+#     ECOSYS N = 5 (nitro.f L849-903, L1394-1401): uses only acetate from the complex's acetate pool (FGOAP = 1;
+#     Michaelis-Menten OQKAM, rate VMXM), acetate -> 50% CH4 + 50% CO2; no O2 uptake (ROXYM = 0) and no O2-inhibition
+#     term in this branch; energy yield set by acetate concentration (GOMX). Its acetate comes from the H4 fermenters.
+#     Li et al. 2025 (= `acetoclastic_methanogenesis` above): 'acetoclastic methanogenesis_key' (cdhC | acsC | acsD)
+#       & (mcrA | mcrB | mcrG). Any CODH/ACS subunit is not specific: CODH/ACS is used by all methanogens and ANME
+#       for carbon assimilation, and by Wood-Ljungdahl bacteria. In winners it flags 9 genomes: 1 Methanotrichaceae
+#       (true acetoclast), 4 Methanoperedenaceae (ANME-2d, anaerobic methane OXIDIZERS by reverse methanogenesis),
+#       3 Methanospirillaceae (hydrogenotrophic), 1 Methanomassiliicoccales (methyl-reducing); 8 of the 9 are also
+#       called hydrogenotrophic.
+#     Genes cannot separate these groups with the available HMMs: the Methanothrix, Methanoperedens and
+#     Methanospirillum MAGs share complete mcrABG, mtr, CODH/ACS (cdhABC, acsC), acss and the C1 pathway
+#     (fwdA, ftr, mtd, mer); acetate activation does not help (ackA & pta absent in all 10 mcr genomes; acss, AMP-
+#     forming acetyl-CoA synthetase, is in 55% of winners incl. bacteria).
+#     Acetoclastic methanogenesis is known only from two families of the Methanosarcinales: Methanosarcinaceae
+#     (Methanosarcina; acetate kinase + phosphotransacetylase) and Methanotrichaceae (Methanothrix; acetyl-CoA
+#     synthetase). So taxonomy (GTDB family) decides acetoclasty, on top of genome evidence for methanogenesis:
+#       H5 = mcr complete (mcrA & mcrB & mcrG)                               methyl-CoM -> CH4
+#            & CODH/ACS (cdhA | cdhB | cdhC)                                  acetyl-CoA cleavage
+#            & methyl transfer to CoM (any tmtrA-H)                           CH3-H4MPT -> CH3-CoM
+#            & family in {Methanotrichaceae, Methanosarcinaceae}             [DEFAULT, h5_taxonomy = TRUE]
+#       H5_genome_only (option, h5_taxonomy = FALSE): same genome evidence & acetate activation
+#            (ackA & (pta1 | pta2) | acss) instead of the family filter; not recommended (picks up ANME and
+#            hydrogenotrophs).
+#     Reported: meth:ANME flags Methanoperedenaceae (no ECOSYS guild: ECOSYS methanotrophs are aerobic, A3);
+#     Methanospirillaceae / Methanoflorentaceae belong to A5 (hydrogenotrophic); Methanomassiliicoccales
+#     (methyl-reducing) have no ECOSYS guild.
+########################
+h5_taxonomy = TRUE
+meth = tibble::tibble(
+  `meth:mcr_complete` = all_of01(hmm01(c("mcrA", "mcrB", "mcrG"))),
+  `meth:CODH_ACS` = any_of01(hmm01(c("cdhA", "cdhB", "cdhC"))),
+  `meth:mtr` = any_of01(hmm01(c("tmtrA", "tmtrB", "tmtrC", "tmtrD", "tmtrE", "tmtrF", "tmtrG", "tmtrH"))),
+  `meth:acetate_activation` = as.integer((all_of01(hmm01("ackA")) == 1 & any_of01(hmm01(c("pta1", "pta2"))) == 1) | any_of01(hmm01("acss")) == 1),
+  `meth:acetoclastic_family` = as.integer(grepl("__(Methanotrichaceae|Methanosarcinaceae)$", family)),
+  `meth:ANME` = as.integer(grepl("__Methanoperedenaceae$", family)))
+meth$`meth:methanogen_core` = as.integer(meth$`meth:mcr_complete` == 1 & meth$`meth:CODH_ACS` == 1 & meth$`meth:mtr` == 1)
+guilds = dplyr::bind_cols(guilds, meth) %>%
+  dplyr::mutate(H5_acetotrophic_methanogens = as.integer(`meth:methanogen_core` == 1 & `meth:acetoclastic_family` == 1),
+                H5_genome_only = as.integer(`meth:methanogen_core` == 1 & `meth:acetate_activation` == 1),
+                H5 = if (h5_taxonomy) H5_acetotrophic_methanogens else H5_genome_only)
+hcore_cols = unique(c(hcore_cols, colnames(meth)))
+message(sprintf("winners: H5 %d genomes (taxonomy) / %d (genome only); H5 = %s; Li et al. acetoclastic %d; mcr complete %d; methanogen core %d; ANME (Methanoperedenaceae) %d",
+                sum(guilds$H5_acetotrophic_methanogens[wn] == 1), sum(guilds$H5_genome_only[wn] == 1),
+                if (h5_taxonomy) "taxonomy" else "genome only", sum(guilds$acetoclastic_methanogenesis[wn] == 1),
+                sum(guilds$`meth:mcr_complete`[wn] == 1), sum(guilds$`meth:methanogen_core`[wn] == 1), sum(guilds$`meth:ANME`[wn] == 1)))
+
+########################
+# 5c. H6 aerobic N2 fixers
+#     ECOSYS N = 6: an aerobic DOC heterotroph (same O2 block as N = 1-3, nitro.f L698-712; growth efficiency ENFX,
+#     EOMN = 75, i.e. lower than H1) that also fixes N2 (L2111-2148): part of growth respiration (RGN2F) is diverted
+#     to N2 fixation when biomass N is below its maximum N:C, limited by dissolved N2 (Km ZFKM) and nonstructural C;
+#     yield EN2F(6) = EN2X = GO2X/GN2X (0.2 g N per g C respired; 8x the anaerobic N2 fixers, EN2Y, N = 7).
+#     So in genome terms: H6 = H1 (aerobic DOC respiration) + nitrogenase.
+#     Li et al. 2025 (= `aerobic_diazotroph` above): nitrogen fixation (any of nifD/K/H, anfG, vnfDGKH) & ETC (~97% of
+#       winners); 54% of its winner members have no terminal oxidase (e.g. Geobacteraceae, Methanoperedenaceae).
+#     Nitrogenase (hmm_matrix; winners): nifH 92, nifD 84, nifK 84, nifHDK 57; vnf/anf 0; nifENB not in the HMM set.
+#       nifH-only genomes (24) are mostly lineages that also have complete nifHDK and lower completeness (median
+#       CheckM 74% vs 92%), i.e. likely incomplete MAGs, BUT include 5 Methanospirillaceae with nifH only: NifH-like
+#       paralogs of methanogens (e.g. CfbC, coenzyme F430 biosynthesis) that the nifH HMM can pick up. Requiring a MoFe
+#       subunit removes these while tolerating one missing MoFe subunit (e.g. the only Alphaproteobacterium,
+#       Xanthobacteraceae, has nifH & nifD without nifK).
+#       H6 = nitrogenase: nifH & (nifD | nifK)                     [DEFAULT, h6_nitrogenase = "partial"; 68 winners]
+#            & H1_obligate_aerobes (heterotrophy_core & terminal_oxidase)
+#            & not autotroph (ferm:not_autotroph: no aclA/aclB; not in A1, A2 or A3)
+#       h6_nitrogenase = "complete" uses nifH & nifD & nifK (57 winners).
+#     Caveats: Rhizobiales nif genes often sit on symbiosis islands/plasmids that are rarely binned, so H6 is likely
+#     under-called; the strict terminal-oxidase rules miss some aerobes in incomplete MAGs (affects H1/H2/H6 alike).
+########################
+h6_nitrogenase = "partial"
+nfix = tibble::tibble(
+  `nfix:nifH` = all_of01(hmm01("nifH")),
+  `nfix:nitrogenase_partial` = as.integer(all_of01(hmm01("nifH")) == 1 & any_of01(hmm01(c("nifD", "nifK"))) == 1),
+  `nfix:nitrogenase_complete` = all_of01(hmm01(c("nifH", "nifD", "nifK"))))
+nfix$`nfix:nitrogenase` = if (h6_nitrogenase == "complete") nfix$`nfix:nitrogenase_complete` else nfix$`nfix:nitrogenase_partial`
+guilds = dplyr::bind_cols(guilds, nfix) %>%
+  dplyr::mutate(H6_aerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & H1_obligate_aerobes == 1 & `ferm:not_autotroph` == 1),
+                H6 = H6_aerobic_N2_fixers)
+hcore_cols = unique(c(hcore_cols, colnames(nfix)))
+message(sprintf("winners: H6 %d genomes (nitrogenase = %s); nitrogenase partial %d / complete %d; nitrogenase & H1 %d; Li et al. aerobic diazotroph %d",
+                sum(guilds$H6[wn] == 1), h6_nitrogenase, sum(guilds$`nfix:nitrogenase_partial`[wn] == 1), sum(guilds$`nfix:nitrogenase_complete`[wn] == 1),
+                sum(guilds$`nfix:nitrogenase`[wn] == 1 & guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$aerobic_diazotroph[wn] == 1)))
+
+########################
+# 5d. H7 anaerobic (acetogenic) N2 fixers
+#     ECOSYS N = 7 shares the fermentation code with N = 4 (nitro.f L782-800, L1382-1393): DOC -> 33.3% CO2 +
+#     66.7% acetate, + H2 (11.1% of respired C); energy yield depends on H2 and acetate concentrations; only the
+#     growth-efficiency term differs from N = 4 (L798-800). N2 fixation uses the same code as H6 (L2127-2137) but
+#     yield EN2F(7) = EN2Y = GCHX/GN2X (0.024 g N per g C respired, vs 0.2 for H6).
+#     So in genome terms: H7 = H4 + nitrogenase (as H6 = H1 + nitrogenase).
+#     Li et al. 2025 (= `anaerobic_diazotroph` above): N fixation & no ETC subunit -> 1 winner (nearly all genomes
+#       have some ETC subunit); not usable.
+#     Winners: nitrogenase 68 -> & PFOR|PFL 59 -> & ackA|acdA 30 -> & no heme-Cu 19 -> & not autotroph 17 (= H4).
+#       Acetate formation removes most candidates: of 26 nitrogenase genomes that are anaerobic (no heme-Cu) and not
+#       autotrophs but not H4, 20 have PFOR/PFL and only 4 have ackA/acdA (mostly Nitrospirota UBA9217); they include
+#       3 Methanoperedenaceae (ANME), hence the methanogen/ANME exclusion in the option.
+#       H7 = nfix:nitrogenase (nifH & (nifD | nifK), see h6_nitrogenase)
+#            & H4 (PFOR|PFL & ackA|acdA & no heme-Cu oxidase & not autotroph; follows the h4_* switches)
+#                                                                      [DEFAULT, h7_require_acetate = TRUE; 17 winners]
+#       H7_no_acetate (option, h7_require_acetate = FALSE): nfix:nitrogenase & acetyl-CoA formation (PFOR|PFL)
+#            & no heme-Cu oxidase & not autotroph & not methanogen core & not ANME (tolerates a missed ackA call).
+#     Caveats: many members are Fe(III)-reducing Desulfuromonadia (Geobacteraceae, DSM-12255, Pseudopelobacteraceae),
+#     i.e. anaerobic respirers; ECOSYS has no iron-reducer guild, so H7 (or H4) is the closest home. Genomes with a bd
+#     oxidase only can meet both H6 and H7 (3 winners); see the exclusivity notes in H1.
+########################
+h7_require_acetate = TRUE
+guilds = guilds %>%
+  dplyr::mutate(H7_anaerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & H4 == 1),
+                H7_no_acetate = as.integer(`nfix:nitrogenase` == 1 & `ferm:acetylCoA_formation` == 1 & `tox:heme_copper` == 0 &
+                                             `ferm:not_autotroph` == 1 & `meth:methanogen_core` == 0 & `meth:ANME` == 0),
+                H7 = if (h7_require_acetate) H7_anaerobic_N2_fixers else H7_no_acetate)
+message(sprintf("winners: H7 %d genomes (%s); with acetate %d / without acetate requirement %d; H6 & H7 overlap %d; Li et al. anaerobic diazotroph %d",
+                sum(guilds$H7[wn] == 1), if (h7_require_acetate) "acetate required" else "no acetate requirement",
+                sum(guilds$H7_anaerobic_N2_fixers[wn] == 1), sum(guilds$H7_no_acetate[wn] == 1),
+                sum(guilds$H6[wn] == 1 & guilds$H7[wn] == 1), sum(guilds$anaerobic_diazotroph[wn] == 1)))
+
+########################
+# 5e. Exclusivity between guilds (options; overlap is allowed by default)
+#     (a) bd-oxidase exclusivity, oxidase_exclusive = TRUE: H1/H6 (aerobic) need ANY terminal oxidase, bd included,
+#         while H4/H7 (fermenters) only forbid a HEME-COPPER oxidase, so every genome in both H1 & H4, or both
+#         H6 & H7, has a bd oxidase as its only terminal oxidase. bd oxidase has high O2 affinity and is common in
+#         anaerobes and microaerophiles, often scavenging O2 (e.g. protecting nitrogenase) rather than powering aerobic
+#         growth. So, by oxidase type: heme-copper -> aerobic guild; bd only + fermentation genes -> fermenter guild:
+#           H1_not_bd_fermenter = H1_obligate_aerobes & not H4            (winners: H1 & H4 overlap 79)
+#           H6_not_bd_fermenter = H6_aerobic_N2_fixers & not H7           (winners: H6 & H7 overlap 3, all bd only)
+#         Caveat: some bd-only genomes are normally aerobes (e.g. Kineosporiaceae, Actinomycetota), so this may send
+#         them to the fermenter guild; leaving the overlap lets ECOSYS O2 competition sort it out. H2 & H4 overlap
+#         (also bd only) is not touched by this option.
+#     (b) h1_exclusive = TRUE (set in 3c): H1 also excludes H2, H6 and H7 (separate ECOSYS populations):
+#           H1_obligate_aerobes_exclusive = H1_obligate_aerobes & not H2 & not H6 & not H7
+#         (replaces the provisional exclusion of the old `nitrogenfixation` call).
+#     Final columns: H1 = H1_obligate_aerobes, minus H4 if (a), minus H2/H6/H7 if (b); H6 = minus H7 if (a).
+########################
+oxidase_exclusive = FALSE
+guilds = guilds %>%
+  dplyr::mutate(H1_not_bd_fermenter = as.integer(H1_obligate_aerobes == 1 & H4 == 0),
+                H6_not_bd_fermenter = as.integer(H6_aerobic_N2_fixers == 1 & H7 == 0),
+                H1_obligate_aerobes_exclusive = as.integer(H1_obligate_aerobes == 1 & H2 == 0 & H6 == 0 & H7 == 0),
+                H1 = if (oxidase_exclusive) H1_not_bd_fermenter else H1_obligate_aerobes,
+                H1 = if (h1_exclusive) as.integer(H1 == 1 & H2 == 0 & H6 == 0 & H7 == 0) else H1,
+                H6 = if (oxidase_exclusive) H6_not_bd_fermenter else H6_aerobic_N2_fixers)
+message(sprintf("winners: H1 %d (default %d; not bd-fermenter %d; exclusive of H2/H6/H7 %d) | H6 %d (default %d; not bd-fermenter %d) | oxidase_exclusive = %s, h1_exclusive = %s; overlaps H1&H4 %d, H6&H7 %d",
+                sum(guilds$H1[wn] == 1), sum(guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$H1_not_bd_fermenter[wn] == 1),
+                sum(guilds$H1_obligate_aerobes_exclusive[wn] == 1), sum(guilds$H6[wn] == 1), sum(guilds$H6_aerobic_N2_fixers[wn] == 1),
+                sum(guilds$H6_not_bd_fermenter[wn] == 1), oxidase_exclusive, h1_exclusive,
+                sum(guilds$H1[wn] == 1 & guilds$H4[wn] == 1), sum(guilds$H6[wn] == 1 & guilds$H7[wn] == 1)))
+
+########################
+# 5f. A5 hydrogenotrophic (H2-trophic) methanogens
+#     ECOSYS autotroph N = 5 (nitro.f L1093-1117, L1403-1409): CO2 + H2 -> CH4. H2 supply = aqueous soil H2 + 0.111 x
+#     fermentation respiration (TRH2G, from H4/H7); Michaelis-Menten on H2 (H2KM), scaled by aqueous CO2 (XCO2); all
+#     respired C goes to CH4 (RCH4X = RGOMO, RCO2X = 0), so CO2 is consumed; H2 uptake = 0.667 x that (RH2GZ); no O2
+#     uptake (ROXYM = 0).
+#     Gene signature: mcrABG + mtr + CO2-reduction C1 pathway (fwd/fmd, ftr, mch, mtd, mer) + H2 uptake (Frh, Ech/Eha, Mvh).
+#     Previous call `hydrogenotrophic_methanogenesis` = bins2traits trait (any fwd*/ftr/mtdch/hmd & methanogenesis
+#       trait) & any mcr subunit = 9 winners: 3 Methanospirillaceae + 1 Methanoflorentaceae (hydrogenotrophic, correct),
+#       4 Methanoperedenaceae (ANME, anaerobic CH4 OXIDIZERS) and 1 Methanotrichaceae (acetate-only, H5). It misses 3
+#       Methanospirillaceae (55-100% complete) that have mtr and the full C1 pathway but no mcr hit (mcr operon likely
+#       lost in assembly/binning).
+#     Genes cannot separate the groups: the C1 pathway (fwdA, ftr, mtd, mer) is shared by ANME (run in reverse) and
+#       Methanothrix; Ech/Eha-type [NiFe] group 4 hydrogenases are in 5 of 6 Methanospirillaceae but also all 4 ANME;
+#       Frh (group 3a) and hmd have no hits. As for H5, taxonomy decides the physiology and genes confirm a methanogen:
+#       A5 = methanogen evidence: (mcrA | mcrB | mcrG) | (any tmtrA-H & (fwdA | ftr | mtdch | mer))
+#            & family in hydrogenotrophic methanogen families (Methanospirillaceae, Methanoregulaceae,
+#              Methanomicrobiaceae, Methanocorpusculaceae, Methanoflorentaceae, Methanocellaceae, Methanobacteriaceae,
+#              Methanococcaceae, Methanocaldococcaceae, Methanosarcinaceae)      [DEFAULT, a5_rule = "taxonomy"; 7 winners]
+#       a5_rule = "mcr":   complete mcrABG & hydrogenotrophic family (4)
+#       a5_rule = "genes": previous trait-based call (9)
+#     Methanosarcinaceae (Methanosarcina) can use both acetate and H2/CO2, so it would be in both H5 and A5 (none in the
+#       winners now). Excluded: Methanotrichaceae (H5), Methanoperedenaceae (ANME; a3:ANME), Methanomassiliicoccales
+#       (reduce methyl compounds with H2, not CO2; reported as a5:methyl_reducing, no ECOSYS guild).
+########################
+a5_rule = "taxonomy"
+a5_families = c("Methanospirillaceae", "Methanoregulaceae", "Methanomicrobiaceae", "Methanocorpusculaceae", "Methanoflorentaceae",
+                "Methanocellaceae", "Methanobacteriaceae", "Methanococcaceae", "Methanocaldococcaceae", "Methanosarcinaceae")
+a5 = tibble::tibble(
+  `a5:methanogen_evidence` = as.integer(any_of01(hmm01(c("mcrA", "mcrB", "mcrG"))) == 1 |
+                                          (any_of01(hmm01(paste0("tmtr", LETTERS[1:8])))) == 1 &
+                                             any_of01(hmm01(c("fwdA", "ftr", "mtdch", "mer"))) == 1),
+  `a5:hydrogenotroph_family` = as.integer(grepl(paste0("__(", paste(a5_families, collapse = "|"), ")$"), family)),
+  `a5:H2ase_group4` = any_of01(add01("Hydrogenases__nife-group-4a-g__nife-group-4a-g")),
+  `a5:methyl_reducing` = as.integer(grepl("Methanomassiliicoccales", traits$order)))
+guilds = dplyr::bind_cols(guilds, a5) %>%
+  dplyr::mutate(A5_hydrogenotrophic_methanogens = as.integer(`a5:methanogen_evidence` == 1 & `a5:hydrogenotroph_family` == 1),
+                A5_complete_mcr = as.integer(`meth:mcr_complete` == 1 & `a5:hydrogenotroph_family` == 1),
+                A5 = switch(a5_rule, taxonomy = A5_hydrogenotrophic_methanogens, mcr = A5_complete_mcr,
+                            genes = hydrogenotrophic_methanogenesis))
+hcore_cols = unique(c(hcore_cols, colnames(a5)))
+message(sprintf("winners: A5 %d (a5_rule = %s); taxonomy %d, complete mcr %d, previous trait call %d; methyl-reducing %d; A5 & H5 overlap %d",
+                sum(guilds$A5[wn] == 1), a5_rule, sum(guilds$A5_hydrogenotrophic_methanogens[wn] == 1), sum(guilds$A5_complete_mcr[wn] == 1),
+                sum(guilds$hydrogenotrophic_methanogenesis[wn] == 1), sum(guilds$`a5:methyl_reducing`[wn] == 1),
+                sum(guilds$A5[wn] == 1 & guilds$H5[wn] == 1)))
+
 # component-by-component comparison with Li et al.: % of the 6,216 dRep winners (the evaluation set)
 w = guilds$id %in% drep_winners
 pct = function(v) sprintf("%.1f", 100 * mean(v[w] == 1))
@@ -684,17 +783,35 @@ stopifnot(nrow(out) == 12898, !anyNA(out[c(guild_cols, hcore_cols)]))
 write.table(out, file.path(out_dir, "genome2ecosysguilds.tsv"), sep = "\t", quote = FALSE, row.names = FALSE, na = "")
 
 ########################
-# 4. summary: genomes per guild, all and by subset
+# 6. summary: genomes per guild
+#    One row per guild column, with:
+#      role   = "final"     the ECOSYS guild column (H1, H2, H4-H7, A1-A3, A5; follows the switches above)
+#               "variant"   an alternative definition written for comparison (see each section's switches)
+#               "component" an intermediate call used to build the guilds (heterotrophy_core, terminal_oxidase, ...)
+#               "previous"  the earlier calls of section 3 (archived script; Li et al. 2025 style)
+#      ecosys_guild = the ECOSYS guild a column belongs to (from the column name), NA for previous/component calls
+#    Counts are given for the 6,216 dRep winners (the evaluation set) and for all 12,898 genomes.
 ########################
-count_guilds = function(d, label) tibble::tibble(guild = guild_cols, subset = label, n_genomes = nrow(d),
-                                                 n_members = sapply(guild_cols, function(x) sum(d[[x]])),
-                                                 percent = round(100 * n_members / n_genomes, 1))
-summary_tbl = dplyr::bind_rows(
-  count_guilds(out, "all genomes"),
-  count_guilds(out %>% dplyr::filter(passes_comp50cont25), "comp>=50, cont<=25"),
-  count_guilds(out %>% dplyr::filter(drep_winner), "dRep winners (6,216)"))
-write.table(summary_tbl, file.path(out_dir, "ecosysguilds_summary.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
-message(nrow(out), " genomes; ", length(guild_cols), " guilds; ", length(select_traits), " traits, ",
-        length(select_rules), " rules, ", length(select_genes), " genes carried for checking")
-print(summary_tbl %>% dplyr::select(guild, subset, n_members, percent) %>%
-        tidyr::pivot_wider(names_from = subset, values_from = c(n_members, percent)) %>% as.data.frame())
+final_cols = c("H1", "H2", "H4", "H5", "H6", "H7", "A1", "A2", "A3", "A5")
+previous_cols = c("ETC", "heterotroph", "fermentation", "denitrification", "ammonia_oxidation", "nitrite_oxidation",
+                  "nitrogenfixation", "aerobic_diazotroph", "anaerobic_diazotroph", "methane_oxidation",
+                  "acetoclastic_methanogenesis", "hydrogenotrophic_methanogenesis", "noETC", "heterotroph_withETC")
+component_cols = c("heterotrophy_core", "heterotrophy_weak", "terminal_oxidase")
+stopifnot(all(c(final_cols, previous_cols, component_cols) %in% guild_cols))
+role_of = function(x) ifelse(x %in% final_cols, "final", ifelse(x %in% previous_cols, "previous",
+                        ifelse(x %in% component_cols, "component", "variant")))
+guild_of = function(x) { m = regmatches(x, regexpr("^[HA][0-9]", x)); out = rep(NA_character_, length(x)); out[grepl("^[HA][0-9]", x)] = m; out }
+win_out = out %>% dplyr::filter(drep_winner)
+summary_tbl = tibble::tibble(guild = guild_cols, role = role_of(guild_cols), ecosys_guild = guild_of(guild_cols)) %>%
+  dplyr::left_join(ecosys_guild_key %>% dplyr::select(guild_id, ecosys_name), by = c("ecosys_guild" = "guild_id")) %>%
+  dplyr::mutate(winners_n = sapply(guild, function(x) sum(win_out[[x]])),
+                winners_pct = round(100 * winners_n / nrow(win_out), 2),
+                all_n = sapply(guild, function(x) sum(out[[x]])),
+                all_pct = round(100 * all_n / nrow(out), 2),
+                role = factor(role, levels = c("final", "variant", "component", "previous"))) %>%
+  dplyr::arrange(role, match(ecosys_guild, final_cols), dplyr::desc(guild %in% final_cols), guild) %>%
+  dplyr::mutate(role = as.character(role))
+write.table(summary_tbl, file.path(out_dir, "ecosysguilds_summary.tsv"), sep = "\t", quote = FALSE, row.names = FALSE, na = "")
+message(nrow(out), " genomes; ", length(guild_cols), " guild columns (", length(final_cols), " final); ", length(select_traits),
+        " traits, ", length(select_rules), " rules, ", length(select_genes), " genes carried for checking")
+print(as.data.frame(summary_tbl %>% dplyr::filter(role == "final")), row.names = FALSE)

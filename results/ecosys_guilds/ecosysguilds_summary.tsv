@@ -1,130 +1,51 @@
-guild	subset	n_genomes	n_members	percent
-ETC	all genomes	12898	12626	97.9
-heterotroph	all genomes	12898	9303	72.1
-fermentation	all genomes	12898	2242	17.4
-denitrification	all genomes	12898	4396	34.1
-ammonia_oxidation	all genomes	12898	539	4.2
-nitrite_oxidation	all genomes	12898	961	7.5
-nitrogenfixation	all genomes	12898	237	1.8
-aerobic_diazotroph	all genomes	12898	236	1.8
-anaerobic_diazotroph	all genomes	12898	1	0
-methane_oxidation	all genomes	12898	128	1
-acetoclastic_methanogenesis	all genomes	12898	15	0.1
-hydrogenotrophic_methanogenesis	all genomes	12898	15	0.1
-noETC	all genomes	12898	272	2.1
-heterotroph_withETC	all genomes	12898	9283	72
-heterotrophy_core	all genomes	12898	4275	33.1
-heterotrophy_weak	all genomes	12898	8420	65.3
-terminal_oxidase	all genomes	12898	7082	54.9
-H1_obligate_aerobes	all genomes	12898	2924	22.7
-H2_facultative_anaerobes	all genomes	12898	885	6.9
-H2_facultative_anaerobes_catalyticNO3	all genomes	12898	977	7.6
-H2	all genomes	12898	885	6.9
-H1	all genomes	12898	2924	22.7
-H4_acetogenic_fermenters	all genomes	12898	813	6.3
-H4_fermenters_altproducts	all genomes	12898	868	6.7
-H4_fermenters_H2evolving	all genomes	12898	78	0.6
-H4	all genomes	12898	813	6.3
-H5_acetotrophic_methanogens	all genomes	12898	2	0
-H5_genome_only	all genomes	12898	8	0.1
-H5	all genomes	12898	2	0
-H6_aerobic_N2_fixers	all genomes	12898	34	0.3
-H6	all genomes	12898	34	0.3
-H7_anaerobic_N2_fixers	all genomes	12898	30	0.2
-H7_no_acetate	all genomes	12898	67	0.5
-H7	all genomes	12898	30	0.2
-H1_not_bd_fermenter	all genomes	12898	2764	21.4
-H6_not_bd_fermenter	all genomes	12898	31	0.2
-H1_obligate_aerobes_exclusive	all genomes	12898	2034	15.8
-A1_ammonia_oxidizers	all genomes	12898	539	4.2
-A1_with_taxonomy_rescue	all genomes	12898	580	4.5
-A1	all genomes	12898	539	4.2
-A2_nitrite_oxidizers	all genomes	12898	59	0.5
-A2_with_putative	all genomes	12898	145	1.1
-A2	all genomes	12898	59	0.5
-ETC	comp>=50, cont<=25	12886	12623	98
-heterotroph	comp>=50, cont<=25	12886	9299	72.2
-fermentation	comp>=50, cont<=25	12886	2240	17.4
-denitrification	comp>=50, cont<=25	12886	4396	34.1
-ammonia_oxidation	comp>=50, cont<=25	12886	539	4.2
-nitrite_oxidation	comp>=50, cont<=25	12886	961	7.5
-nitrogenfixation	comp>=50, cont<=25	12886	237	1.8
-aerobic_diazotroph	comp>=50, cont<=25	12886	236	1.8
-anaerobic_diazotroph	comp>=50, cont<=25	12886	1	0
-methane_oxidation	comp>=50, cont<=25	12886	128	1
-acetoclastic_methanogenesis	comp>=50, cont<=25	12886	15	0.1
-hydrogenotrophic_methanogenesis	comp>=50, cont<=25	12886	15	0.1
-noETC	comp>=50, cont<=25	12886	263	2
-heterotroph_withETC	comp>=50, cont<=25	12886	9280	72
-heterotrophy_core	comp>=50, cont<=25	12886	4273	33.2
-heterotrophy_weak	comp>=50, cont<=25	12886	8416	65.3
-terminal_oxidase	comp>=50, cont<=25	12886	7080	54.9
-H1_obligate_aerobes	comp>=50, cont<=25	12886	2923	22.7
-H2_facultative_anaerobes	comp>=50, cont<=25	12886	885	6.9
-H2_facultative_anaerobes_catalyticNO3	comp>=50, cont<=25	12886	977	7.6
-H2	comp>=50, cont<=25	12886	885	6.9
-H1	comp>=50, cont<=25	12886	2923	22.7
-H4_acetogenic_fermenters	comp>=50, cont<=25	12886	813	6.3
-H4_fermenters_altproducts	comp>=50, cont<=25	12886	868	6.7
-H4_fermenters_H2evolving	comp>=50, cont<=25	12886	78	0.6
-H4	comp>=50, cont<=25	12886	813	6.3
-H5_acetotrophic_methanogens	comp>=50, cont<=25	12886	2	0
-H5_genome_only	comp>=50, cont<=25	12886	8	0.1
-H5	comp>=50, cont<=25	12886	2	0
-H6_aerobic_N2_fixers	comp>=50, cont<=25	12886	34	0.3
-H6	comp>=50, cont<=25	12886	34	0.3
-H7_anaerobic_N2_fixers	comp>=50, cont<=25	12886	30	0.2
-H7_no_acetate	comp>=50, cont<=25	12886	67	0.5
-H7	comp>=50, cont<=25	12886	30	0.2
-H1_not_bd_fermenter	comp>=50, cont<=25	12886	2763	21.4
-H6_not_bd_fermenter	comp>=50, cont<=25	12886	31	0.2
-H1_obligate_aerobes_exclusive	comp>=50, cont<=25	12886	2033	15.8
-A1_ammonia_oxidizers	comp>=50, cont<=25	12886	539	4.2
-A1_with_taxonomy_rescue	comp>=50, cont<=25	12886	580	4.5
-A1	comp>=50, cont<=25	12886	539	4.2
-A2_nitrite_oxidizers	comp>=50, cont<=25	12886	59	0.5
-A2_with_putative	comp>=50, cont<=25	12886	145	1.1
-A2	comp>=50, cont<=25	12886	59	0.5
-ETC	dRep winners (6,216)	6216	6056	97.4
-heterotroph	dRep winners (6,216)	6216	4534	72.9
-fermentation	dRep winners (6,216)	6216	1034	16.6
-denitrification	dRep winners (6,216)	6216	1833	29.5
-ammonia_oxidation	dRep winners (6,216)	6216	260	4.2
-nitrite_oxidation	dRep winners (6,216)	6216	372	6
-nitrogenfixation	dRep winners (6,216)	6216	123	2
-aerobic_diazotroph	dRep winners (6,216)	6216	122	2
-anaerobic_diazotroph	dRep winners (6,216)	6216	1	0
-methane_oxidation	dRep winners (6,216)	6216	61	1
-acetoclastic_methanogenesis	dRep winners (6,216)	6216	9	0.1
-hydrogenotrophic_methanogenesis	dRep winners (6,216)	6216	9	0.1
-noETC	dRep winners (6,216)	6216	160	2.6
-heterotroph_withETC	dRep winners (6,216)	6216	4524	72.8
-heterotrophy_core	dRep winners (6,216)	6216	2121	34.1
-heterotrophy_weak	dRep winners (6,216)	6216	4060	65.3
-terminal_oxidase	dRep winners (6,216)	6216	3279	52.8
-H1_obligate_aerobes	dRep winners (6,216)	6216	1414	22.7
-H2_facultative_anaerobes	dRep winners (6,216)	6216	379	6.1
-H2_facultative_anaerobes_catalyticNO3	dRep winners (6,216)	6216	417	6.7
-H2	dRep winners (6,216)	6216	379	6.1
-H1	dRep winners (6,216)	6216	1414	22.7
-H4_acetogenic_fermenters	dRep winners (6,216)	6216	372	6
-H4_fermenters_altproducts	dRep winners (6,216)	6216	395	6.4
-H4_fermenters_H2evolving	dRep winners (6,216)	6216	50	0.8
-H4	dRep winners (6,216)	6216	372	6
-H5_acetotrophic_methanogens	dRep winners (6,216)	6216	1	0
-H5_genome_only	dRep winners (6,216)	6216	6	0.1
-H5	dRep winners (6,216)	6216	1	0
-H6_aerobic_N2_fixers	dRep winners (6,216)	6216	13	0.2
-H6	dRep winners (6,216)	6216	13	0.2
-H7_anaerobic_N2_fixers	dRep winners (6,216)	6216	17	0.3
-H7_no_acetate	dRep winners (6,216)	6216	34	0.5
-H7	dRep winners (6,216)	6216	17	0.3
-H1_not_bd_fermenter	dRep winners (6,216)	6216	1335	21.5
-H6_not_bd_fermenter	dRep winners (6,216)	6216	10	0.2
-H1_obligate_aerobes_exclusive	dRep winners (6,216)	6216	1031	16.6
-A1_ammonia_oxidizers	dRep winners (6,216)	6216	260	4.2
-A1_with_taxonomy_rescue	dRep winners (6,216)	6216	284	4.6
-A1	dRep winners (6,216)	6216	260	4.2
-A2_nitrite_oxidizers	dRep winners (6,216)	6216	31	0.5
-A2_with_putative	dRep winners (6,216)	6216	58	0.9
-A2	dRep winners (6,216)	6216	31	0.5
+guild	role	ecosys_guild	ecosys_name	winners_n	winners_pct	all_n	all_pct
+H1	final	H1	obligate aerobes	1414	22.75	2924	22.67
+H2	final	H2	facultative anaerobes	379	6.1	885	6.86
+H4	final	H4	acetogenic fermenters	404	6.5	914	7.09
+H5	final	H5	acetotrophic methanogens	1	0.02	2	0.02
+H6	final	H6	aerobic N2 fixers	13	0.21	36	0.28
+H7	final	H7	anaerobic (acetogenic) N2 fixers	17	0.27	31	0.24
+A1	final	A1	NH4 oxidizers	260	4.18	539	4.18
+A2	final	A2	NO2 oxidizers	31	0.5	59	0.46
+A3	final	A3	CH4 oxidizers	24	0.39	34	0.26
+A5	final	A5	H2-trophic methanogens	7	0.11	7	0.05
+H1_not_bd_fermenter	variant	H1	obligate aerobes	1329	21.38	2755	21.36
+H1_obligate_aerobes	variant	H1	obligate aerobes	1414	22.75	2924	22.67
+H1_obligate_aerobes_exclusive	variant	H1	obligate aerobes	1031	16.59	2033	15.76
+H2_facultative_anaerobes	variant	H2	facultative anaerobes	379	6.1	885	6.86
+H2_facultative_anaerobes_catalyticNO3	variant	H2	facultative anaerobes	417	6.71	977	7.57
+H4_acetogenic_fermenters	variant	H4	acetogenic fermenters	404	6.5	914	7.09
+H4_fermenters_H2evolving	variant	H4	acetogenic fermenters	55	0.88	96	0.74
+H4_fermenters_altproducts	variant	H4	acetogenic fermenters	429	6.9	978	7.58
+H5_acetotrophic_methanogens	variant	H5	acetotrophic methanogens	1	0.02	2	0.02
+H5_genome_only	variant	H5	acetotrophic methanogens	6	0.1	8	0.06
+H6_aerobic_N2_fixers	variant	H6	aerobic N2 fixers	13	0.21	36	0.28
+H6_not_bd_fermenter	variant	H6	aerobic N2 fixers	10	0.16	32	0.25
+H7_anaerobic_N2_fixers	variant	H7	anaerobic (acetogenic) N2 fixers	17	0.27	31	0.24
+H7_no_acetate	variant	H7	anaerobic (acetogenic) N2 fixers	35	0.56	71	0.55
+A1_ammonia_oxidizers	variant	A1	NH4 oxidizers	260	4.18	539	4.18
+A1_with_taxonomy_rescue	variant	A1	NH4 oxidizers	284	4.57	580	4.5
+A2_nitrite_oxidizers	variant	A2	NO2 oxidizers	31	0.5	59	0.46
+A2_with_putative	variant	A2	NO2 oxidizers	58	0.93	145	1.12
+A3_known_families	variant	A3	CH4 oxidizers	18	0.29	19	0.15
+A3_methane_oxidizers	variant	A3	CH4 oxidizers	24	0.39	34	0.26
+A3_pmo_only	variant	A3	CH4 oxidizers	61	0.98	128	0.99
+A5_complete_mcr	variant	A5	H2-trophic methanogens	4	0.06	4	0.03
+A5_hydrogenotrophic_methanogens	variant	A5	H2-trophic methanogens	7	0.11	7	0.05
+heterotrophy_core	component			2121	34.12	4275	33.14
+heterotrophy_weak	component			4060	65.32	8420	65.28
+terminal_oxidase	component			3279	52.75	7082	54.91
+ETC	previous			6056	97.43	12626	97.89
+acetoclastic_methanogenesis	previous			9	0.14	15	0.12
+aerobic_diazotroph	previous			122	1.96	236	1.83
+ammonia_oxidation	previous			260	4.18	539	4.18
+anaerobic_diazotroph	previous			1	0.02	1	0.01
+denitrification	previous			1833	29.49	4396	34.08
+fermentation	previous			1034	16.63	2242	17.38
+heterotroph	previous			4534	72.94	9303	72.13
+heterotroph_withETC	previous			4524	72.78	9283	71.97
+hydrogenotrophic_methanogenesis	previous			9	0.14	15	0.12
+methane_oxidation	previous			61	0.98	128	0.99
+nitrite_oxidation	previous			372	5.98	961	7.45
+nitrogenfixation	previous			123	1.98	237	1.84
+noETC	previous			160	2.57	272	2.11
