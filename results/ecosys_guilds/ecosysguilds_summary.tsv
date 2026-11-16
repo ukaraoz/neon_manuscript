@@ -1,14 +1,14 @@
 guild	role	ecosys_guild	ecosys_name	winners_n	winners_pct	all_n	all_pct
-H1	final	H1	obligate aerobes	1414	22.75	2924	22.67
-H2	final	H2	facultative anaerobes	379	6.1	885	6.86
-H4	final	H4	acetogenic fermenters	404	6.5	914	7.09
-H5	final	H5	acetotrophic methanogens	1	0.02	2	0.02
-H6	final	H6	aerobic N2 fixers	13	0.21	36	0.28
-H7	final	H7	anaerobic (acetogenic) N2 fixers	17	0.27	31	0.24
-A1	final	A1	NH4 oxidizers	260	4.18	539	4.18
-A2	final	A2	NO2 oxidizers	31	0.5	59	0.46
-A3	final	A3	CH4 oxidizers	24	0.39	34	0.26
-A5	final	A5	H2-trophic methanogens	7	0.11	7	0.05
+guild_H1_obligate_aerobes	final	H1	obligate aerobes	1414	22.75	2924	22.67
+guild_H2_facultative_anaerobes	final	H2	facultative anaerobes	379	6.1	885	6.86
+guild_H4_acetogenic_fermenters	final	H4	acetogenic fermenters	404	6.5	914	7.09
+guild_H5_acetotrophic_methanogens	final	H5	acetotrophic methanogens	1	0.02	2	0.02
+guild_H6_aerobic_N2_fixers	final	H6	aerobic N2 fixers	13	0.21	36	0.28
+guild_H7_anaerobic_N2_fixers	final	H7	anaerobic (acetogenic) N2 fixers	17	0.27	31	0.24
+guild_A1_NH4_oxidizers	final	A1	NH4 oxidizers	260	4.18	539	4.18
+guild_A2_NO2_oxidizers	final	A2	NO2 oxidizers	31	0.5	59	0.46
+guild_A3_CH4_oxidizers	final	A3	CH4 oxidizers	24	0.39	34	0.26
+guild_A5_H2trophic_methanogens	final	A5	H2-trophic methanogens	7	0.11	7	0.05
 H1_not_bd_fermenter	variant	H1	obligate aerobes	1329	21.38	2755	21.36
 H1_obligate_aerobes	variant	H1	obligate aerobes	1414	22.75	2924	22.67
 H1_obligate_aerobes_exclusive	variant	H1	obligate aerobes	1031	16.59	2033	15.76

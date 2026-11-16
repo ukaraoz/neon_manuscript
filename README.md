@@ -251,6 +251,11 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   | A3 | CH₄ oxidizers | curated pmo call & methanol dehydrogenase (`mxa` ∣ `xoxF`) | 24 |
   | A5 | H₂-trophic methanogens | methanogen genes & hydrogenotrophic methanogen family | 7 |
 
+- **Final guild columns in the outputs** are named `guild_H1_obligate_aerobes`, `guild_H2_facultative_anaerobes`,
+  `guild_H4_acetogenic_fermenters`, `guild_H5_acetotrophic_methanogens`, `guild_H6_aerobic_N2_fixers`,
+  `guild_H7_anaerobic_N2_fixers`, `guild_A1_NH4_oxidizers`, `guild_A2_NO2_oxidizers`, `guild_A3_CH4_oxidizers` and
+  `guild_A5_H2trophic_methanogens`, both in the script and in the outputs. Columns without the `guild_` prefix
+  (e.g. `H1_obligate_aerobes`, `H4_fermenters_altproducts`) are alternative definitions.
 - **Switches** (top of each section; defaults keep overlap between guilds): `h2_nitrate`, `h4_products`,
   `h4_require_h2`, `h5_taxonomy`, `h6_nitrogenase`, `h7_require_acetate`, `oxidase_exclusive` and `h1_exclusive`
   (exclusivity between H1/H4 and H6/H7, and of H1 vs H2/H6/H7), `a1_taxonomy_rescue`, `comammox_guild`,

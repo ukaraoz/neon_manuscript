@@ -42,17 +42,17 @@ read_tsv = function(f) read.table(f, header = TRUE, sep = "\t", check.names = FA
 ########################
 ecosys_guild_key = tibble::tribble(
   ~guild_id, ~ecosys_complex, ~ecosys_K, ~ecosys_N, ~ecosys_name,             ~nitro_f_lines,    ~microtrait_group,                 ~guild_column,
-  "H1",      "heterotroph",   "0-4",     1L,        "obligate aerobes",       "L696-700",        "heterotroph",                     "H1",
-  "H2",      "heterotroph",   "0-4",     2L,        "facultative anaerobes",  "L697; L1413",     "denitrification",                 "H2",
+  "H1",      "heterotroph",   "0-4",     1L,        "obligate aerobes",       "L696-700",        "heterotroph",                     "guild_H1_obligate_aerobes",
+  "H2",      "heterotroph",   "0-4",     2L,        "facultative anaerobes",  "L697; L1413",     "denitrification",                 "guild_H2_facultative_anaerobes",
   "H3",      "heterotroph",   "0-4",     3L,        "fungi",                  "L697",            NA,                                NA,
-  "H4",      "heterotroph",   "0-4",     4L,        "acetogenic fermenters",  "L781-792",        NA,                                "H4",
-  "H5",      "heterotroph",   "0-4",     5L,        "acetotrophic methanogens","L849-861",       "acetoclastic methanogenesis",     "H5",
-  "H6",      "heterotroph",   "0-4",     6L,        "aerobic N2 fixers",      "L698; L2111",     "aerobic diazotroph",              "H6",
-  "H7",      "heterotroph",   "0-4",     7L,        "anaerobic (acetogenic) N2 fixers", "L782; L2111", "anaerobic diazotroph",      "H7",
-  "A1",      "autotroph",     "5",       1L,        "NH4 oxidizers",          "L909-916; L1635", "ammonia oxidation",               "A1",
-  "A2",      "autotroph",     "5",       2L,        "NO2 oxidizers",          "L909-910; L1015", "nitrite oxidation",               "A2",
-  "A3",      "autotroph",     "5",       3L,        "CH4 oxidizers",          "L909-910; L1126", "methane oxidation",               "A3",
-  "A5",      "autotroph",     "5",       5L,        "H2-trophic methanogens", "L909-910; L1093", "hydrogenotrophic methanogenesis", "A5")
+  "H4",      "heterotroph",   "0-4",     4L,        "acetogenic fermenters",  "L781-792",        NA,                                "guild_H4_acetogenic_fermenters",
+  "H5",      "heterotroph",   "0-4",     5L,        "acetotrophic methanogens","L849-861",       "acetoclastic methanogenesis",     "guild_H5_acetotrophic_methanogens",
+  "H6",      "heterotroph",   "0-4",     6L,        "aerobic N2 fixers",      "L698; L2111",     "aerobic diazotroph",              "guild_H6_aerobic_N2_fixers",
+  "H7",      "heterotroph",   "0-4",     7L,        "anaerobic (acetogenic) N2 fixers", "L782; L2111", "anaerobic diazotroph",      "guild_H7_anaerobic_N2_fixers",
+  "A1",      "autotroph",     "5",       1L,        "NH4 oxidizers",          "L909-916; L1635", "ammonia oxidation",               "guild_A1_NH4_oxidizers",
+  "A2",      "autotroph",     "5",       2L,        "NO2 oxidizers",          "L909-910; L1015", "nitrite oxidation",               "guild_A2_NO2_oxidizers",
+  "A3",      "autotroph",     "5",       3L,        "CH4 oxidizers",          "L909-910; L1126", "methane oxidation",               "guild_A3_CH4_oxidizers",
+  "A5",      "autotroph",     "5",       5L,        "H2-trophic methanogens", "L909-910; L1093", "hydrogenotrophic methanogenesis", "guild_A5_H2trophic_methanogens")
 # autotroph N = 4 is not used in nitro.f; Li et al. building blocks "ETC" and "nitrogen fixation" are not guilds
 #
 # H4 acetogenic fermenters as coded in nitro.f (GitHub 50573b6f; shares the branch with H7 anaerobic N2 fixers):
@@ -272,8 +272,8 @@ dnf$`dnf:nsteps_catalytic` = as.integer(dnf$`dnf:NO3_NO2_catalytic` + rowSums(la
 guilds = dplyr::bind_cols(guilds, dnf) %>%
   dplyr::mutate(H2_facultative_anaerobes = as.integer(heterotrophy_core == 1 & terminal_oxidase == 1 & `dnf:nsteps_complete` >= 1),
                 H2_facultative_anaerobes_catalyticNO3 = as.integer(heterotrophy_core == 1 & terminal_oxidase == 1 & `dnf:nsteps_catalytic` >= 1),
-                H2 = if (h2_nitrate == "catalytic") H2_facultative_anaerobes_catalyticNO3 else H2_facultative_anaerobes,
-                H1 = H1_obligate_aerobes)   # provisional; final H1 (exclusive / bd-oxidase options) is set in 5e
+                guild_H2_facultative_anaerobes = if (h2_nitrate == "catalytic") H2_facultative_anaerobes_catalyticNO3 else H2_facultative_anaerobes,
+                guild_H1_obligate_aerobes = H1_obligate_aerobes)   # provisional; final H1 (exclusive / bd-oxidase options) is set in 5e
 hcore_cols = c(hcore_cols, colnames(dnf))
 wn = guilds$id %in% drep_winners
 pw = function(v) 100 * mean(v[wn] == 1)
@@ -284,7 +284,7 @@ message(sprintf("winners: >=1 denitrification step %.1f%% (complete NO3) / %.1f%
                 pw(guilds$`dnf:nsteps_complete` >= 1), pw(guilds$`dnf:nsteps_catalytic` >= 1),
                 pw(guilds$H2_facultative_anaerobes), pw(guilds$H2_facultative_anaerobes_catalyticNO3), h2_nitrate))
 message(sprintf("winners: H1 %.1f%%; H1 & H2 overlap %.1f%%",
-                pw(guilds$H1_obligate_aerobes), pw(guilds$H1_obligate_aerobes == 1 & guilds$H2 == 1)))
+                pw(guilds$H1_obligate_aerobes), pw(guilds$H1_obligate_aerobes == 1 & guilds$guild_H2_facultative_anaerobes == 1)))
 
 ########################
 # 4. Autotroph guilds A1-A3 (defined before H4-H7, whose not-autotroph exclusion uses them)
@@ -351,19 +351,19 @@ a1$`a1:co2_fixation` = as.integer(ifelse(aoa_fam, hp4hb, ifelse(nitrospira_fam, 
 guilds = dplyr::bind_cols(guilds, a1) %>%
   dplyr::mutate(A1_ammonia_oxidizers = `a1:amo_curated`,
                 A1_with_taxonomy_rescue = as.integer(`a1:amo_curated` == 1 | `a1:rescued` == 1),
-                A1 = if (a1_taxonomy_rescue) A1_with_taxonomy_rescue else A1_ammonia_oxidizers)
+                guild_A1_NH4_oxidizers = if (a1_taxonomy_rescue) A1_with_taxonomy_rescue else A1_ammonia_oxidizers)
 hcore_cols = unique(c(hcore_cols, colnames(a1)))
 message(sprintf("winners: A1 with lineage-appropriate CO2 fixation (a1:co2_fixation) %d of %d (AOA %d/%d, comammox %d/%d)",
-                sum(guilds$A1[wn] == 1 & guilds$`a1:co2_fixation`[wn] == 1), sum(guilds$A1[wn] == 1),
+                sum(guilds$guild_A1_NH4_oxidizers[wn] == 1 & guilds$`a1:co2_fixation`[wn] == 1), sum(guilds$guild_A1_NH4_oxidizers[wn] == 1),
                 sum(guilds$`a1:AOA`[wn] == 1 & guilds$`a1:co2_fixation`[wn] == 1), sum(guilds$`a1:AOA`[wn] == 1),
                 sum(guilds$`a1:comammox`[wn] == 1 & guilds$`a1:co2_fixation`[wn] == 1), sum(guilds$`a1:comammox`[wn] == 1)))
 message(sprintf("winners: A1 %d (%s); curated %d (AOA %d, AOB %d, comammox %d; other %d); with taxonomy rescue %d (+%d); A1 with nirK %d; comammox_guild = %s",
-                sum(guilds$A1[wn] == 1), if (a1_taxonomy_rescue) "with taxonomy rescue" else "curated amo",
+                sum(guilds$guild_A1_NH4_oxidizers[wn] == 1), if (a1_taxonomy_rescue) "with taxonomy rescue" else "curated amo",
                 sum(guilds$A1_ammonia_oxidizers[wn] == 1), sum(guilds$`a1:AOA`[wn] == 1), sum(guilds$`a1:AOB`[wn] == 1),
                 sum(guilds$`a1:comammox`[wn] == 1),
                 sum(guilds$A1_ammonia_oxidizers[wn] == 1 & guilds$`a1:AOA`[wn] == 0 & guilds$`a1:AOB`[wn] == 0 & guilds$`a1:comammox`[wn] == 0),
                 sum(guilds$A1_with_taxonomy_rescue[wn] == 1), sum(guilds$`a1:rescued`[wn] == 1),
-                sum(guilds$A1[wn] == 1 & guilds$`a1:nirK`[wn] == 1), comammox_guild))
+                sum(guilds$guild_A1_NH4_oxidizers[wn] == 1 & guilds$`a1:nirK`[wn] == 1), comammox_guild))
 
 ########################
 # 4b. A2 nitrite (NO2) oxidizers
@@ -404,14 +404,14 @@ guilds = dplyr::bind_cols(guilds, a2) %>%
   dplyr::mutate(A2_nitrite_oxidizers = as.integer(`a2:nxr` == 1 & nitrospira_fam &
                                                     (`a1:comammox` == 0 | comammox_guild == "both")),
                 A2_with_putative = as.integer(A2_nitrite_oxidizers == 1 | `a2:putative_NOB` == 1),
-                A2 = if (a2_putative) A2_with_putative else A2_nitrite_oxidizers)
+                guild_A2_NO2_oxidizers = if (a2_putative) A2_with_putative else A2_nitrite_oxidizers)
 hcore_cols = unique(c(hcore_cols, colnames(a2)))
 message(sprintf("winners: A2 %d (%s; comammox_guild = %s); Nitrospiraceae canonical %d + comammox with nxr %d; putative NOB %d; previous nitrite_oxidation %d; A2 with CO2 fixation %d; A1 & A2 overlap %d",
-                sum(guilds$A2[wn] == 1), if (a2_putative) "with putative NOB" else "Nitrospiraceae only", comammox_guild,
+                sum(guilds$guild_A2_NO2_oxidizers[wn] == 1), if (a2_putative) "with putative NOB" else "Nitrospiraceae only", comammox_guild,
                 sum(guilds$`a2:nxr`[wn] == 1 & nitrospira_fam[wn] & guilds$`a1:comammox`[wn] == 0),
                 sum(guilds$`a2:nxr`[wn] == 1 & guilds$`a1:comammox`[wn] == 1),
                 sum(guilds$`a2:putative_NOB`[wn] == 1), sum(guilds$nitrite_oxidation[wn] == 1),
-                sum(guilds$A2[wn] == 1 & guilds$`a2:co2_fixation`[wn] == 1), sum(guilds$A1[wn] == 1 & guilds$A2[wn] == 1)))
+                sum(guilds$guild_A2_NO2_oxidizers[wn] == 1 & guilds$`a2:co2_fixation`[wn] == 1), sum(guilds$guild_A1_NH4_oxidizers[wn] == 1 & guilds$guild_A2_NO2_oxidizers[wn] == 1)))
 
 ########################
 # 4c. A3 methane (CH4) oxidizers
@@ -456,10 +456,10 @@ guilds = dplyr::bind_cols(guilds, a3) %>%
   dplyr::mutate(A3_methane_oxidizers = as.integer(`a3:pmo` == 1 & `a3:MDH` == 1),
                 A3_pmo_only = `a3:pmo`,
                 A3_known_families = as.integer(`a3:pmo` == 1 & `a3:methanotroph_family` == 1),
-                A3 = switch(a3_rule, pmo_mdh = A3_methane_oxidizers, pmo = A3_pmo_only, taxonomy = A3_known_families))
+                guild_A3_CH4_oxidizers = switch(a3_rule, pmo_mdh = A3_methane_oxidizers, pmo = A3_pmo_only, taxonomy = A3_known_families))
 hcore_cols = unique(c(hcore_cols, colnames(a3)))
 message(sprintf("winners: A3 %d (a3_rule = %s); pmo & MDH %d, pmo only %d, pmo & known family %d; sMMO %d; ANME %d",
-                sum(guilds$A3[wn] == 1), a3_rule, sum(guilds$A3_methane_oxidizers[wn] == 1), sum(guilds$A3_pmo_only[wn] == 1),
+                sum(guilds$guild_A3_CH4_oxidizers[wn] == 1), a3_rule, sum(guilds$A3_methane_oxidizers[wn] == 1), sum(guilds$A3_pmo_only[wn] == 1),
                 sum(guilds$A3_known_families[wn] == 1), sum(guilds$`a3:sMMO`[wn] == 1), sum(guilds$`a3:ANME`[wn] == 1)))
 
 ########################
@@ -510,20 +510,20 @@ ferm$`ferm:acetylCoA_formation` = as.integer(ferm$`ferm:PFOR` == 1 | ferm$`ferm:
 ferm$`ferm:acetate_formation` = as.integer(ferm$`ferm:ackA` == 1 | ferm$`ferm:acdA` == 1)
 guilds = dplyr::bind_cols(guilds, ferm) %>%
   dplyr::mutate(
-    `ferm:not_autotroph` = as.integer(`ferm:rTCA_aclAB` == 0 & A1 == 0 & A2 == 0 & A3 == 0),
+    `ferm:not_autotroph` = as.integer(`ferm:rTCA_aclAB` == 0 & guild_A1_NH4_oxidizers == 0 & guild_A2_NO2_oxidizers == 0 & guild_A3_CH4_oxidizers == 0),
     H4_acetogenic_fermenters = as.integer(`ferm:acetylCoA_formation` == 1 & `ferm:acetate_formation` == 1 &
                                           `tox:heme_copper` == 0 & `ferm:not_autotroph` == 1),
     H4_fermenters_altproducts = as.integer(`ferm:acetylCoA_formation` == 1 & (`ferm:acetate_formation` == 1 | `ferm:alt_products` == 1) &
                                            `tox:heme_copper` == 0 & `ferm:not_autotroph` == 1),
     H4_fermenters_H2evolving = as.integer(H4_acetogenic_fermenters == 1 & `ferm:H2_evolving` == 1),
-    H4 = if (h4_products == "any") H4_fermenters_altproducts else H4_acetogenic_fermenters,
-    H4 = if (h4_require_h2) as.integer(H4 == 1 & `ferm:H2_evolving` == 1) else H4)
+    guild_H4_acetogenic_fermenters = if (h4_products == "any") H4_fermenters_altproducts else H4_acetogenic_fermenters,
+    guild_H4_acetogenic_fermenters = if (h4_require_h2) as.integer(guild_H4_acetogenic_fermenters == 1 & `ferm:H2_evolving` == 1) else guild_H4_acetogenic_fermenters)
 hcore_cols = c(hcore_cols, colnames(ferm), "ferm:acetylCoA_formation", "ferm:acetate_formation", "ferm:not_autotroph")
 hcore_cols = unique(hcore_cols)
 message(sprintf("winners: H4 %.1f%% (acetate) / %.1f%% (any product) / %.1f%% (acetate + H2-evolving hydrogenase); H4 = %s, require H2 = %s; acdA %.1f%%, acdA-only (no ackA) H4 %.1f%%; H4 with H2-evolving hydrogenase %.1f%%; H4 & H1 %.1f%%",
                 pw(guilds$H4_acetogenic_fermenters), pw(guilds$H4_fermenters_altproducts), pw(guilds$H4_fermenters_H2evolving), h4_products, h4_require_h2, pw(guilds$`ferm:acdA`),
                 pw(guilds$H4_acetogenic_fermenters == 1 & guilds$`ferm:ackA` == 0),
-                pw(guilds$H4 == 1 & guilds$`ferm:H2_evolving` == 1), pw(guilds$H4 == 1 & guilds$H1 == 1)))
+                pw(guilds$guild_H4_acetogenic_fermenters == 1 & guilds$`ferm:H2_evolving` == 1), pw(guilds$guild_H4_acetogenic_fermenters == 1 & guilds$guild_H1_obligate_aerobes == 1)))
 
 ########################
 # 5b. H5 acetotrophic (acetoclastic) methanogens
@@ -566,7 +566,7 @@ meth$`meth:methanogen_core` = as.integer(meth$`meth:mcr_complete` == 1 & meth$`m
 guilds = dplyr::bind_cols(guilds, meth) %>%
   dplyr::mutate(H5_acetotrophic_methanogens = as.integer(`meth:methanogen_core` == 1 & `meth:acetoclastic_family` == 1),
                 H5_genome_only = as.integer(`meth:methanogen_core` == 1 & `meth:acetate_activation` == 1),
-                H5 = if (h5_taxonomy) H5_acetotrophic_methanogens else H5_genome_only)
+                guild_H5_acetotrophic_methanogens = if (h5_taxonomy) H5_acetotrophic_methanogens else H5_genome_only)
 hcore_cols = unique(c(hcore_cols, colnames(meth)))
 message(sprintf("winners: H5 %d genomes (taxonomy) / %d (genome only); H5 = %s; Li et al. acetoclastic %d; mcr complete %d; methanogen core %d; ANME (Methanoperedenaceae) %d",
                 sum(guilds$H5_acetotrophic_methanogens[wn] == 1), sum(guilds$H5_genome_only[wn] == 1),
@@ -603,10 +603,10 @@ nfix = tibble::tibble(
 nfix$`nfix:nitrogenase` = if (h6_nitrogenase == "complete") nfix$`nfix:nitrogenase_complete` else nfix$`nfix:nitrogenase_partial`
 guilds = dplyr::bind_cols(guilds, nfix) %>%
   dplyr::mutate(H6_aerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & H1_obligate_aerobes == 1 & `ferm:not_autotroph` == 1),
-                H6 = H6_aerobic_N2_fixers)
+                guild_H6_aerobic_N2_fixers = H6_aerobic_N2_fixers)
 hcore_cols = unique(c(hcore_cols, colnames(nfix)))
 message(sprintf("winners: H6 %d genomes (nitrogenase = %s); nitrogenase partial %d / complete %d; nitrogenase & H1 %d; Li et al. aerobic diazotroph %d",
-                sum(guilds$H6[wn] == 1), h6_nitrogenase, sum(guilds$`nfix:nitrogenase_partial`[wn] == 1), sum(guilds$`nfix:nitrogenase_complete`[wn] == 1),
+                sum(guilds$guild_H6_aerobic_N2_fixers[wn] == 1), h6_nitrogenase, sum(guilds$`nfix:nitrogenase_partial`[wn] == 1), sum(guilds$`nfix:nitrogenase_complete`[wn] == 1),
                 sum(guilds$`nfix:nitrogenase`[wn] == 1 & guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$aerobic_diazotroph[wn] == 1)))
 
 ########################
@@ -633,14 +633,14 @@ message(sprintf("winners: H6 %d genomes (nitrogenase = %s); nitrogenase partial 
 ########################
 h7_require_acetate = TRUE
 guilds = guilds %>%
-  dplyr::mutate(H7_anaerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & H4 == 1),
+  dplyr::mutate(H7_anaerobic_N2_fixers = as.integer(`nfix:nitrogenase` == 1 & guild_H4_acetogenic_fermenters == 1),
                 H7_no_acetate = as.integer(`nfix:nitrogenase` == 1 & `ferm:acetylCoA_formation` == 1 & `tox:heme_copper` == 0 &
                                              `ferm:not_autotroph` == 1 & `meth:methanogen_core` == 0 & `meth:ANME` == 0),
-                H7 = if (h7_require_acetate) H7_anaerobic_N2_fixers else H7_no_acetate)
+                guild_H7_anaerobic_N2_fixers = if (h7_require_acetate) H7_anaerobic_N2_fixers else H7_no_acetate)
 message(sprintf("winners: H7 %d genomes (%s); with acetate %d / without acetate requirement %d; H6 & H7 overlap %d; Li et al. anaerobic diazotroph %d",
-                sum(guilds$H7[wn] == 1), if (h7_require_acetate) "acetate required" else "no acetate requirement",
+                sum(guilds$guild_H7_anaerobic_N2_fixers[wn] == 1), if (h7_require_acetate) "acetate required" else "no acetate requirement",
                 sum(guilds$H7_anaerobic_N2_fixers[wn] == 1), sum(guilds$H7_no_acetate[wn] == 1),
-                sum(guilds$H6[wn] == 1 & guilds$H7[wn] == 1), sum(guilds$anaerobic_diazotroph[wn] == 1)))
+                sum(guilds$guild_H6_aerobic_N2_fixers[wn] == 1 & guilds$guild_H7_anaerobic_N2_fixers[wn] == 1), sum(guilds$anaerobic_diazotroph[wn] == 1)))
 
 ########################
 # 5e. Exclusivity between guilds (options; overlap is allowed by default)
@@ -661,17 +661,17 @@ message(sprintf("winners: H7 %d genomes (%s); with acetate %d / without acetate 
 ########################
 oxidase_exclusive = FALSE
 guilds = guilds %>%
-  dplyr::mutate(H1_not_bd_fermenter = as.integer(H1_obligate_aerobes == 1 & H4 == 0),
-                H6_not_bd_fermenter = as.integer(H6_aerobic_N2_fixers == 1 & H7 == 0),
-                H1_obligate_aerobes_exclusive = as.integer(H1_obligate_aerobes == 1 & H2 == 0 & H6 == 0 & H7 == 0),
-                H1 = if (oxidase_exclusive) H1_not_bd_fermenter else H1_obligate_aerobes,
-                H1 = if (h1_exclusive) as.integer(H1 == 1 & H2 == 0 & H6 == 0 & H7 == 0) else H1,
-                H6 = if (oxidase_exclusive) H6_not_bd_fermenter else H6_aerobic_N2_fixers)
+  dplyr::mutate(H1_not_bd_fermenter = as.integer(H1_obligate_aerobes == 1 & guild_H4_acetogenic_fermenters == 0),
+                H6_not_bd_fermenter = as.integer(H6_aerobic_N2_fixers == 1 & guild_H7_anaerobic_N2_fixers == 0),
+                H1_obligate_aerobes_exclusive = as.integer(H1_obligate_aerobes == 1 & guild_H2_facultative_anaerobes == 0 & guild_H6_aerobic_N2_fixers == 0 & guild_H7_anaerobic_N2_fixers == 0),
+                guild_H1_obligate_aerobes = if (oxidase_exclusive) H1_not_bd_fermenter else H1_obligate_aerobes,
+                guild_H1_obligate_aerobes = if (h1_exclusive) as.integer(guild_H1_obligate_aerobes == 1 & guild_H2_facultative_anaerobes == 0 & guild_H6_aerobic_N2_fixers == 0 & guild_H7_anaerobic_N2_fixers == 0) else guild_H1_obligate_aerobes,
+                guild_H6_aerobic_N2_fixers = if (oxidase_exclusive) H6_not_bd_fermenter else H6_aerobic_N2_fixers)
 message(sprintf("winners: H1 %d (default %d; not bd-fermenter %d; exclusive of H2/H6/H7 %d) | H6 %d (default %d; not bd-fermenter %d) | oxidase_exclusive = %s, h1_exclusive = %s; overlaps H1&H4 %d, H6&H7 %d",
-                sum(guilds$H1[wn] == 1), sum(guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$H1_not_bd_fermenter[wn] == 1),
-                sum(guilds$H1_obligate_aerobes_exclusive[wn] == 1), sum(guilds$H6[wn] == 1), sum(guilds$H6_aerobic_N2_fixers[wn] == 1),
+                sum(guilds$guild_H1_obligate_aerobes[wn] == 1), sum(guilds$H1_obligate_aerobes[wn] == 1), sum(guilds$H1_not_bd_fermenter[wn] == 1),
+                sum(guilds$H1_obligate_aerobes_exclusive[wn] == 1), sum(guilds$guild_H6_aerobic_N2_fixers[wn] == 1), sum(guilds$H6_aerobic_N2_fixers[wn] == 1),
                 sum(guilds$H6_not_bd_fermenter[wn] == 1), oxidase_exclusive, h1_exclusive,
-                sum(guilds$H1[wn] == 1 & guilds$H4[wn] == 1), sum(guilds$H6[wn] == 1 & guilds$H7[wn] == 1)))
+                sum(guilds$guild_H1_obligate_aerobes[wn] == 1 & guilds$guild_H4_acetogenic_fermenters[wn] == 1), sum(guilds$guild_H6_aerobic_N2_fixers[wn] == 1 & guilds$guild_H7_anaerobic_N2_fixers[wn] == 1)))
 
 ########################
 # 5f. A5 hydrogenotrophic (H2-trophic) methanogens
@@ -711,13 +711,13 @@ a5 = tibble::tibble(
 guilds = dplyr::bind_cols(guilds, a5) %>%
   dplyr::mutate(A5_hydrogenotrophic_methanogens = as.integer(`a5:methanogen_evidence` == 1 & `a5:hydrogenotroph_family` == 1),
                 A5_complete_mcr = as.integer(`meth:mcr_complete` == 1 & `a5:hydrogenotroph_family` == 1),
-                A5 = switch(a5_rule, taxonomy = A5_hydrogenotrophic_methanogens, mcr = A5_complete_mcr,
+                guild_A5_H2trophic_methanogens = switch(a5_rule, taxonomy = A5_hydrogenotrophic_methanogens, mcr = A5_complete_mcr,
                             genes = hydrogenotrophic_methanogenesis))
 hcore_cols = unique(c(hcore_cols, colnames(a5)))
 message(sprintf("winners: A5 %d (a5_rule = %s); taxonomy %d, complete mcr %d, previous trait call %d; methyl-reducing %d; A5 & H5 overlap %d",
-                sum(guilds$A5[wn] == 1), a5_rule, sum(guilds$A5_hydrogenotrophic_methanogens[wn] == 1), sum(guilds$A5_complete_mcr[wn] == 1),
+                sum(guilds$guild_A5_H2trophic_methanogens[wn] == 1), a5_rule, sum(guilds$A5_hydrogenotrophic_methanogens[wn] == 1), sum(guilds$A5_complete_mcr[wn] == 1),
                 sum(guilds$hydrogenotrophic_methanogenesis[wn] == 1), sum(guilds$`a5:methyl_reducing`[wn] == 1),
-                sum(guilds$A5[wn] == 1 & guilds$H5[wn] == 1)))
+                sum(guilds$guild_A5_H2trophic_methanogens[wn] == 1 & guilds$guild_H5_acetotrophic_methanogens[wn] == 1)))
 
 # component-by-component comparison with Li et al.: % of the 6,216 dRep winners (the evaluation set)
 w = guilds$id %in% drep_winners
@@ -786,7 +786,28 @@ previous_cols = c("ETC", "heterotroph", "fermentation", "denitrification", "ammo
                   "nitrogenfixation", "aerobic_diazotroph", "anaerobic_diazotroph", "methane_oxidation",
                   "acetoclastic_methanogenesis", "hydrogenotrophic_methanogenesis", "noETC", "heterotroph_withETC")
 stopifnot(all(previous_cols %in% colnames(out)))
-write.table(out %>% dplyr::select(-dplyr::all_of(previous_cols)), file.path(out_dir, "genome2ecosysguilds.tsv"),
+final_cols = c("guild_H1_obligate_aerobes", "guild_H2_facultative_anaerobes", "guild_H4_acetogenic_fermenters", "guild_H5_acetotrophic_methanogens", "guild_H6_aerobic_N2_fixers", "guild_H7_anaerobic_N2_fixers", "guild_A1_NH4_oxidizers", "guild_A2_NO2_oxidizers", "guild_A3_CH4_oxidizers", "guild_A5_H2trophic_methanogens")
+# column order in genome2ecosysguilds.tsv: genome information, then the 10 final guilds, then for each guild (H1, H2,
+# H4, H5, H6, H7, A1, A2, A3, A5) its alternative definitions and the component calls it is built from, then the
+# microTrait traits, rules (rule:) and genes (gene:) carried as evidence
+by_prefix = function(p) grep(paste0("^", p), colnames(out), value = TRUE)
+guild_blocks = list(
+  H1 = c("H1_obligate_aerobes", "H1_not_bd_fermenter", "H1_obligate_aerobes_exclusive", "heterotrophy_core", by_prefix("hcore:"),
+         "heterotrophy_weak", by_prefix("hweak:"), "terminal_oxidase", by_prefix("tox:")),
+  H2 = c("H2_facultative_anaerobes", "H2_facultative_anaerobes_catalyticNO3", by_prefix("dnf:")),
+  H4 = c("H4_acetogenic_fermenters", "H4_fermenters_altproducts", "H4_fermenters_H2evolving", by_prefix("ferm:")),
+  H5 = c("H5_acetotrophic_methanogens", "H5_genome_only", by_prefix("meth:")),
+  H6 = c("H6_aerobic_N2_fixers", "H6_not_bd_fermenter", by_prefix("nfix:")),
+  H7 = c("H7_anaerobic_N2_fixers", "H7_no_acetate"),
+  A1 = c("A1_ammonia_oxidizers", "A1_with_taxonomy_rescue", by_prefix("a1:")),
+  A2 = c("A2_nitrite_oxidizers", "A2_with_putative", by_prefix("a2:")),
+  A3 = c("A3_methane_oxidizers", "A3_pmo_only", "A3_known_families", by_prefix("a3:")),
+  A5 = c("A5_hydrogenotrophic_methanogens", "A5_complete_mcr", by_prefix("a5:")))
+guild_order = c(final_cols, unlist(guild_blocks, use.names = FALSE))
+stopifnot(!anyDuplicated(guild_order), setequal(guild_order, setdiff(c(guild_cols, hcore_cols), previous_cols)))
+out = out %>% dplyr::relocate(dplyr::all_of(guild_order), .after = optimumT)
+write.table(out %>% dplyr::select(-dplyr::all_of(previous_cols)),
+            file.path(out_dir, "genome2ecosysguilds.tsv"),
             sep = "\t", quote = FALSE, row.names = FALSE, na = "")
 
 ########################
@@ -799,12 +820,11 @@ write.table(out %>% dplyr::select(-dplyr::all_of(previous_cols)), file.path(out_
 #    The previous calls of section 3 are not included (as in genome2ecosysguilds.tsv).
 #    Counts are given for the 6,216 dRep winners (the evaluation set) and for all 12,898 genomes.
 ########################
-final_cols = c("H1", "H2", "H4", "H5", "H6", "H7", "A1", "A2", "A3", "A5")
 component_cols = c("heterotrophy_core", "heterotrophy_weak", "terminal_oxidase")
 stopifnot(all(c(final_cols, previous_cols, component_cols) %in% guild_cols))
 summary_cols = setdiff(guild_cols, previous_cols)
 role_of = function(x) ifelse(x %in% final_cols, "final", ifelse(x %in% component_cols, "component", "variant"))
-guild_of = function(x) { m = regmatches(x, regexpr("^[HA][0-9]", x)); out = rep(NA_character_, length(x)); out[grepl("^[HA][0-9]", x)] = m; out }
+guild_of = function(x) { y = sub("^guild_", "", x); m = regmatches(y, regexpr("^[HA][0-9]", y)); out = rep(NA_character_, length(x)); out[grepl("^[HA][0-9]", y)] = m; out }
 win_out = out %>% dplyr::filter(drep_winner)
 summary_tbl = tibble::tibble(guild = summary_cols, role = role_of(summary_cols), ecosys_guild = guild_of(summary_cols)) %>%
   dplyr::left_join(ecosys_guild_key %>% dplyr::select(guild_id, ecosys_name), by = c("ecosys_guild" = "guild_id")) %>%
@@ -813,9 +833,10 @@ summary_tbl = tibble::tibble(guild = summary_cols, role = role_of(summary_cols),
                 all_n = sapply(guild, function(x) sum(out[[x]])),
                 all_pct = round(100 * all_n / nrow(out), 2),
                 role = factor(role, levels = c("final", "variant", "component"))) %>%
-  dplyr::arrange(role, match(ecosys_guild, final_cols), dplyr::desc(guild %in% final_cols), guild) %>%
+  dplyr::arrange(role, match(ecosys_guild, sub("^guild_([HA][0-9]).*", "\\1", final_cols)), dplyr::desc(guild %in% final_cols), guild) %>%
   dplyr::mutate(role = as.character(role))
-write.table(summary_tbl, file.path(out_dir, "ecosysguilds_summary.tsv"), sep = "\t", quote = FALSE, row.names = FALSE, na = "")
+write.table(summary_tbl, file.path(out_dir, "ecosysguilds_summary.tsv"),
+            sep = "\t", quote = FALSE, row.names = FALSE, na = "")
 message(nrow(out), " genomes; ", length(guild_cols), " guild columns (", length(final_cols), " final); ", length(select_traits),
         " traits, ", length(select_rules), " rules, ", length(select_genes), " genes carried for checking")
 print(as.data.frame(summary_tbl %>% dplyr::filter(role == "final")), row.names = FALSE)
