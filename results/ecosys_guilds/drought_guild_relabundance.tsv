@@ -1,0 +1,463 @@
+guild	sample	drought_site	drought_vegetation	drought_replicate	drought_timepoint	sampling_date	relabundance_pct
+guild_H1_obligate_aerobes	D_i2S_t1	2	conifer	1	T1	2023-06-12	40.4860801742681
+guild_H1_obligate_aerobes	D_iii2S_t1	2	conifer	3	T1	2023-06-12	40.5688093735221
+guild_H1_obligate_aerobes	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	53.2577616752067
+guild_H1_obligate_aerobes	D_i2S_t2	2	conifer	1	T2	2023-07-02	47.6348769796878
+guild_H1_obligate_aerobes	D_ii2S_t2	2	conifer	2	T2	2023-07-02	42.6158975748074
+guild_H1_obligate_aerobes	D_iii2S_t2	2	conifer	3	T2	2023-07-02	40.6554921730992
+guild_H1_obligate_aerobes	D_i2S_t3	2	conifer	1	T3	2023-07-19	45.5633711295223
+guild_H1_obligate_aerobes	D_iii2S_t3	2	conifer	3	T3	2023-07-19	34.8219866149889
+guild_H1_obligate_aerobes	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	22.7295328118595
+guild_H1_obligate_aerobes	D_i2S_t4	2	conifer	1	T4	2023-08-07	45.4072387777606
+guild_H1_obligate_aerobes	D_iii2S_t4	2	conifer	3	T4	2023-08-07	42.0689931087759
+guild_H1_obligate_aerobes	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	42.2186159291609
+guild_H1_obligate_aerobes	D_i2S_t5	2	conifer	1	T5	2023-08-22	29.4066354262864
+guild_H1_obligate_aerobes	D_iii2S_t5	2	conifer	3	T5	2023-08-22	42.3923120865289
+guild_H1_obligate_aerobes	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	45.4375944294499
+guild_H1_obligate_aerobes	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	22.2553427263349
+guild_H1_obligate_aerobes	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	26.1893964488374
+guild_H1_obligate_aerobes	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	16.5417127621896
+guild_H1_obligate_aerobes	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	26.164617622594
+guild_H1_obligate_aerobes	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	15.2267771885317
+guild_H1_obligate_aerobes	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	23.5672343465411
+guild_H1_obligate_aerobes	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	26.7195525913675
+guild_H1_obligate_aerobes	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	20.2940357100902
+guild_H1_obligate_aerobes	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	21.1148947987316
+guild_H1_obligate_aerobes	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	27.1414733948556
+guild_H1_obligate_aerobes	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	44.1787226453982
+guild_H1_obligate_aerobes	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	19.3353039222647
+guild_H1_obligate_aerobes	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	32.5863935748399
+guild_H1_obligate_aerobes	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	19.9758475242814
+guild_H1_obligate_aerobes	D_i4S_t1	4	meadow	1	T1	2023-06-12	20.7780337259152
+guild_H1_obligate_aerobes	D_iii4S_t1	4	meadow	3	T1	2023-06-12	25.5425914510969
+guild_H1_obligate_aerobes	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	21.2734359320471
+guild_H1_obligate_aerobes	D_i4S_t2	4	meadow	1	T2	2023-07-02	24.9259438072191
+guild_H1_obligate_aerobes	D_iii4S_t2	4	meadow	3	T2	2023-07-02	18.7128979178832
+guild_H1_obligate_aerobes	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	20.4801494127621
+guild_H1_obligate_aerobes	D_i4S_t3	4	meadow	1	T3	2023-07-19	21.9548547060917
+guild_H1_obligate_aerobes	D_iii4S_t3	4	meadow	3	T3	2023-07-19	17.1418058977491
+guild_H1_obligate_aerobes	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	25.7694417820076
+guild_H1_obligate_aerobes	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	24.9636382975798
+guild_H1_obligate_aerobes	D_i4S_t5	4	meadow	1	T5	2023-08-22	22.9395795360647
+guild_H1_obligate_aerobes	D_iii4S_t5	4	meadow	3	T5	2023-08-22	21.0209132330457
+guild_H1_obligate_aerobes	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	25.1877055410594
+guild_H2_facultative_anaerobes	D_i2S_t1	2	conifer	1	T1	2023-06-12	3.02777662081351
+guild_H2_facultative_anaerobes	D_iii2S_t1	2	conifer	3	T1	2023-06-12	2.55620097823237
+guild_H2_facultative_anaerobes	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	3.12879119343445
+guild_H2_facultative_anaerobes	D_i2S_t2	2	conifer	1	T2	2023-07-02	3.11846872670367
+guild_H2_facultative_anaerobes	D_ii2S_t2	2	conifer	2	T2	2023-07-02	3.7394634746211
+guild_H2_facultative_anaerobes	D_iii2S_t2	2	conifer	3	T2	2023-07-02	6.9116829710455
+guild_H2_facultative_anaerobes	D_i2S_t3	2	conifer	1	T3	2023-07-19	2.51031681889562
+guild_H2_facultative_anaerobes	D_iii2S_t3	2	conifer	3	T3	2023-07-19	3.10842510109922
+guild_H2_facultative_anaerobes	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	4.56606996601667
+guild_H2_facultative_anaerobes	D_i2S_t4	2	conifer	1	T4	2023-08-07	2.54405730465451
+guild_H2_facultative_anaerobes	D_iii2S_t4	2	conifer	3	T4	2023-08-07	3.08879136079921
+guild_H2_facultative_anaerobes	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	3.14402815082397
+guild_H2_facultative_anaerobes	D_i2S_t5	2	conifer	1	T5	2023-08-22	1.06429812889422
+guild_H2_facultative_anaerobes	D_iii2S_t5	2	conifer	3	T5	2023-08-22	3.75611570114563
+guild_H2_facultative_anaerobes	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	2.30518149050203
+guild_H2_facultative_anaerobes	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	3.98765382091356
+guild_H2_facultative_anaerobes	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	5.05531087622105
+guild_H2_facultative_anaerobes	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	3.08248229633851
+guild_H2_facultative_anaerobes	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	4.24931735995608
+guild_H2_facultative_anaerobes	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	1.79577829829202
+guild_H2_facultative_anaerobes	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	5.43756365297697
+guild_H2_facultative_anaerobes	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	4.50216118239654
+guild_H2_facultative_anaerobes	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	4.36435915949004
+guild_H2_facultative_anaerobes	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	3.55099540830149
+guild_H2_facultative_anaerobes	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	4.7655292963634
+guild_H2_facultative_anaerobes	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	2.24263644756032
+guild_H2_facultative_anaerobes	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	3.1347201034939
+guild_H2_facultative_anaerobes	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	5.36532510657837
+guild_H2_facultative_anaerobes	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	3.42965805249264
+guild_H2_facultative_anaerobes	D_i4S_t1	4	meadow	1	T1	2023-06-12	5.282156066819
+guild_H2_facultative_anaerobes	D_iii4S_t1	4	meadow	3	T1	2023-06-12	6.4797009534349
+guild_H2_facultative_anaerobes	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	5.06549186241705
+guild_H2_facultative_anaerobes	D_i4S_t2	4	meadow	1	T2	2023-07-02	7.07733336506012
+guild_H2_facultative_anaerobes	D_iii4S_t2	4	meadow	3	T2	2023-07-02	4.81671892537796
+guild_H2_facultative_anaerobes	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	5.31320788208652
+guild_H2_facultative_anaerobes	D_i4S_t3	4	meadow	1	T3	2023-07-19	5.77783990106803
+guild_H2_facultative_anaerobes	D_iii4S_t3	4	meadow	3	T3	2023-07-19	4.57914171195656
+guild_H2_facultative_anaerobes	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	6.35851860678272
+guild_H2_facultative_anaerobes	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	6.39832836640715
+guild_H2_facultative_anaerobes	D_i4S_t5	4	meadow	1	T5	2023-08-22	5.86912699877185
+guild_H2_facultative_anaerobes	D_iii4S_t5	4	meadow	3	T5	2023-08-22	5.27919893116539
+guild_H2_facultative_anaerobes	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	6.54108758158228
+guild_H4_acetogenic_fermenters	D_i2S_t1	2	conifer	1	T1	2023-06-12	1.53264953655924
+guild_H4_acetogenic_fermenters	D_iii2S_t1	2	conifer	3	T1	2023-06-12	2.57360236772542
+guild_H4_acetogenic_fermenters	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	2.76269374526442
+guild_H4_acetogenic_fermenters	D_i2S_t2	2	conifer	1	T2	2023-07-02	3.65534461334794
+guild_H4_acetogenic_fermenters	D_ii2S_t2	2	conifer	2	T2	2023-07-02	2.15683874094846
+guild_H4_acetogenic_fermenters	D_iii2S_t2	2	conifer	3	T2	2023-07-02	4.31950582809787
+guild_H4_acetogenic_fermenters	D_i2S_t3	2	conifer	1	T3	2023-07-19	1.53337758934817
+guild_H4_acetogenic_fermenters	D_iii2S_t3	2	conifer	3	T3	2023-07-19	2.61148660659182
+guild_H4_acetogenic_fermenters	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	3.02204667003803
+guild_H4_acetogenic_fermenters	D_i2S_t4	2	conifer	1	T4	2023-08-07	0.899605587166297
+guild_H4_acetogenic_fermenters	D_iii2S_t4	2	conifer	3	T4	2023-08-07	2.23202722679594
+guild_H4_acetogenic_fermenters	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	3.29882147004931
+guild_H4_acetogenic_fermenters	D_i2S_t5	2	conifer	1	T5	2023-08-22	4.07457986407298
+guild_H4_acetogenic_fermenters	D_iii2S_t5	2	conifer	3	T5	2023-08-22	3.98826004963872
+guild_H4_acetogenic_fermenters	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	1.28252053159355
+guild_H4_acetogenic_fermenters	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	3.06767940707453
+guild_H4_acetogenic_fermenters	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	2.40650951841824
+guild_H4_acetogenic_fermenters	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	2.57330553498253
+guild_H4_acetogenic_fermenters	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	3.4292955561175
+guild_H4_acetogenic_fermenters	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	2.90027123825546
+guild_H4_acetogenic_fermenters	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	4.10037578174585
+guild_H4_acetogenic_fermenters	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	4.86827407902456
+guild_H4_acetogenic_fermenters	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	3.22524835618015
+guild_H4_acetogenic_fermenters	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	3.60743555994273
+guild_H4_acetogenic_fermenters	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	2.81079650042913
+guild_H4_acetogenic_fermenters	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	1.78323638413451
+guild_H4_acetogenic_fermenters	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	3.10669682939909
+guild_H4_acetogenic_fermenters	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	2.79582326062901
+guild_H4_acetogenic_fermenters	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	2.92299009816187
+guild_H4_acetogenic_fermenters	D_i4S_t1	4	meadow	1	T1	2023-06-12	4.19525059710552
+guild_H4_acetogenic_fermenters	D_iii4S_t1	4	meadow	3	T1	2023-06-12	4.55201084892804
+guild_H4_acetogenic_fermenters	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	3.8009223176956
+guild_H4_acetogenic_fermenters	D_i4S_t2	4	meadow	1	T2	2023-07-02	5.24313066873208
+guild_H4_acetogenic_fermenters	D_iii4S_t2	4	meadow	3	T2	2023-07-02	3.91951656726214
+guild_H4_acetogenic_fermenters	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	4.39580809773821
+guild_H4_acetogenic_fermenters	D_i4S_t3	4	meadow	1	T3	2023-07-19	4.89085678244726
+guild_H4_acetogenic_fermenters	D_iii4S_t3	4	meadow	3	T3	2023-07-19	4.08368048963298
+guild_H4_acetogenic_fermenters	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	4.7598560348728
+guild_H4_acetogenic_fermenters	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	4.82714090214821
+guild_H4_acetogenic_fermenters	D_i4S_t5	4	meadow	1	T5	2023-08-22	4.77762912360799
+guild_H4_acetogenic_fermenters	D_iii4S_t5	4	meadow	3	T5	2023-08-22	4.23821585486765
+guild_H4_acetogenic_fermenters	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	4.94050871122985
+guild_H5_acetotrophic_methanogens	D_i2S_t1	2	conifer	1	T1	2023-06-12	0.000125241863873392
+guild_H5_acetotrophic_methanogens	D_iii2S_t1	2	conifer	3	T1	2023-06-12	2.44887633225798e-05
+guild_H5_acetotrophic_methanogens	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	2.15863536854405e-05
+guild_H5_acetotrophic_methanogens	D_i2S_t2	2	conifer	1	T2	2023-07-02	0
+guild_H5_acetotrophic_methanogens	D_ii2S_t2	2	conifer	2	T2	2023-07-02	3.95804599403712e-05
+guild_H5_acetotrophic_methanogens	D_iii2S_t2	2	conifer	3	T2	2023-07-02	5.2749624748081e-05
+guild_H5_acetotrophic_methanogens	D_i2S_t3	2	conifer	1	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_iii2S_t3	2	conifer	3	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_i2S_t4	2	conifer	1	T4	2023-08-07	0
+guild_H5_acetotrophic_methanogens	D_iii2S_t4	2	conifer	3	T4	2023-08-07	1.74326530630113e-05
+guild_H5_acetotrophic_methanogens	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	3.43475490757851e-05
+guild_H5_acetotrophic_methanogens	D_i2S_t5	2	conifer	1	T5	2023-08-22	0
+guild_H5_acetotrophic_methanogens	D_iii2S_t5	2	conifer	3	T5	2023-08-22	1.8599977672342e-05
+guild_H5_acetotrophic_methanogens	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	2.56521183637302e-05
+guild_H5_acetotrophic_methanogens	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	0
+guild_H5_acetotrophic_methanogens	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0
+guild_H5_acetotrophic_methanogens	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	1.13600200837083e-05
+guild_H5_acetotrophic_methanogens	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	0
+guild_H5_acetotrophic_methanogens	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0
+guild_H5_acetotrophic_methanogens	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	6.3311700409618e-05
+guild_H5_acetotrophic_methanogens	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	0
+guild_H5_acetotrophic_methanogens	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0
+guild_H5_acetotrophic_methanogens	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	3.41925941922374e-05
+guild_H5_acetotrophic_methanogens	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	0
+guild_H5_acetotrophic_methanogens	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	0
+guild_H5_acetotrophic_methanogens	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	1.91630585985839e-05
+guild_H5_acetotrophic_methanogens	D_i4S_t1	4	meadow	1	T1	2023-06-12	1.7941780680379e-05
+guild_H5_acetotrophic_methanogens	D_iii4S_t1	4	meadow	3	T1	2023-06-12	0
+guild_H5_acetotrophic_methanogens	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	0
+guild_H5_acetotrophic_methanogens	D_i4S_t2	4	meadow	1	T2	2023-07-02	0
+guild_H5_acetotrophic_methanogens	D_iii4S_t2	4	meadow	3	T2	2023-07-02	1.66139748831553e-05
+guild_H5_acetotrophic_methanogens	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	0
+guild_H5_acetotrophic_methanogens	D_i4S_t3	4	meadow	1	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_iii4S_t3	4	meadow	3	T3	2023-07-19	0
+guild_H5_acetotrophic_methanogens	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	1.90886291662501e-05
+guild_H5_acetotrophic_methanogens	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	2.06730362484243e-05
+guild_H5_acetotrophic_methanogens	D_i4S_t5	4	meadow	1	T5	2023-08-22	0
+guild_H5_acetotrophic_methanogens	D_iii4S_t5	4	meadow	3	T5	2023-08-22	0
+guild_H5_acetotrophic_methanogens	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	0
+guild_H6_aerobic_N2_fixers	D_i2S_t1	2	conifer	1	T1	2023-06-12	0.00151023961747661
+guild_H6_aerobic_N2_fixers	D_iii2S_t1	2	conifer	3	T1	2023-06-12	0.00161202859068051
+guild_H6_aerobic_N2_fixers	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	0.00199854887181414
+guild_H6_aerobic_N2_fixers	D_i2S_t2	2	conifer	1	T2	2023-07-02	0.00440590706216802
+guild_H6_aerobic_N2_fixers	D_ii2S_t2	2	conifer	2	T2	2023-07-02	0.00198746639500693
+guild_H6_aerobic_N2_fixers	D_iii2S_t2	2	conifer	3	T2	2023-07-02	0.00326317060101057
+guild_H6_aerobic_N2_fixers	D_i2S_t3	2	conifer	1	T3	2023-07-19	0.0033339466626424
+guild_H6_aerobic_N2_fixers	D_iii2S_t3	2	conifer	3	T3	2023-07-19	0.00223065847402856
+guild_H6_aerobic_N2_fixers	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	0.00349838087809157
+guild_H6_aerobic_N2_fixers	D_i2S_t4	2	conifer	1	T4	2023-08-07	0.000990962196733741
+guild_H6_aerobic_N2_fixers	D_iii2S_t4	2	conifer	3	T4	2023-08-07	0.00269135693465575
+guild_H6_aerobic_N2_fixers	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	0.00335167459133917
+guild_H6_aerobic_N2_fixers	D_i2S_t5	2	conifer	1	T5	2023-08-22	0.00235671356902064
+guild_H6_aerobic_N2_fixers	D_iii2S_t5	2	conifer	3	T5	2023-08-22	0.0028654937663959
+guild_H6_aerobic_N2_fixers	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	0.00148547461889071
+guild_H6_aerobic_N2_fixers	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	0.0022022459253076
+guild_H6_aerobic_N2_fixers	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0.00294452864004114
+guild_H6_aerobic_N2_fixers	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	0.00146106927141625
+guild_H6_aerobic_N2_fixers	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	0.00304673282154715
+guild_H6_aerobic_N2_fixers	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0.000697068389733175
+guild_H6_aerobic_N2_fixers	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	0.0037107878225945
+guild_H6_aerobic_N2_fixers	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0.00241475755617443
+guild_H6_aerobic_N2_fixers	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	0.00464523112693204
+guild_H6_aerobic_N2_fixers	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	0.00184435230207196
+guild_H6_aerobic_N2_fixers	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0.00270416593466718
+guild_H6_aerobic_N2_fixers	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	0.00192995748171747
+guild_H6_aerobic_N2_fixers	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	0.0021439356974416
+guild_H6_aerobic_N2_fixers	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	0.00378843558164664
+guild_H6_aerobic_N2_fixers	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	0.00168232196059071
+guild_H6_aerobic_N2_fixers	D_i4S_t1	4	meadow	1	T1	2023-06-12	0.0101121631542032
+guild_H6_aerobic_N2_fixers	D_iii4S_t1	4	meadow	3	T1	2023-06-12	0.00421117570285623
+guild_H6_aerobic_N2_fixers	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	0.0027420812963009
+guild_H6_aerobic_N2_fixers	D_i4S_t2	4	meadow	1	T2	2023-07-02	0.0630698402476641
+guild_H6_aerobic_N2_fixers	D_iii4S_t2	4	meadow	3	T2	2023-07-02	0.00416846781004468
+guild_H6_aerobic_N2_fixers	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	0.0039381573392173
+guild_H6_aerobic_N2_fixers	D_i4S_t3	4	meadow	1	T3	2023-07-19	0.0384583008005032
+guild_H6_aerobic_N2_fixers	D_iii4S_t3	4	meadow	3	T3	2023-07-19	0.00473549220592376
+guild_H6_aerobic_N2_fixers	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	0.00364280847518783
+guild_H6_aerobic_N2_fixers	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	0.00543612679784829
+guild_H6_aerobic_N2_fixers	D_i4S_t5	4	meadow	1	T5	2023-08-22	0.0411226524618829
+guild_H6_aerobic_N2_fixers	D_iii4S_t5	4	meadow	3	T5	2023-08-22	0.00334133999177141
+guild_H6_aerobic_N2_fixers	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	0.00848759564601446
+guild_H7_anaerobic_N2_fixers	D_i2S_t1	2	conifer	1	T1	2023-06-12	0.000623351566485377
+guild_H7_anaerobic_N2_fixers	D_iii2S_t1	2	conifer	3	T1	2023-06-12	0.000476763922818275
+guild_H7_anaerobic_N2_fixers	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	0.000583617566424662
+guild_H7_anaerobic_N2_fixers	D_i2S_t2	2	conifer	1	T2	2023-07-02	0.000925729609763274
+guild_H7_anaerobic_N2_fixers	D_ii2S_t2	2	conifer	2	T2	2023-07-02	0.0010887174689779
+guild_H7_anaerobic_N2_fixers	D_iii2S_t2	2	conifer	3	T2	2023-07-02	0.000970445435990226
+guild_H7_anaerobic_N2_fixers	D_i2S_t3	2	conifer	1	T3	2023-07-19	0.00131743022194714
+guild_H7_anaerobic_N2_fixers	D_iii2S_t3	2	conifer	3	T3	2023-07-19	0.000747876731701913
+guild_H7_anaerobic_N2_fixers	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	0.000808827800829004
+guild_H7_anaerobic_N2_fixers	D_i2S_t4	2	conifer	1	T4	2023-08-07	0.000490242842230721
+guild_H7_anaerobic_N2_fixers	D_iii2S_t4	2	conifer	3	T4	2023-08-07	0.000667222325175335
+guild_H7_anaerobic_N2_fixers	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	0.00102016940782097
+guild_H7_anaerobic_N2_fixers	D_i2S_t5	2	conifer	1	T5	2023-08-22	0.00076171160753447
+guild_H7_anaerobic_N2_fixers	D_iii2S_t5	2	conifer	3	T5	2023-08-22	0.000961706823557333
+guild_H7_anaerobic_N2_fixers	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	0.000510547768098347
+guild_H7_anaerobic_N2_fixers	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	0.000565645400120747
+guild_H7_anaerobic_N2_fixers	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0.000661028606212346
+guild_H7_anaerobic_N2_fixers	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	0.000574460351674698
+guild_H7_anaerobic_N2_fixers	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	0.000929215782198124
+guild_H7_anaerobic_N2_fixers	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0.000335314366107728
+guild_H7_anaerobic_N2_fixers	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	0.00852511857553912
+guild_H7_anaerobic_N2_fixers	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0.00079892303346296
+guild_H7_anaerobic_N2_fixers	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	0.000616194626208603
+guild_H7_anaerobic_N2_fixers	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	0.000833311974987134
+guild_H7_anaerobic_N2_fixers	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0.000603772788927123
+guild_H7_anaerobic_N2_fixers	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	0.000403136180753051
+guild_H7_anaerobic_N2_fixers	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	0.00110954816219234
+guild_H7_anaerobic_N2_fixers	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	0.000810410648123041
+guild_H7_anaerobic_N2_fixers	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	0.000738179037367848
+guild_H7_anaerobic_N2_fixers	D_i4S_t1	4	meadow	1	T1	2023-06-12	0.0141866651743468
+guild_H7_anaerobic_N2_fixers	D_iii4S_t1	4	meadow	3	T1	2023-06-12	0.0122727167794504
+guild_H7_anaerobic_N2_fixers	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	0.00454755771470638
+guild_H7_anaerobic_N2_fixers	D_i4S_t2	4	meadow	1	T2	2023-07-02	0.0781002835148261
+guild_H7_anaerobic_N2_fixers	D_iii4S_t2	4	meadow	3	T2	2023-07-02	0.00785491078160429
+guild_H7_anaerobic_N2_fixers	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	0.00856823065617236
+guild_H7_anaerobic_N2_fixers	D_i4S_t3	4	meadow	1	T3	2023-07-19	0.0584323860047829
+guild_H7_anaerobic_N2_fixers	D_iii4S_t3	4	meadow	3	T3	2023-07-19	0.0185086341865512
+guild_H7_anaerobic_N2_fixers	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	0.00329820135368541
+guild_H7_anaerobic_N2_fixers	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	0.0136190467932744
+guild_H7_anaerobic_N2_fixers	D_i4S_t5	4	meadow	1	T5	2023-08-22	0.0625686742119644
+guild_H7_anaerobic_N2_fixers	D_iii4S_t5	4	meadow	3	T5	2023-08-22	0.00551422978837755
+guild_H7_anaerobic_N2_fixers	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	0.0130704457782168
+guild_A1_NH4_oxidizers	D_i2S_t1	2	conifer	1	T1	2023-06-12	0.137920486331553
+guild_A1_NH4_oxidizers	D_iii2S_t1	2	conifer	3	T1	2023-06-12	0.149982779362612
+guild_A1_NH4_oxidizers	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	0.137426763769155
+guild_A1_NH4_oxidizers	D_i2S_t2	2	conifer	1	T2	2023-07-02	0.177849194531753
+guild_A1_NH4_oxidizers	D_ii2S_t2	2	conifer	2	T2	2023-07-02	0.135903513702486
+guild_A1_NH4_oxidizers	D_iii2S_t2	2	conifer	3	T2	2023-07-02	0.252793105586491
+guild_A1_NH4_oxidizers	D_i2S_t3	2	conifer	1	T3	2023-07-19	0.545504184592345
+guild_A1_NH4_oxidizers	D_iii2S_t3	2	conifer	3	T3	2023-07-19	0.188760004256397
+guild_A1_NH4_oxidizers	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	2.56874645987599
+guild_A1_NH4_oxidizers	D_i2S_t4	2	conifer	1	T4	2023-08-07	0.112134199941166
+guild_A1_NH4_oxidizers	D_iii2S_t4	2	conifer	3	T4	2023-08-07	0.170401863528043
+guild_A1_NH4_oxidizers	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	0.153846138674086
+guild_A1_NH4_oxidizers	D_i2S_t5	2	conifer	1	T5	2023-08-22	0.240188579915486
+guild_A1_NH4_oxidizers	D_iii2S_t5	2	conifer	3	T5	2023-08-22	0.189310394223442
+guild_A1_NH4_oxidizers	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	0.081802509824586
+guild_A1_NH4_oxidizers	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	2.7313896894155
+guild_A1_NH4_oxidizers	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0.633422202233232
+guild_A1_NH4_oxidizers	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	2.17300217829534
+guild_A1_NH4_oxidizers	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	1.54568381337152
+guild_A1_NH4_oxidizers	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0.968600567978268
+guild_A1_NH4_oxidizers	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	6.61544173056697
+guild_A1_NH4_oxidizers	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0.979583941549088
+guild_A1_NH4_oxidizers	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	3.14371044608302
+guild_A1_NH4_oxidizers	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	2.60879446135174
+guild_A1_NH4_oxidizers	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0.691880109084476
+guild_A1_NH4_oxidizers	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	0.113000884985284
+guild_A1_NH4_oxidizers	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	2.25767509024505
+guild_A1_NH4_oxidizers	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	1.41385882153386
+guild_A1_NH4_oxidizers	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	2.33001897664417
+guild_A1_NH4_oxidizers	D_i4S_t1	4	meadow	1	T1	2023-06-12	9.05986910462145
+guild_A1_NH4_oxidizers	D_iii4S_t1	4	meadow	3	T1	2023-06-12	11.1330994584775
+guild_A1_NH4_oxidizers	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	10.6530182633879
+guild_A1_NH4_oxidizers	D_i4S_t2	4	meadow	1	T2	2023-07-02	7.95206504219913
+guild_A1_NH4_oxidizers	D_iii4S_t2	4	meadow	3	T2	2023-07-02	11.2543882374129
+guild_A1_NH4_oxidizers	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	11.7542264480293
+guild_A1_NH4_oxidizers	D_i4S_t3	4	meadow	1	T3	2023-07-19	9.76004283419467
+guild_A1_NH4_oxidizers	D_iii4S_t3	4	meadow	3	T3	2023-07-19	11.0585750311861
+guild_A1_NH4_oxidizers	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	11.4610074455868
+guild_A1_NH4_oxidizers	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	9.84023705115775
+guild_A1_NH4_oxidizers	D_i4S_t5	4	meadow	1	T5	2023-08-22	10.3574686449635
+guild_A1_NH4_oxidizers	D_iii4S_t5	4	meadow	3	T5	2023-08-22	10.8868751292598
+guild_A1_NH4_oxidizers	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	10.8842080092378
+guild_A2_NO2_oxidizers	D_i2S_t1	2	conifer	1	T1	2023-06-12	0.0227384054482707
+guild_A2_NO2_oxidizers	D_iii2S_t1	2	conifer	3	T1	2023-06-12	0.0173216161948667
+guild_A2_NO2_oxidizers	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	0.0230055611792555
+guild_A2_NO2_oxidizers	D_i2S_t2	2	conifer	1	T2	2023-07-02	0.0267143792191313
+guild_A2_NO2_oxidizers	D_ii2S_t2	2	conifer	2	T2	2023-07-02	0.0286635275373336
+guild_A2_NO2_oxidizers	D_iii2S_t2	2	conifer	3	T2	2023-07-02	0.0307538426673541
+guild_A2_NO2_oxidizers	D_i2S_t3	2	conifer	1	T3	2023-07-19	0.053694744482881
+guild_A2_NO2_oxidizers	D_iii2S_t3	2	conifer	3	T3	2023-07-19	0.0219189169398203
+guild_A2_NO2_oxidizers	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	0.0383301110085252
+guild_A2_NO2_oxidizers	D_i2S_t4	2	conifer	1	T4	2023-08-07	0.0241520172760559
+guild_A2_NO2_oxidizers	D_iii2S_t4	2	conifer	3	T4	2023-08-07	0.0232547885567493
+guild_A2_NO2_oxidizers	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	0.0182472222012389
+guild_A2_NO2_oxidizers	D_i2S_t5	2	conifer	1	T5	2023-08-22	0.0331758558556426
+guild_A2_NO2_oxidizers	D_iii2S_t5	2	conifer	3	T5	2023-08-22	0.0322886837245022
+guild_A2_NO2_oxidizers	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	0.0121958846205904
+guild_A2_NO2_oxidizers	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	0.130328836643212
+guild_A2_NO2_oxidizers	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0.0663465920985389
+guild_A2_NO2_oxidizers	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	0.0743174216432504
+guild_A2_NO2_oxidizers	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	0.0959213650584106
+guild_A2_NO2_oxidizers	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0.0333425733656573
+guild_A2_NO2_oxidizers	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	0.758845649837211
+guild_A2_NO2_oxidizers	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0.0546192564130268
+guild_A2_NO2_oxidizers	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	0.0528274577197547
+guild_A2_NO2_oxidizers	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	0.0474321383356657
+guild_A2_NO2_oxidizers	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0.0619609743426776
+guild_A2_NO2_oxidizers	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	0.0167326776269275
+guild_A2_NO2_oxidizers	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	0.0559154435686824
+guild_A2_NO2_oxidizers	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	0.16482664341802
+guild_A2_NO2_oxidizers	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	0.0750238365473285
+guild_A2_NO2_oxidizers	D_i4S_t1	4	meadow	1	T1	2023-06-12	1.05576047379991
+guild_A2_NO2_oxidizers	D_iii4S_t1	4	meadow	3	T1	2023-06-12	0.419877077299624
+guild_A2_NO2_oxidizers	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	0.744816844248897
+guild_A2_NO2_oxidizers	D_i4S_t2	4	meadow	1	T2	2023-07-02	0.668708779271546
+guild_A2_NO2_oxidizers	D_iii4S_t2	4	meadow	3	T2	2023-07-02	0.961345526032452
+guild_A2_NO2_oxidizers	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	0.921787402964353
+guild_A2_NO2_oxidizers	D_i4S_t3	4	meadow	1	T3	2023-07-19	1.2307803743297
+guild_A2_NO2_oxidizers	D_iii4S_t3	4	meadow	3	T3	2023-07-19	1.85606522597027
+guild_A2_NO2_oxidizers	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	0.500072548381458
+guild_A2_NO2_oxidizers	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	0.751954098919053
+guild_A2_NO2_oxidizers	D_i4S_t5	4	meadow	1	T5	2023-08-22	0.970732988524203
+guild_A2_NO2_oxidizers	D_iii4S_t5	4	meadow	3	T5	2023-08-22	0.635440324208564
+guild_A2_NO2_oxidizers	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	0.626751627213125
+guild_A3_CH4_oxidizers	D_i2S_t1	2	conifer	1	T1	2023-06-12	0.472178027737192
+guild_A3_CH4_oxidizers	D_iii2S_t1	2	conifer	3	T1	2023-06-12	1.57127377065814
+guild_A3_CH4_oxidizers	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	0.161361002248779
+guild_A3_CH4_oxidizers	D_i2S_t2	2	conifer	1	T2	2023-07-02	0.0172103517302059
+guild_A3_CH4_oxidizers	D_ii2S_t2	2	conifer	2	T2	2023-07-02	0.169502160995913
+guild_A3_CH4_oxidizers	D_iii2S_t2	2	conifer	3	T2	2023-07-02	0.0288398979334777
+guild_A3_CH4_oxidizers	D_i2S_t3	2	conifer	1	T3	2023-07-19	0.0921978731798275
+guild_A3_CH4_oxidizers	D_iii2S_t3	2	conifer	3	T3	2023-07-19	1.30024026261002
+guild_A3_CH4_oxidizers	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	0.0333915825227391
+guild_A3_CH4_oxidizers	D_i2S_t4	2	conifer	1	T4	2023-08-07	0.173293111126572
+guild_A3_CH4_oxidizers	D_iii2S_t4	2	conifer	3	T4	2023-08-07	0.227233225682313
+guild_A3_CH4_oxidizers	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	0.0669597473213367
+guild_A3_CH4_oxidizers	D_i2S_t5	2	conifer	1	T5	2023-08-22	0.0202757439935335
+guild_A3_CH4_oxidizers	D_iii2S_t5	2	conifer	3	T5	2023-08-22	0.107889871364069
+guild_A3_CH4_oxidizers	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	0.16483273378391
+guild_A3_CH4_oxidizers	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	0.171853033166515
+guild_A3_CH4_oxidizers	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0.0745185149580412
+guild_A3_CH4_oxidizers	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	0.117563858203653
+guild_A3_CH4_oxidizers	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	0.0686892971895359
+guild_A3_CH4_oxidizers	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0.438366196719507
+guild_A3_CH4_oxidizers	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	0.0473525752692214
+guild_A3_CH4_oxidizers	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0.0565775831477881
+guild_A3_CH4_oxidizers	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	0.0789070777280879
+guild_A3_CH4_oxidizers	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	0.0681528455137862
+guild_A3_CH4_oxidizers	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0.0178063600598944
+guild_A3_CH4_oxidizers	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	0.0886811882919068
+guild_A3_CH4_oxidizers	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	0.139403576541175
+guild_A3_CH4_oxidizers	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	0.0170658913703046
+guild_A3_CH4_oxidizers	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	0.121586435285644
+guild_A3_CH4_oxidizers	D_i4S_t1	4	meadow	1	T1	2023-06-12	0.0944874673505562
+guild_A3_CH4_oxidizers	D_iii4S_t1	4	meadow	3	T1	2023-06-12	0.0593658941086157
+guild_A3_CH4_oxidizers	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	0.0878234661503496
+guild_A3_CH4_oxidizers	D_i4S_t2	4	meadow	1	T2	2023-07-02	0.149715014862138
+guild_A3_CH4_oxidizers	D_iii4S_t2	4	meadow	3	T2	2023-07-02	0.0543121750327627
+guild_A3_CH4_oxidizers	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	0.249446018918907
+guild_A3_CH4_oxidizers	D_i4S_t3	4	meadow	1	T3	2023-07-19	0.0881604446121551
+guild_A3_CH4_oxidizers	D_iii4S_t3	4	meadow	3	T3	2023-07-19	0.049109189638371
+guild_A3_CH4_oxidizers	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	0.0686879866144678
+guild_A3_CH4_oxidizers	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	0.0575736909952118
+guild_A3_CH4_oxidizers	D_i4S_t5	4	meadow	1	T5	2023-08-22	0.130749853926316
+guild_A3_CH4_oxidizers	D_iii4S_t5	4	meadow	3	T5	2023-08-22	0.0515056430562444
+guild_A3_CH4_oxidizers	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	0.0819938511583571
+guild_A5_H2trophic_methanogens	D_i2S_t1	2	conifer	1	T1	2023-06-12	3.62584050709928e-05
+guild_A5_H2trophic_methanogens	D_iii2S_t1	2	conifer	3	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_i2S_t2	2	conifer	1	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_ii2S_t2	2	conifer	2	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_iii2S_t2	2	conifer	3	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_i2S_t3	2	conifer	1	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_iii2S_t3	2	conifer	3	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_i2S_t4	2	conifer	1	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_iii2S_t4	2	conifer	3	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_i2S_t5	2	conifer	1	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_iii2S_t5	2	conifer	3	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	0.000107085254856707
+guild_A5_H2trophic_methanogens	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	2.99859684360052e-05
+guild_A5_H2trophic_methanogens	D_i4S_t1	4	meadow	1	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_iii4S_t1	4	meadow	3	T1	2023-06-12	0
+guild_A5_H2trophic_methanogens	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	4.44715130554522e-05
+guild_A5_H2trophic_methanogens	D_i4S_t2	4	meadow	1	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_iii4S_t2	4	meadow	3	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	0
+guild_A5_H2trophic_methanogens	D_i4S_t3	4	meadow	1	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_iii4S_t3	4	meadow	3	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	0
+guild_A5_H2trophic_methanogens	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	0
+guild_A5_H2trophic_methanogens	D_i4S_t5	4	meadow	1	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_iii4S_t5	4	meadow	3	T5	2023-08-22	0
+guild_A5_H2trophic_methanogens	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	0
+no_final_guild	D_i2S_t1	2	conifer	1	T1	2023-06-12	57.7926282386852
+no_final_guild	D_iii2S_t1	2	conifer	3	T1	2023-06-12	55.6975718834631
+no_final_guild	D_iiii2S_t1	2	conifer	4	T1	2023-06-12	44.1464218914131
+no_final_guild	D_i2S_t2	2	conifer	1	T2	2023-07-02	48.8350841759938
+no_final_guild	D_ii2S_t2	2	conifer	2	T2	2023-07-02	55.1197156247523
+no_final_guild	D_iii2S_t2	2	conifer	3	T2	2023-07-02	55.2006380756266
+no_final_guild	D_i2S_t3	2	conifer	1	T3	2023-07-19	52.777539585091
+no_final_guild	D_iii2S_t3	2	conifer	3	T3	2023-07-19	61.7249401465814
+no_final_guild	D_iiii2S_t3	2	conifer	4	T3	2023-07-19	72.9890422262368
+no_final_guild	D_i2S_t4	2	conifer	1	T4	2023-08-07	53.6754656784387
+no_final_guild	D_iii2S_t4	2	conifer	3	T4	2023-08-07	55.6544533949723
+no_final_guild	D_iiii2S_t4	2	conifer	4	T4	2023-08-07	54.444691009317
+no_final_guild	D_i2S_t5	2	conifer	1	T5	2023-08-22	66.4439130360602
+no_final_guild	D_iii2S_t5	2	conifer	3	T5	2023-08-22	53.6178586383308
+no_final_guild	D_iiii2S_t5	2	conifer	4	T5	2023-08-22	53.3636866312137
+no_final_guild	D_i3S_t1	3	conifer-meadow transition zone	1	T1	2023-06-12	73.0088678352467
+no_final_guild	D_ii3S_t1	3	conifer-meadow transition zone	2	T1	2023-06-12	71.4998647408728
+no_final_guild	D_iiii3S_t1	3	conifer-meadow transition zone	4	T1	2023-06-12	79.5108607539969
+no_final_guild	D_ii3S_t2	3	conifer-meadow transition zone	2	T2	2023-07-02	70.1853961273961
+no_final_guild	D_iiii3S_t2	3	conifer-meadow transition zone	4	T2	2023-07-02	81.5361698826269
+no_final_guild	D_i3S_t3	3	conifer-meadow transition zone	1	T3	2023-07-19	66.7832219379869
+no_final_guild	D_ii3S_t3	3	conifer-meadow transition zone	2	T3	2023-07-19	69.5883148935541
+no_final_guild	D_iiii3S_t3	3	conifer-meadow transition zone	4	T3	2023-07-19	74.8019298973854
+no_final_guild	D_i3S_t4	3	conifer-meadow transition zone	1	T4	2023-08-07	73.9792809887786
+no_final_guild	D_ii3S_t4	3	conifer-meadow transition zone	2	T4	2023-08-07	70.4076560446514
+no_final_guild	D_iiii3S_t4	3	conifer-meadow transition zone	4	T4	2023-08-07	54.1181201319073
+no_final_guild	D_i3S_t5	3	conifer-meadow transition zone	1	T5	2023-08-22	76.3198297884337
+no_final_guild	D_ii3S_t5	3	conifer-meadow transition zone	2	T5	2023-08-22	63.9508408014539
+no_final_guild	D_iiii3S_t5	3	conifer-meadow transition zone	4	T5	2023-08-22	75.6539427834874
+no_final_guild	D_i4S_t1	4	meadow	1	T1	2023-06-12	66.8018943537799
+no_final_guild	D_iii4S_t1	4	meadow	3	T1	2023-06-12	60.8905729478408
+no_final_guild	D_iiii4S_t1	4	meadow	4	T1	2023-06-12	65.3957249616435
+no_final_guild	D_i4S_t2	4	meadow	1	T2	2023-07-02	63.935303079765
+no_final_guild	D_iii4S_t2	4	meadow	3	T2	2023-07-02	66.7514509383331
+no_final_guild	D_iiii4S_t2	4	meadow	4	T2	2023-07-02	64.3415175421262
+no_final_guild	D_i4S_t3	4	meadow	1	T3	2023-07-19	64.4227386658244
+no_final_guild	D_iii4S_t3	4	meadow	3	T3	2023-07-19	67.2122578248968
+no_final_guild	D_iiii4S_t3	4	meadow	4	T3	2023-07-19	60.1483515818771
+no_final_guild	D_iiii4S_t4	4	meadow	4	T4	2023-08-07	62.1680826949682
+no_final_guild	D_i4S_t5	4	meadow	1	T5	2023-08-22	63.2544662623913
+no_final_guild	D_iii4S_t5	4	meadow	3	T5	2023-08-22	65.3053910637702
+no_final_guild	D_iiii4S_t5	4	meadow	4	T5	2023-08-22	61.0641004291222

@@ -1,0 +1,64 @@
+sample	project	project_label	site_name	drought_site	drought_replicate	drought_timepoint	vegetation	plant_family	plant_species	sampling_date	depth_cm	latitude	longitude	nearest_other_project_m
+D_ii2S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	2	T2	conifer			2023-07-02	0-10	38.92615997	-106.9811262	127
+D_i2S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	1	T1	conifer			2023-06-12	0-10	38.92613476	-106.9811528	131
+D_i2S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	1	T2	conifer			2023-07-02	0-10	38.92613477	-106.9811528	131
+D_i2S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	1	T3	conifer			2023-07-19	0-10	38.92613478	-106.9811528	131
+D_i2S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	1	T4	conifer			2023-08-07	0-10	38.92613479	-106.9811528	131
+D_i2S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	1	T5	conifer			2023-08-22	0-10	38.9261348	-106.9811528	131
+D_iii2S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	3	T1	conifer			2023-06-12	0-10	38.9260883	-106.9811592	136
+D_iii2S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	3	T2	conifer			2023-07-02	0-10	38.9260884	-106.9811592	136
+D_iii2S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	3	T3	conifer			2023-07-19	0-10	38.9260885	-106.9811592	136
+D_iii2S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	3	T4	conifer			2023-08-07	0-10	38.9260886	-106.9811592	136
+D_iii2S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	3	T5	conifer			2023-08-22	0-10	38.9260887	-106.9811592	136
+D_iiii4S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	4	T1	meadow			2023-06-12	0-10	38.92587865	-106.9797501	136
+D_iiii4S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	4	T2	meadow			2023-07-02	0-10	38.92587866	-106.9797501	136
+D_iiii4S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	4	T3	meadow			2023-07-19	0-10	38.92587867	-106.9797501	136
+D_iiii4S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	4	T4	meadow			2023-08-07	0-10	38.92587868	-106.9797501	136
+D_iiii4S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	4	T5	meadow			2023-08-22	0-10	38.92587869	-106.9797501	136
+D_i4S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	1	T1	meadow			2023-06-12	0-10	38.92587866	-106.9797838	137
+D_i4S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	1	T2	meadow			2023-07-02	0-10	38.92587867	-106.9797838	137
+D_i4S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	1	T3	meadow			2023-07-19	0-10	38.92587868	-106.9797838	137
+D_i4S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	1	T5	meadow			2023-08-22	0-10	38.92587869	-106.9797838	137
+D_iiii2S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	4	T1	conifer			2023-06-12	0-10	38.9260629	-106.9811505	138
+D_iiii2S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	4	T3	conifer			2023-07-19	0-10	38.926063	-106.9811505	138
+D_iiii2S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	4	T4	conifer			2023-08-07	0-10	38.9260631	-106.9811505	138
+D_iiii2S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		2	4	T5	conifer			2023-08-22	0-10	38.9260632	-106.9811505	138
+D_iii4S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	3	T1	meadow			2023-06-12	0-10	38.92585053	-106.9797475	139
+D_iii4S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	3	T2	meadow			2023-07-02	0-10	38.92585054	-106.9797475	139
+D_iii4S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	3	T3	meadow			2023-07-19	0-10	38.92585055	-106.9797475	139
+D_iii4S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		4	3	T5	meadow			2023-08-22	0-10	38.92585056	-106.9797475	139
+D_iiii3S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	4	T1	conifer-meadow transition zone			2023-06-12	0-10	38.92601551	-106.9802207	141
+D_iiii3S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	4	T2	conifer-meadow transition zone			2023-07-02	0-10	38.92601552	-106.9802207	141
+D_iiii3S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	4	T3	conifer-meadow transition zone			2023-07-19	0-10	38.92601553	-106.9802207	141
+D_iiii3S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	4	T4	conifer-meadow transition zone			2023-08-07	0-10	38.92601554	-106.9802207	141
+D_iiii3S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	4	T5	conifer-meadow transition zone			2023-08-22	0-10	38.92601555	-106.9802207	141
+D_i3S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	1	T1	conifer-meadow transition zone			2023-06-12	0-10	38.92594787	-106.9802076	147
+D_i3S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	1	T3	conifer-meadow transition zone			2023-07-19	0-10	38.92594788	-106.9802076	147
+D_i3S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	1	T4	conifer-meadow transition zone			2023-08-07	0-10	38.92594789	-106.9802076	147
+D_i3S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	1	T5	conifer-meadow transition zone			2023-08-22	0-10	38.9259479	-106.9802076	147
+D_ii3S_t1	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	2	T1	conifer-meadow transition zone			2023-06-12	0-10	38.92595935	-106.9802128	147
+D_ii3S_t2	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	2	T2	conifer-meadow transition zone			2023-07-02	0-10	38.92595936	-106.9802128	147
+D_ii3S_t3	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	2	T3	conifer-meadow transition zone			2023-07-19	0-10	38.92595937	-106.9802128	147
+D_ii3S_t4	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	2	T4	conifer-meadow transition zone			2023-08-07	0-10	38.92595938	-106.9802128	147
+D_ii3S_t5	banfield-drought--proposal503430-Gs0166660	drought project (2023)		3	2	T5	conifer-meadow transition zone			2023-08-22	0-10	38.92595939	-106.9802128	147
+096-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Pinaceae	Picea engelmannii	2018-06-16	0-5	38.927245	-106.980659	127
+043-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Pinaceae	Pinus contorta	2018-06-16	0-5	38.927272	-106.980458	136
+067-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Ranunculaceae	Delphinium barbeyi	2018-06-16	0-5	38.927039	-106.97924	136
+068-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Asteraceae	Erigeron speciosus	2018-06-16	0-5	38.927114	-106.979363	141
+069-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Fabaceae	Lathyrus lanszwertii	2018-06-16	0-5	38.927235	-106.979413	153
+065-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Melanthiaceae	Veratrum californicum	2018-06-16	0-5	38.927266	-106.979171	162
+098-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Pinaceae	Pinus contorta	2018-06-16	0-5	38.927711	-106.980326	186
+097-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Salicaceae	Populus tremuloides	2018-06-16	0-5	38.927808	-106.980227	199
+085-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Shrubs	Adoxaceae	Sambucus microbotrys	2018-06-16	0-5	38.92772	-106.978661	225
+087-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Shrubs	Adoxaceae	Sambucus microbotrys	2018-06-16	0-5	38.927743	-106.977328	295
+101-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Pinaceae	Pinus contorta	2018-06-16	0-5	38.927544	-106.974263	509
+100-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Pinaceae	Pinus contorta	2018-06-16	0-5	38.927451	-106.974196	511
+099-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Pinaceae	Pinus contorta	2018-06-16	0-5	38.927998	-106.974237	532
+102-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Salicaceae	Populus tremuloides	2018-06-16	0-5	38.927547	-106.973469	574
+094-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Shrubs	Cupressaceae	Juniperus communis	2018-06-16	0-5	38.928128	-106.97371	579
+077-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Fabaceae	Lathyrus lanszwertii	2018-06-16	0-5	38.927026	-106.972878	608
+103-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Trees	Salicaceae	Populus tremuloides	2018-06-16	0-5	38.927336	-106.972905	614
+093-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Shrubs	Salicaceae	Salix Brachycarpa	2018-06-16	0-5	38.928463	-106.973402	620
+079-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Melanthiaceae	Veratrum californicum	2018-06-16	0-5	38.927011	-106.972682	624
+081-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow	Ranunculaceae	Delphinium barbeyi	2018-06-16	0-5	38.927043	-106.972648	628
+082-ER18-SC-SDNA	brodie-neon-Gs0149986	NEON (2018)	Snodgrass				Meadow		Litter	2018-06-16	0-5	38.927301	-106.972551	643
