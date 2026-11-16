@@ -1,0 +1,12 @@
+guild_id	ecosys_complex	ecosys_K	ecosys_N	ecosys_name	nitro_f_lines	microtrait_group	guild_column
+H1	heterotroph	0-4	1	obligate aerobes	L696-700	heterotroph	H1
+H2	heterotroph	0-4	2	facultative anaerobes	L697; L1413	denitrification	H2
+H3	heterotroph	0-4	3	fungi	L697		
+H4	heterotroph	0-4	4	acetogenic fermenters	L781-792		H4
+H5	heterotroph	0-4	5	acetotrophic methanogens	L849-861	acetoclastic methanogenesis	H5
+H6	heterotroph	0-4	6	aerobic N2 fixers	L698; L2111	aerobic diazotroph	H6
+H7	heterotroph	0-4	7	anaerobic (acetogenic) N2 fixers	L782; L2111	anaerobic diazotroph	H7
+A1	autotroph	5	1	NH4 oxidizers	L909-916; L1635	ammonia oxidation	A1
+A2	autotroph	5	2	NO2 oxidizers	L909-910; L1015	nitrite oxidation	A2
+A3	autotroph	5	3	CH4 oxidizers	L909-910; L1126	methane oxidation	
+A5	autotroph	5	5	H2-trophic methanogens	L909-910; L1093	hydrogenotrophic methanogenesis	

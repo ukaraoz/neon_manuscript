@@ -1,0 +1,14 @@
+component	LiEtAl_pct_winners	core_pct_winners
+EMP	13.7	11.6
+ED	2.0	2.2
+maltose	53.7	6.5
+galactose	7.8	7.8
+galacturonate	1.8	1.8
+glucuronate	0.5	0.5
+fucose	0.0	0.0
+fructose	20.2	16.8
+glycerol	0.8	0.8
+resorcinol	0.3	0.3
+trehalose	32.5	moved to weak
+mannose	22.5	moved to weak
+ANY (heterotroph / heterotrophy_core)	72.9	34.1

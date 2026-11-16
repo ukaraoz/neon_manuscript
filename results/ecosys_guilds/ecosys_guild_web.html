@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECOSYS Guilds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; two wide flow diagrams (carbon, nitrogen) on an oxic/anoxic ground, then a reference table */
+:root {
+  --bg: #f5f7f6; --fg: #1c2421; --muted: #5a6661; --line: #3a4541; --rule: #d5dcd9;
+  --ox: #e3eff3; --an: #efe8de; --ox-ink: #2d6378; --an-ink: #8a5a2b;
+  --het-fill: #fff3df; --het-stroke: #b7742a;
+  --aut-fill: #e1f2ec; --aut-stroke: #2c8770;
+  --pool-fill: #ffffff; --pool-stroke: #8b9691;
+  --card: #ffffff;
+  --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111614; --fg: #e3eae7; --muted: #9aa7a1; --line: #c2ccc8; --rule: #2b3431;
+  --ox: #15242a; --an: #241e17; --ox-ink: #8cc3d6; --an-ink: #d9a66e;
+  --het-fill: #2c2214; --het-stroke: #e0a55b;
+  --aut-fill: #112d27; --aut-stroke: #5cc8a9;
+  --pool-fill: #1a2120; --pool-stroke: #7c8984; --card: #171d1b; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111614; --fg: #e3eae7; --muted: #9aa7a1; --line: #c2ccc8; --rule: #2b3431;
+  --ox: #15242a; --an: #241e17; --ox-ink: #8cc3d6; --an-ink: #d9a66e;
+  --het-fill: #2c2214; --het-stroke: #e0a55b;
+  --aut-fill: #112d27; --aut-stroke: #5cc8a9;
+  --pool-fill: #1a2120; --pool-stroke: #7c8984; --card: #171d1b; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px 56px; }
+main { max-width: 1120px; margin: 0 auto; display: grid; gap: 40px; }
+header { display: grid; gap: 10px; max-width: 760px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 68ch; }
+.lede { color: var(--muted); }
+code, .mono { font-family: var(--mono); font-size: .9em; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 26px; height: 16px; border-radius: 3px; border: 1.5px solid; display: inline-block; }
+.sw.het { background: var(--het-fill); border-color: var(--het-stroke); }
+.sw.aut { background: var(--aut-fill); border-color: var(--aut-stroke); }
+.sw.pool { background: var(--pool-fill); border-color: var(--pool-stroke); border-radius: 9px; }
+.sw.ox { background: var(--ox); border-color: transparent; }
+.sw.an { background: var(--an); border-color: transparent; }
+.dash { width: 30px; border-top: 2px dashed var(--line); display: inline-block; }
+
+section { display: grid; gap: 14px; }
+figure { margin: 0; display: grid; gap: 10px; }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); border-radius: 8px; background: var(--card); }
+.scroll svg { display: block; width: 100%; min-width: 1020px; height: auto; }
+figcaption { font-size: 13.5px; color: var(--muted); max-width: 90ch; }
+
+svg text { font-family: var(--body); fill: var(--fg); }
+svg .band-ox { fill: var(--ox); } svg .band-an { fill: var(--an); }
+svg .band-label-ox { font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; fill: var(--ox-ink); }
+svg .band-label-an { font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; fill: var(--an-ink); }
+svg .het { fill: var(--het-fill); stroke: var(--het-stroke); stroke-width: 1.5; }
+svg .aut { fill: var(--aut-fill); stroke: var(--aut-stroke); stroke-width: 1.5; }
+svg .pool { fill: var(--pool-fill); stroke: var(--pool-stroke); stroke-width: 1.5; }
+svg .frame { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 4; }
+svg .t1 { font-size: 14px; font-weight: 600; }
+svg .t2 { font-family: var(--mono); font-size: 11.5px; fill: var(--muted); }
+svg .tp { font-family: var(--mono); font-size: 14px; font-weight: 500; }
+svg .tc { font-family: var(--mono); font-size: 12px; font-weight: 500; }
+svg .tf { font-family: var(--mono); font-size: 11.5px; letter-spacing: .05em; fill: var(--muted); }
+svg .lab { font-size: 12.5px; fill: var(--muted); }
+svg .edge { fill: none; stroke: var(--line); stroke-width: 1.4; }
+svg .cond { stroke-dasharray: 5 4; }
+svg .ah { fill: var(--line); }
+svg .halo { fill: none; stroke: var(--an); stroke-width: 8; }
+
+.couplings { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 28px; margin: 0; padding: 0; list-style: none; }
+.couplings li { border-top: 1px solid var(--rule); padding-top: 10px; font-size: 14px; }
+.couplings b { font-family: var(--mono); font-weight: 500; }
+
+.tablewrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 8px; background: var(--card); }
+table { border-collapse: collapse; width: 100%; min-width: 900px; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+th { font-family: var(--mono); font-weight: 500; font-size: 11.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+td.id { font-family: var(--mono); font-weight: 500; white-space: nowrap; }
+td.lines { font-family: var(--mono); font-size: 12px; color: var(--muted); white-space: nowrap; }
+.tag { display: inline-block; font-family: var(--mono); font-size: 11px; padding: 1px 7px; border-radius: 10px; white-space: nowrap; }
+.tag.ox { background: var(--ox); color: var(--ox-ink); } .tag.an { background: var(--an); color: var(--an-ink); }
+.tag.both { background: linear-gradient(90deg, var(--ox) 50%, var(--an) 50%); color: var(--fg); }
+.src { font-size: 13px; color: var(--muted); }
+a { color: var(--aut-stroke); }
+</style>
+</head>
+<body>
+
+
+<main>
+<header>
+  <div class="eyebrow">ECOSYS · nitro.f · microbial populations K = 0–5</div>
+  <h1>ECOSYS Guilds</h1>
+  <p class="lede">What each microbial guild in ECOSYS consumes and produces, and how one guild's product becomes another's substrate. Drawn only from the model code (<code>f77src/ecosys_core/nitro.f</code>, GitHub commit <code>50573b6f</code>). Fungi (H3) are left out.</p>
+</header>
+
+<div class="legend" aria-label="Legend">
+  <span><i class="sw het"></i>heterotroph guild (feeds on organic C)</span>
+  <span><i class="sw aut"></i>autotroph guild (K = 5)</span>
+  <span><i class="sw pool"></i>shared soil pool (small CO₂ pills are one pool)</span>
+  <span><i class="sw ox"></i>takes up O₂</span>
+  <span><i class="sw an"></i>no O₂ uptake</span>
+  <span><i class="dash"></i>conditional or indirect</span>
+</div>
+<section>
+  <h2>Carbon, hydrogen and nitrogen</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 1320 700" role="img" aria-label="One web of ECOSYS guilds: DOC is respired by H1, H6 and H2 or fermented by H4 and H7 to acetate, H2 and CO2. Acetate feeds H5, H1, H6 and H2; H2 feeds A5; their CH4 feeds A3. H6 and H7 fix N2, mineralized to NH4+, which A1 oxidizes to NO2- and A2 to NO3-. When O2 is short H2 reduces NO3-, NO2- and N2O to N2, and A1 reduces NO2- to N2O. CO2 is released by the heterotrophs and A3 and fixed by A1, A2 and A5.">
+      <defs>
+        <marker id="w-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0 L10 5 L0 10 z"/></marker>
+      </defs>
+      <rect class="band-ox" x="0" y="8" width="1320" height="362"/>
+      <rect class="band-an" x="0" y="380" width="1320" height="312"/>
+      <text class="band-label-ox" x="84" y="60">TAKES UP O₂ · RATES SCALED BY O₂ SUPPLY</text>
+      <text class="band-label-an" x="16" y="684">NO O₂ UPTAKE</text>
+
+      <!-- N2 returned by denitrification, along the oxic/anoxic boundary -->
+      <path class="edge" d="M838 375 L595 375"/>
+      <path class="edge" d="M577 375 L524 375" marker-end="url(#w-arr)"/>
+      <text class="lab" x="700" y="392" text-anchor="middle">N₂ from denitrification</text>
+
+      <!-- DOC -->
+      <rect class="pool" x="22" y="358" width="96" height="34" rx="17"/>
+      <text class="tp" x="70" y="380" text-anchor="middle">DOC</text>
+      <path class="edge" d="M118 366 C140 366 140 270 158 270" marker-end="url(#w-arr)"/>
+      <text class="lab" x="136" y="300" text-anchor="end">respired</text>
+      <path class="edge" d="M118 384 C140 384 140 480 158 480" marker-end="url(#w-arr)"/>
+      <text class="lab" x="136" y="456" text-anchor="end">fermented</text>
+      <path class="edge" d="M70 358 L70 26 L1070 26 L1070 366 L1062 366" marker-end="url(#w-arr)"/>
+      <text class="lab" x="600" y="20" text-anchor="middle">DOC respired by H2</text>
+
+      <!-- aerobic heterotrophs -->
+      <rect class="frame" x="160" y="162" width="220" height="194" rx="6"/>
+      <text class="tf" x="174" y="184">AEROBIC HETEROTROPHS</text>
+      <rect class="het" x="174" y="196" width="186" height="46" rx="5"/>
+      <text class="t1" x="186" y="215">H1 obligate aerobes</text>
+      <text class="t2" x="186" y="232">DOC + acetate + O₂ → CO₂</text>
+      <rect class="het" x="174" y="290" width="186" height="46" rx="5"/>
+      <text class="t1" x="186" y="309">H6 aerobic N₂ fixers</text>
+      <text class="t2" x="186" y="326">as H1; 0.2 g N / g C</text>
+      <rect class="pool" x="270" y="112" width="60" height="24" rx="12"/>
+      <text class="tc" x="300" y="128" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M300 160 L300 138" marker-end="url(#w-arr)"/>
+
+      <!-- fermenters -->
+      <rect class="frame" x="160" y="392" width="220" height="246" rx="6"/>
+      <rect class="het" x="174" y="404" width="186" height="46" rx="5"/>
+      <text class="t1" x="186" y="423">H7 anaerobic N₂ fixers</text>
+      <text class="t2" x="186" y="440">as H4; 0.024 g N / g C</text>
+      <rect class="het" x="174" y="480" width="186" height="46" rx="5"/>
+      <text class="t1" x="186" y="499">H4 acetogenic fermenters</text>
+      <text class="t2" x="186" y="516">DOC → acetate, CO₂, H₂</text>
+      <text class="tf" x="174" y="628">FERMENTERS</text>
+      <rect class="pool" x="270" y="654" width="60" height="24" rx="12"/>
+      <text class="tc" x="300" y="670" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M300 638 L300 652" marker-end="url(#w-arr)"/>
+      <text class="lab" x="338" y="670">⅓ of C</text>
+
+      <!-- N2 gas and fixation -->
+      <rect class="pool" x="420" y="358" width="102" height="34" rx="17"/>
+      <text class="tp" x="471" y="380" text-anchor="middle">N₂ gas</text>
+      <path class="edge" d="M424 364 L362 332" marker-end="url(#w-arr)"/>
+      <path class="edge" d="M424 386 L362 420" marker-end="url(#w-arr)"/>
+      <text class="lab" x="471" y="350" text-anchor="middle">fixed</text>
+
+      <!-- NH4 and mineralization of fixed N -->
+      <rect class="pool" x="572" y="293" width="96" height="34" rx="17"/>
+      <text class="tp" x="620" y="315" text-anchor="middle">NH₄⁺</text>
+      <path class="edge cond" d="M362 306 C440 288 520 294 570 306" marker-end="url(#w-arr)"/>
+      <text class="lab" x="466" y="284" text-anchor="middle">cell N, mineralized</text>
+      <path class="edge cond" d="M362 438 C480 462 575 420 612 331" marker-end="url(#w-arr)"/>
+
+      <!-- A1 -->
+      <rect class="aut" x="540" y="190" width="190" height="46" rx="5"/>
+      <text class="t1" x="552" y="209">A1 NH₄⁺ oxidizers</text>
+      <text class="t2" x="552" y="226">NH₄⁺ + O₂ → NO₂⁻</text>
+      <path class="edge" d="M600 293 L600 238" marker-end="url(#w-arr)"/>
+      <rect class="pool" x="640" y="140" width="60" height="24" rx="12"/>
+      <text class="tc" x="670" y="156" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M670 164 L670 188" marker-end="url(#w-arr)"/>
+
+      <!-- NO2, A2, NO3 -->
+      <rect class="pool" x="812" y="196" width="96" height="34" rx="17"/>
+      <text class="tp" x="860" y="218" text-anchor="middle">NO₂⁻</text>
+      <path class="edge" d="M730 213 L810 213" marker-end="url(#w-arr)"/>
+      <rect class="aut" x="760" y="80" width="180" height="46" rx="5"/>
+      <text class="t1" x="772" y="99">A2 NO₂⁻ oxidizers</text>
+      <text class="t2" x="772" y="116">NO₂⁻ + O₂ → NO₃⁻</text>
+      <path class="edge" d="M860 196 L860 128" marker-end="url(#w-arr)"/>
+      <rect class="pool" x="790" y="40" width="60" height="24" rx="12"/>
+      <text class="tc" x="820" y="56" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M820 64 L820 78" marker-end="url(#w-arr)"/>
+      <rect class="pool" x="976" y="86" width="80" height="34" rx="17"/>
+      <text class="tp" x="1016" y="108" text-anchor="middle">NO₃⁻</text>
+      <path class="edge" d="M940 103 L974 103" marker-end="url(#w-arr)"/>
+
+      <!-- N2O -->
+      <rect class="pool" x="722" y="278" width="96" height="34" rx="17"/>
+      <text class="tp" x="770" y="300" text-anchor="middle">N₂O</text>
+      <path class="edge cond" d="M700 238 L748 276" marker-end="url(#w-arr)"/>
+      <text class="lab" x="690" y="268" text-anchor="end">if O₂ short</text>
+
+      <!-- H2 facultative anaerobes, straddling the boundary -->
+      <rect class="het" x="840" y="336" width="220" height="80" rx="5"/>
+      <text class="t1" x="852" y="355">H2 facultative anaerobes</text>
+      <text class="t2" x="852" y="372">DOC + acetate + O₂ → CO₂</text>
+      <text class="t2" x="852" y="388">if O₂ short, reduces</text>
+      <text class="t2" x="852" y="404">NO₃⁻ → NO₂⁻ → N₂O → N₂</text>
+      <path class="edge" d="M1016 120 L1016 334" marker-end="url(#w-arr)"/>
+      <path class="edge" d="M876 230 L906 334" marker-start="url(#w-arr)" marker-end="url(#w-arr)"/>
+      <text class="lab" x="900" y="280">releases, reduces</text>
+      <path class="edge" d="M818 304 L838 342" marker-start="url(#w-arr)" marker-end="url(#w-arr)"/>
+      <rect class="pool" x="1080" y="388" width="60" height="24" rx="12"/>
+      <text class="tc" x="1110" y="404" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M1060 400 L1078 400" marker-end="url(#w-arr)"/>
+
+      <!-- acetate and H2 -->
+      <rect class="pool" x="445" y="493" width="110" height="34" rx="17"/>
+      <text class="tp" x="500" y="515" text-anchor="middle">acetate</text>
+      <rect class="pool" x="445" y="573" width="110" height="34" rx="17"/>
+      <text class="tp" x="500" y="595" text-anchor="middle">H₂</text>
+      <path class="edge" d="M382 510 L443 510" marker-end="url(#w-arr)"/>
+      <text class="lab" x="412" y="502" text-anchor="middle">⅔ of C</text>
+      <path class="edge" d="M382 590 L443 590" marker-end="url(#w-arr)"/>
+      <text class="lab" x="412" y="582" text-anchor="middle">0.111 × C</text>
+      <path class="edge" d="M530 493 L530 470 L870 470 L870 418" marker-end="url(#w-arr)"/>
+      <text class="lab" x="700" y="464" text-anchor="middle">acetate respired by H2</text>
+
+      <!-- methanogens -->
+      <rect class="het" x="600" y="487" width="228" height="46" rx="5"/>
+      <text class="t1" x="612" y="506">H5 acetotrophic methanogens</text>
+      <text class="t2" x="612" y="523">acetate → ½ CH₄ + ½ CO₂</text>
+      <rect class="aut" x="600" y="567" width="228" height="46" rx="5"/>
+      <text class="t1" x="612" y="586">A5 H₂-trophic methanogens</text>
+      <text class="t2" x="612" y="603">H₂ + CO₂ → CH₄</text>
+      <path class="edge" d="M555 510 L598 510" marker-end="url(#w-arr)"/>
+      <path class="edge" d="M555 590 L598 590" marker-end="url(#w-arr)"/>
+      <rect class="pool" x="842" y="483" width="60" height="24" rx="12"/>
+      <text class="tc" x="872" y="499" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M828 495 L840 495" marker-end="url(#w-arr)"/>
+      <rect class="pool" x="680" y="640" width="60" height="24" rx="12"/>
+      <text class="tc" x="710" y="656" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M710 640 L710 615" marker-end="url(#w-arr)"/>
+
+      <!-- CH4 and A3 -->
+      <rect class="pool" x="880" y="543" width="100" height="34" rx="17"/>
+      <text class="tp" x="930" y="565" text-anchor="middle">CH₄</text>
+      <path class="edge" d="M828 518 C855 518 864 548 878 552" marker-end="url(#w-arr)"/>
+      <path class="edge" d="M828 590 C855 590 864 568 878 566" marker-end="url(#w-arr)"/>
+      <rect class="aut" x="1080" y="190" width="170" height="46" rx="5"/>
+      <text class="t1" x="1092" y="209">A3 CH₄ oxidizers</text>
+      <text class="t2" x="1092" y="226">CH₄ + O₂ → CO₂ + cells</text>
+      <path class="edge" d="M980 560 L1165 560 L1165 238" marker-end="url(#w-arr)"/>
+      <text class="lab" x="1072" y="552" text-anchor="middle">methanogen CH₄</text>
+      <path class="edge cond" d="M1165 90 L1165 188" marker-end="url(#w-arr)"/>
+      <text class="lab" x="1173" y="140">+ CH₄ from soil air</text>
+      <rect class="pool" x="1264" y="201" width="50" height="24" rx="12"/>
+      <text class="tc" x="1289" y="217" text-anchor="middle">CO₂</text>
+      <path class="edge" d="M1250 213 L1262 213" marker-end="url(#w-arr)"/>
+
+      <!-- acetate to the aerobic heterotrophs, drawn last so it bridges the lines it crosses -->
+      <path class="halo" d="M455 493 L392 387"/>
+      <path class="edge" d="M455 493 L376 360" marker-end="url(#w-arr)"/>
+      <text class="lab" x="388" y="476" text-anchor="start">acetate</text>
+    </svg>
+    </div>
+    <figcaption>Organic C enters as DOC. With O₂, H1, H6 and H2 respire DOC and acetate to CO₂. Without O₂, H4 and H7 ferment DOC: ⅔ of the C goes to acetate, ⅓ to CO₂, plus H₂ at 0.111 × respired C. Acetate feeds H5 and the aerobic heterotrophs (H1, H6, H2); H5 splits it into equal CH₄ and CO₂, A5 reduces CO₂ with H₂ to CH₄, and A3 oxidizes CH₄ with O₂ (5.33 g O₂ per g C). H6 and H7 fix N₂ into their cells, which reaches NH₄⁺ when biomass is mineralized. A1 oxidizes NH₄⁺ to NO₂⁻ (3.43 g O₂ per g N) and A2 oxidizes NO₂⁻ to NO₃⁻ (1.14 g O₂ per g N). H2 straddles the boundary: it respires with O₂, and when O₂ uptake falls short of demand it uses NO₃⁻, NO₂⁻ and N₂O instead, returning N₂; A1 then also reduces NO₂⁻ to N₂O. The small CO₂ pills are all the same soil CO₂ pool, drawn beside each guild that releases CO₂ (heterotrophs, A3) or fixes it (A1, A2, A5). Where two arrows cross, the one underneath is broken. Every population also takes up or releases NH₄⁺ and NO₃⁻ as it builds and breaks down biomass.</figcaption>
+  </figure>
+</section>
+<section>
+  <h2>Where one guild feeds another</h2>
+  <ul class="couplings">
+    <li><b>H4, H7 → H5, A5</b><br>Fermentation makes the acetate that H5 uses and the H₂ that A5 uses.</li>
+    <li><b>H5, A5 → A3</b><br>Both methanogen guilds add to the CH₄ that A3 oxidizes where O₂ is available.</li>
+    <li><b>H4, H7 → H1, H2, H6</b><br>Acetate from fermentation is also respired by the aerobic heterotrophs.</li>
+    <li><b>A1 → A2 → H2</b><br>NH₄⁺ oxidation makes NO₂⁻, NO₂⁻ oxidation makes NO₃⁻, and H2 reduces NO₃⁻ when O₂ is short.</li>
+    <li><b>H6, H7 → A1</b><br>Fixed N becomes cell N, and mineralization releases it as NH₄⁺ for A1.</li>
+    <li><b>O₂ users compete</b><br>H1, H2, H6, A1, A2 and A3 draw on one O₂ supply; when it runs short, H2 and A1 switch to N oxides.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Guild reference</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Guild</th><th>ECOSYS population</th><th>O₂</th><th>Consumes</th><th>Produces</th><th>nitro.f</th></tr></thead>
+    <tbody>
+      <tr><td class="id">H1</td><td>obligate aerobes (K 0–4, N 1)</td><td><span class="tag ox">uses O₂</span></td><td>DOC, acetate, O₂</td><td>CO₂</td><td class="lines">L696–750</td></tr>
+      <tr><td class="id">H2</td><td>facultative anaerobes (K 0–4, N 2)</td><td><span class="tag both">O₂, then NOₓ</span></td><td>DOC, acetate; O₂, or NO₃⁻, NO₂⁻, N₂O when O₂ demand is not met</td><td>CO₂, NO₂⁻, N₂O, N₂</td><td class="lines">L696–750, L1413–1610</td></tr>
+      <tr><td class="id">H4</td><td>acetogenic fermenters (K 0–4, N 4)</td><td><span class="tag an">none</span></td><td>DOC only</td><td>acetate (⅔ of C), CO₂ (⅓), H₂ (0.111 × respired C)</td><td class="lines">L781–848, L1382–1393</td></tr>
+      <tr><td class="id">H5</td><td>acetotrophic methanogens (K 0–4, N 5)</td><td><span class="tag an">none</span></td><td>acetate only</td><td>CH₄ (½), CO₂ (½)</td><td class="lines">L849–903, L1394–1401</td></tr>
+      <tr><td class="id">H6</td><td>aerobic N₂ fixers (K 0–4, N 6)</td><td><span class="tag ox">uses O₂</span></td><td>DOC, acetate, O₂, N₂</td><td>CO₂; fixed N (0.2 g N per g C respired)</td><td class="lines">L700–712, L2111–2148</td></tr>
+      <tr><td class="id">H7</td><td>anaerobic N₂ fixers (K 0–4, N 7)</td><td><span class="tag an">none</span></td><td>DOC, N₂</td><td>as H4; fixed N (0.024 g N per g C respired)</td><td class="lines">L781–800, L2111–2148</td></tr>
+      <tr><td class="id">A1</td><td>NH₄⁺ oxidizers (K 5, N 1)</td><td><span class="tag both">O₂, then NO₂⁻</span></td><td>NH₄⁺, O₂ (3.43 g per g N), CO₂; NO₂⁻ when O₂ short</td><td>NO₂⁻; N₂O when O₂ short</td><td class="lines">L912–1003, L1659–1702</td></tr>
+      <tr><td class="id">A2</td><td>NO₂⁻ oxidizers (K 5, N 2)</td><td><span class="tag ox">uses O₂</span></td><td>NO₂⁻, O₂ (1.14 g per g N), CO₂</td><td>NO₃⁻</td><td class="lines">L1015–1080</td></tr>
+      <tr><td class="id">A3</td><td>CH₄ oxidizers (K 5, N 3)</td><td><span class="tag ox">uses O₂</span></td><td>CH₄ (from H5, A5 and soil air), O₂ (5.33 g per g C)</td><td>CO₂; cell C from CH₄</td><td class="lines">L1126–1216</td></tr>
+      <tr><td class="id">A5</td><td>H₂-trophic methanogens (K 5, N 5)</td><td><span class="tag an">none</span></td><td>H₂ (soil H₂ + fermentation H₂), CO₂</td><td>CH₄</td><td class="lines">L1093–1117, L1403–1409</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="src">Source: <a href="https://github.com/jinyun1tang/ECOSYS" target="_blank" rel="noopener">jinyun1tang/ECOSYS</a>, <code>f77src/ecosys_core/nitro.f</code> at commit 50573b6f. H3 (fungi) is omitted, and autotroph N = 4 is not used in nitro.f. Line numbers refer to that commit.</p>
+</section>
+</main>
+
+</body>
+</html>

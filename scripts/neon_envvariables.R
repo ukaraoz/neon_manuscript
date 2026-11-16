@@ -1,7 +1,7 @@
 library(easypackages)
 packages <- c("dplyr", "tibble", "magrittr", "tidyr", "labdsv", "ggplot2", "phyloseq", "ape",
-              "ecodist", "doParallel", "vegan", "DESeq2", "pheatmap", "Hmisc", "GGally", 
-              "ggfortify", "ggforce", "Hmisc", "corrplot")
+              "ecodist", "doParallel", "vegan", "DESeq2", "pheatmap", "Hmisc", "GGally", "stringr",
+              "caret", "ggfortify", "ggforce", "Hmisc", "corrplot")
 libraries(packages)
 
 base = "/Users/ukaraoz/Work/EastRiver/synthesis"
@@ -17,81 +17,46 @@ biogeoremote_temp = read_biogeoremote(biogeodata_file = file.path(base, "data/bi
                                       plants_file = file.path(base, "data/biogeo_remote/plant-metadata.txt"))
 biogeoremote = biogeoremote_temp$data
 variables = biogeoremote_temp$variables
+
+write.table(biogeoremote, 
+            file = file.path(outdir, "biogeoremote.xls"), 
+            row.names = F, col.names = T, sep = "\t")
+
 #biogeoremote = biogeoremote %>%
 #  dplyr::mutate(`Plant GenusSpecies` = paste0(`Vegetation Type`, ":", `Plant Genus`, " ", `Plant Species`, sep = ""))
 
 #############
 ### 1. correlation matrices for measurement modalities
 #############
-modalities = c("biogeochemical", "hyperspectral", "LiDAR")
+modalities = c("biogeochemical", "hyperspectral_leaf", "LiDAR")
 for(i in 1:length(modalities)) {
+  regex = case_when(
+    modalities[i] == "biogeochemical" ~ "biogeochemical",
+    modalities[i] == "hyperspectral_leaf" ~ "hyperspectral|leaf",
+    modalities[i] == "LiDAR" ~ "LiDAR",
+    TRUE ~ "default_result"
+  )
+  
   pcorr = biogeoremote %>%
-    dplyr::select(variables %>% filter(`variable-source` == modalities[i]) %>% pull(`variable-new`)) %>%
+    dplyr::select(variables %>% filter(stringr::str_detect(`variable-source`, regex)) %>% pull(`variable-new`)) %>%
     GGally::ggpairs(upper = list(continuous = wrap("cor", method = "spearman", size = 5, color = "red"))) +
     theme(strip.text.x = element_text(size = 12),
           strip.text.y = element_text(size = 12))
   ggsave(filename = file.path(outdir, paste0(modalities[i], ".pairwisecorrelations.pdf")), pcorr, width = 30, height = 30)
   
   pdf(file = file.path(outdir, paste0(modalities[i], ".correlogram.pdf")), width = 12, height = 12)
-  biogeoremote %>%
-    dplyr::select(variables %>% filter(`variable-source` == modalities[i]) %>% pull(`variable-new`)) %>% as.matrix() %>%
-    rcorr(type = "spearman") %>% .$r %>%
+  cor_matrix = biogeoremote %>%
+    dplyr::select(variables %>% filter(stringr::str_detect(`variable-source`, regex)) %>% pull(`variable-new`)) %>%
+    as.matrix() %>%
+    rcorr(type = "spearman") %>% .$r
+  cor_matrix %>%
     corrplot(type = "upper", method = "number", order = "hclust", diag = F, number.cex = 0.8, col = rev(COL2('RdBu', 200)), tl.col = "black", tl.srt = 45)
   dev.off()
+  
+  highly_correlated_vars = caret::findCorrelation(cor_matrix, cutoff = 0.95, names = TRUE, exact = TRUE)
 }
 
-# pairwise correlations
-levels.select.list = list(c("Spectral Leaf C:N", "Spectral LMA"),   # , "Leaf C:N", "Leaf Mass Area"
-                     c("Spectral NDNI", "Spectral NDWI"),
-                     c("Soil TC", "Soil TOC400", "Soil TOC"),
-                     c("Soil TOC", "Soil TIC", "Soil ROC"),
-                     c("Soil Total Extractable N", "Soil Dissolved Organic N"),
-                     c("Leaf Water Content", "Spectral Leaf N"),
-                     c("LiDAR Solar Radiation", "LiDAR TWI x5", "LiDAR TWI x9"),
-                     c("Soil Extractable Ammonium", "Soil N", "Soil pH"))
-for(i in 1:length(levels.select.list)) {
-  levels.select = levels.select.list[[i]]
-  pcorr = biogeoremote %>%
-    dplyr::select(c(levels.select, "Vegetation Type")) %>%
-    dplyr::mutate(`Vegetation Type` = factor(`Vegetation Type`)) %>%
-    GGally::ggpairs()
-  ggsave(filename = file.path(outdir, paste0("biogeoremote.pairwisecorrelations", i, ".pdf")), pcorr, width = 10, height = 10)
-}
-
-biogeoremote_vars = biogeoremote_temp$variables
-
-
-# correlation matrix
-variables2include = c("Soil Extractable Ammonium", "Soil Total Extractable N", "Soil TOC", "Soil ROC", "Soil TIC", 
-  "Total Extractable Organic C", "Soil Dissolved Inorganic N", "Soil Extractable Nitrate", "Soil N", "LiDAR Aspect x5", 
-  "LiDAR Aspect x9", "LiDAR Curvature x5", "LiDAR Curvature x9", "LiDAR Elevation", "LiDAR Flow Accumulation x5", 
-  "LiDAR Flow Accumulation x9", "LiDAR Slope x5", "LiDAR Slope x9", "LiDAR Solar Radiation", "LiDAR TPI x5", "LiDAR TPI x9", 
-  "LiDAR TWI x5", "LiDAR TWI x9", "Soil OM loss on ignition", "NDVI avg Peak", "Leaf C:N", "Leaf Mass Area", 
-  "Leaf Water Content", "Soil pH", "Soil TOC400", "Spectral C", "Spectral C:N", "Spectral LC", "Spectral LMA", 
-  "Spectral LWC", "Spectral NDNI", "Spectral NDVI", "Spectral NDWI", "Spectral Leaf N", "Spectral RENDVI", 
-  "Microbial Biomass C", "Microbial Biomass N", "Microbial Biomass C:N", "Soil Dissolved Organic N", "Soil DNA Yield", 
-  "Elevation", "Bulk Density", "Volumetric Soil Water Content",  "Soil TC",  "LiDAR UPslope x5", "LiDAR Upslope x9")
-library(RColorBrewer)
-library(gplots)
-temp.corr = biogeoremote %>%
-  dplyr::select(variables2include) %>%
-  cor(use="pairwise.complete.obs")
-color.scheme <- rev(brewer.pal(10,"RdBu")) # generate the color scheme to use
-
-#library(corrr)
-#mydata <- mtcars %>% 
-#  select(mpg, disp, hp, drat, wt, qsec)
-#res.cor <- correlate(mydata)
-
-heatmap.2(temp.corr, 
-          Rowv = NULL, # don't cluster rows
-          Colv = NULL, # don't cluster columns
-          dendrogram = "none", # don't draw dendrograms
-          trace = "none", density.info = "none", 
-          col = color.scheme, keysize  = 1,
-          labRow = FALSE, labCol = FALSE,
-          xlab = "variables", ylab = "variables")
-
+highly_correlated_vars = c("Soil TC", "Soil TOC", "Leaf C:N", "Leaf N", "LiDAR Flow Accumulation x5", "LiDAR Flow Accumulation x9", "LiDAR Slope x5")
 
 # ignore variables for PCA
 variables2ignore = c("Latitude", "Longitude", "Elevation",  
