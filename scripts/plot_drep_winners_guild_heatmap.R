@@ -57,12 +57,14 @@ left = rowAnnotation(`final guilds per genome` = n_cat,
                      show_annotation_name = FALSE,
                      annotation_legend_param = list(title_gp = gpar(fontsize = 9, fontface = "bold"), labels_gp = gpar(fontsize = 8)))
 cell_w = 3.1   # mm per column, the same in every block
-pct = function(cs) sprintf("%.1f%%", 100 * colMeans(M[, cs, drop = FALSE]))
+# column labels with the number and share of genomes where the column is present (value >= 1)
+col_lab = function(cs) sprintf("%s  %s (%.1f%%)", cs, format(colSums(M[, cs, drop = FALSE] >= 1), big.mark = ","),
+                               100 * colMeans(M[, cs, drop = FALSE] >= 1))
 common = list(show_row_names = FALSE, cluster_rows = FALSE, cluster_columns = FALSE, use_raster = TRUE, raster_quality = 3,
               column_names_side = "top", column_names_gp = gpar(fontsize = 6.5, col = ink), column_names_rot = 90,
               column_title_gp = gpar(fontsize = 8.5, fontface = "bold", col = ink), border = TRUE, border_gp = gpar(col = "#c8c7c1", lwd = 0.5))
 h_final = do.call(Heatmap, c(list(M[, final_cols], name = "final guild", col = c("0" = absent, "1" = blue_dark),
-                                  column_title = "Final\nguilds", left_annotation = left, width = unit(cell_w * length(final_cols), "mm"),
+                                  column_title = "Final\nguilds", left_annotation = left, width = unit(cell_w * length(final_cols), "mm"), column_labels = col_lab(final_cols),
                                   heatmap_legend_param = list(at = c(1, 0), labels = c("member", "not a member"),
                                                               title_gp = gpar(fontsize = 9, fontface = "bold"), labels_gp = gpar(fontsize = 8))),
                              common))
@@ -85,7 +87,7 @@ panel_title = sapply(code, function(k) {
 })
 h_rest = do.call(Heatmap, c(list(R, name = "underlying call", col = c("0" = absent, "1" = blue, "2" = blue_dark),
                                  column_split = panel, column_title = unname(panel_title), column_gap = unit(1.5, "mm"),
-                                 column_labels = panel_cols, width = unit(cell_w * ncol(R), "mm"),
+                                 column_labels = col_lab(panel_cols), width = unit(cell_w * ncol(R), "mm"),
                                  heatmap_legend_param = list(at = c(1, 0), labels = c("present", "absent"),
                                                              title_gp = gpar(fontsize = 9, fontface = "bold"), labels_gp = gpar(fontsize = 8))),
                             common))
@@ -95,7 +97,7 @@ sub = sprintf("Rows: genomes grouped by final guild (H1 to A5); the %s (%.0f%%) 
               format(sum(n_final == 0), big.mark = ","), 100 * mean(n_final == 0))
 draw_it = function() draw(ht, ht_gap = unit(3, "mm"), merge_legends = TRUE, heatmap_legend_side = "right",
                           column_title = paste0(title, "\n", sub), column_title_gp = gpar(fontsize = 12, col = ink))
-png(file.path(out_dir, "drep_winners_guild_heatmap.png"), width = 17, height = 11.5, units = "in", res = 300, bg = "white"); draw_it(); invisible(dev.off())
-cairo_pdf(file.path(out_dir, "drep_winners_guild_heatmap.pdf"), width = 17, height = 11.5, bg = "white"); draw_it(); invisible(dev.off())
+png(file.path(out_dir, "drep_winners_guild_heatmap.png"), width = 17, height = 12.5, units = "in", res = 300, bg = "white"); draw_it(); invisible(dev.off())
+cairo_pdf(file.path(out_dir, "drep_winners_guild_heatmap.pdf"), width = 17, height = 12.5, bg = "white"); draw_it(); invisible(dev.off())
 message(sprintf("genomes %d; columns %d (%d final); final-guild patterns %d; no final guild %d; H1 members %d",
                 nrow(M), ncol(M), length(final_cols), length(upat), sum(n_final == 0), sum(M[, "guild_H1_obligate_aerobes"])))
