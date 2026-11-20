@@ -14,7 +14,7 @@ Local paths are relative to this repository unless absolute.
 | File | `/Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx` |
 | Main sheet | `ersynthesis_metadata`: 1,068 rows × 91 columns, one row per sequencing library |
 | Other sheets | `binning_metadata`, `nbp`, `coverage_allcols`, `er.allreports`, `neon-binning`, `Sheet1`, `Sheet3`, `Sheet4` |
-| Read by | `scripts/prepare_analysis_inputs_covweighting.R` |
+| Read by | `scripts/archive/make_fastq2traits_covweighting.R` (sequencing depth) |
 
 Key columns in `ersynthesis_metadata`:
 
@@ -177,7 +177,7 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   - Unmapped reads are not counted.
   - The values are not depth-normalized.
   - 17.7% of cells are zero.
-- **Duplicate samples:** the 986 columns represent 977 distinct FASTQs. 9 FASTQ IDs appear twice (`52459.1.340408.*`, `52591.2.391164.*`). `prepare_analysis_inputs_covweighting.R` keeps the `.filter-METAGENOME_mapped.sort` column of each pair.
+- **Duplicate samples:** the 986 columns represent 977 distinct FASTQs. 9 FASTQ IDs appear twice (`52459.1.340408.*`, `52591.2.391164.*`). The archived coverage-weighting scripts keep the `.filter-METAGENOME_mapped.sort` column of each pair. `fastq2traits.txt` keeps both copies and marks the raw-read copy `use = FALSE`.
 
 ### Coverage: `ER_allgenomes_allsample_coverm.txt`
 
@@ -187,12 +187,16 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
 ## Scripts that turn these into analysis inputs
 
 - `scripts/prepare_analysis_inputs_traits.R`: builds the two `bins2traits_final*` tables.
-- `scripts/prepare_analysis_inputs_covweighting.R`:
-  - Reads metadata, coverage and traits.
-  - Normalizes coverage by filtered bp (× 1e6).
-  - Builds a sample × trait matrix by coverage-weighting genome traits.
-  - **Not finished:** the final loop refers to objects that this script never defines (`meancoverage_norm`, `mags_microtrait_matrixatgranularity3`, `"mag-id"`), and nothing is written to disk.
-- `scripts/prepare_analysis_inputs-soilwarming.R`: the soil-column-warming version (different project and paths), used as the template for the two above.
+- `scripts/make_fastq2traits.R`: builds `data/fastq2traits.txt`, the fastq × trait matrix.
+  - Each fastq's value for a trait is the abundance-weighted mean over its genomes. Weights are CoverM relative abundance within mapped reads, so they sum to 1 in each fastq.
+  - For a 0/1 trait, the value is the fraction of the mapped community that carries it. For a count trait, it is the weighted mean count per genome. Setting `binarize = TRUE` treats every trait as 0/1.
+  - Covers all 986 CoverM columns. The `use` column marks the 977 fastqs used in the analyses.
+- Archived: `scripts/archive/prepare_analysis_inputs_covweighting.R` (the earlier coverage-weighting script) and `scripts/archive/make_fastq2traits_covweighting.R` (its reimplementation, compared with `fastq2traits.txt`).
+  - Weights are trimmed-mean coverage ÷ filtered fastq bp × 1e6, summed rather than averaged over genomes.
+  - Covers 974 fastqs.
+  - The output and the comparison are in `results/archive/fastq2traits_comparison/`.
+  - Finding: the sum equals S × a weighted mean, where S is the fastq's total normalized MAG coverage. S varies 11-fold across fastqs and tracks % reads mapped. Once divided by S, the result agrees with `fastq2traits.txt` (median per-trait Spearman 0.98).
+- `scripts/prepare_analysis_inputs-soilwarming.R`: the soil-column-warming version (different project and paths), used as the template for `prepare_analysis_inputs_traits.R` and the archived coverage-weighting script.
 
 ## ECOSYS functional guilds
 
