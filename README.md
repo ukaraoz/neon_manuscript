@@ -187,10 +187,18 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
 ## Scripts that turn these into analysis inputs
 
 - `scripts/prepare_analysis_inputs_traits.R`: builds the two `bins2traits_final*` tables.
-- `scripts/make_fastq2traits.R`: builds `data/fastq2traits.txt`, the fastq × trait matrix.
+- `scripts/make_fastq2traits.R`: builds the fastq × trait matrix `data/fastq2traits.txt` and the sample × trait matrix `data/sample2traits.txt`.
+  - Both are wide matrices: an ID column (`fastq_id` or `sample`), then one column per trait. `--with_metadata` also writes `*_annotated.txt` copies with the fastq or sample information (project, bp, % reads mapped, …) before the traits.
   - Each fastq's value for a trait is the abundance-weighted mean over its genomes. Weights are CoverM relative abundance within mapped reads, so they sum to 1 in each fastq.
   - For a 0/1 trait, the value is the fraction of the mapped community that carries it. For a count trait, it is the weighted mean count per genome. Setting `binarize = TRUE` treats every trait as 0/1.
-  - Covers all 986 CoverM columns. The `use` column marks the 977 fastqs used in the analyses.
+  - The weights are CoverM relative abundance, which is proportional to mean coverage. Genomes therefore count by copies (roughly cells), not by share of the DNA.
+  - Setting `count_per_mbp = TRUE` divides the 51 count traits by genome size before weighting and writes `*_countpermbp.txt`. Genome size comes from `data/pooled_bins_checkm.tsv`: estimated size (length ÷ completeness) by default, or assembled length with `genome_size = "assembled"`.
+  - Run it from the command line: `Rscript scripts/make_fastq2traits.R` for the default outputs, and `Rscript scripts/make_fastq2traits.R --count_per_mbp` for the per-Mbp version. `--binarize`, `--genome_size=assembled` and `--with_metadata` also work.
+  - Rows of `fastq2traits.txt` are the 977 fastqs with `use` = TRUE. The 9 duplicated-name copies are left out.
+  - Per-sample outputs cover 904 samples: `data/sample2relabundance.txt` (genomes × samples, one column per sample) and `data/sample2traits.txt`. Sample names are unique across projects.
+    - 70 samples were sequenced in two fastqs: 60 banfield-plant_types, 9 NEON and 1 WHONDRS.
+    - Their fastqs are pooled as if mapped together, each weighted by its mapped bp (fastq bp × % reads mapped).
+    - Duplicated-name copies (`use` = FALSE) and the 3 fastqs without metadata are excluded.
 - Archived: `scripts/archive/prepare_analysis_inputs_covweighting.R` (the earlier coverage-weighting script) and `scripts/archive/make_fastq2traits_covweighting.R` (its reimplementation, compared with `fastq2traits.txt`).
   - Weights are trimmed-mean coverage ÷ filtered fastq bp × 1e6, summed rather than averaged over genomes.
   - Covers 974 fastqs.
