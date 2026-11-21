@@ -196,6 +196,11 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   - Run it from the command line: `Rscript scripts/make_fastq2traits.R` for the default outputs, and `Rscript scripts/make_fastq2traits.R --count_per_mbp` for the per-Mbp version. `--binarize`, `--genome_size=assembled` and `--with_metadata` also work.
   - Rows of `fastq2traits.txt` are the 977 fastqs with `use` = TRUE. The 9 duplicated-name copies are left out.
   - Per-sample outputs cover 904 samples: `data/sample2relabundance.txt` (genomes × samples, one column per sample) and `data/sample2traits.txt`. Sample names are unique across projects.
+  - **Committed to the repo:** `data/sample2traits.txt` and `data/sample2traits_countpermbp.txt` (904 samples × 236 traits, about 3.6 MB each). These are the only files under `data/` that are tracked.
+    - The other outputs are not committed. Regenerate them with `Rscript scripts/make_fastq2traits.R` (add `--count_per_mbp` and/or `--with_metadata` as needed):
+      - `fastq2traits*.txt`
+      - the `*_annotated.txt` files
+      - `sample2relabundance.txt` (96 MB, too large for GitHub)
     - 70 samples were sequenced in two fastqs: 60 banfield-plant_types, 9 NEON and 1 WHONDRS.
     - Their fastqs are pooled as if mapped together, each weighted by its mapped bp (fastq bp × % reads mapped).
     - Duplicated-name copies (`use` = FALSE) and the 3 fastqs without metadata are excluded.
