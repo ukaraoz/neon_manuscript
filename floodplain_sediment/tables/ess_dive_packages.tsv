@@ -1,0 +1,13 @@
+year	doi	essdive_package_id	file	size_kb_reported	download_url
+2017	10.15485/2997557	ess-dive-29fdb34280bb0e3-20250925T190828226	MAGs_2017_tar.gz	342590.7314453125	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-ef2eda0de281c09-20250919T180806161
+2017	10.15485/2997557	ess-dive-29fdb34280bb0e3-20250925T190828226	MAG_metadata_2017.csv	198.689453125	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1b48631ccfb89a1-20250919T181155058
+2017	10.15485/2997557	ess-dive-29fdb34280bb0e3-20250925T190828226	dd.csv	2.43359375	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e387653826a2533-20250924T181825672
+2017	10.15485/2997557	ess-dive-29fdb34280bb0e3-20250925T190828226	flmd.csv	0.5771484375	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f9832552352ae5a-20250924T181825677
+2018	10.15485/2997559	ess-dive-8bcf47aff705633-20250925T190850116	MAG_metadata_2018.csv	214.859375	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-63582e96e73680b-20250919T182043966
+2018	10.15485/2997559	ess-dive-8bcf47aff705633-20250925T190850116	flmd.csv	0.5771484375	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-347ee8ad64ad308-20250919T182015987
+2018	10.15485/2997559	ess-dive-8bcf47aff705633-20250925T190850116	dd.csv	2.51953125	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a6360949307a82c-20250924T182213211
+2018	10.15485/2997559	ess-dive-8bcf47aff705633-20250925T190850116	MAGs_2018_tar.gz	375524.1513671875	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a3e6ce19321e41f-20250919T182043968
+2019	10.15485/2997556	ess-dive-cfe28434760f259-20250925T190916710	MAGs_2019_tar.gz	376838.3076171875	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-11bcfe2b0edc945-20250919T183851427
+2019	10.15485/2997556	ess-dive-cfe28434760f259-20250925T190916710	MAG_metadata_2019.csv	196.9462890625	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-9c3446f0f21eeb7-20250919T183851422
+2019	10.15485/2997556	ess-dive-cfe28434760f259-20250925T190916710	dd.csv	2.43359375	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-7a1b57471fc56ba-20250924T182524105
+2019	10.15485/2997556	ess-dive-cfe28434760f259-20250925T190916710	flmd.csv	0.5771484375	https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-c4494851199415b-20250924T182524111
