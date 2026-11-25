@@ -1,0 +1,22 @@
+# Recommended detection HMM per rp16 gene, from hmm_compare/ (run_rp_hmm_compare.py): IMG proteins on scaffolds >= 1 kb of
+# metagenomes 3300044761 + 3300034151. "complete" = a called protein covering >= 80% of a whole-protein model;
+# complete_union = complete proteins called by any model. Counts are the two samples combined.
+# rpp = custom HMM in rp_phyloprofiler/data/hmm. All recommended models call far more fragments than TIGRFAM/KOfam:
+# apply a model-coverage filter (suggested >= 50%) before counting or placing.
+gene	protein	recommended_model	cutoff	complete_found	complete_union	fragments_called	alternatives_missing_no_complete	models_missing_complete (n missed)	note
+rplB	uL2	rplB_rpp	TC 43	83	83	60	graftm_ACE	TIGR01171 (1), K02886 (1), PF00181 (1; N-terminal domain only)	missed complete gene is a divergent 242-aa uL2
+rplC	uL3	rplC_rpp	TC 37	72	72	41	TIGR03625, PF00297, K02906, graftm_ACE	TIGR03626 archaeal (72)	
+rplD	uL4	rplD_rpp	TC 40	72	72	44	PF00573	TIGR03953 (5), K02926 (5), TIGR03672 archaeal (69)	
+rplE	uL5	rplE_rpp	TC 51	80	80	39	K02931, graftm_ACE	-	no TIGRFAM model; PF00281 covers the N-terminal domain only
+rplF	uL6	rplF_rpp	TC 46	95	95	17	PF00347, graftm_ACE	TIGR03654 (22), K02933 (5), TIGR03653 archaeal (94)	TIGR03654 is too strict here
+rplN	uL14	rplN_rpp	TC 50	90	90	20	PF00238, graftm_ACE	TIGR01067 (2), K02874 (1), TIGR03673 archaeal (89)	
+rplO	uL15	rplO_rpp	TC 45	68	68	30	PF00828	TIGR01071 (2), K02876 (2)	
+rplP	uL16	PF00252	GA 20.7	72	72	26	graftm_ACE; or rplP_rpp + PF00252 combined	rplP_rpp (2), TIGR01164 (2), K02878 (2), TIGR00279 archaeal (72)	rplP_rpp gives no hit on 2 complete 162/164-aa uL16 (divergent lineage?)
+rplR	uL18	rplR_rpp	TC 51	82	82	23	K02881	TIGR00060 (1), PF00861 (1)	
+rplV	uL22	rplV_rpp	TC 27	90	90	23	PF00237	TIGR01044 (3), K02890 (2), TIGR01038 archaeal (87)	
+rplX	uL24	rplX_rpp	TC 50	90	90	11	-	TIGR01079 (3), PF17136 (2), K02895 (1), TIGR01080 archaeal (87)	
+rpsC	uS3	rpsC_rpp (rpS3_Diamond2019)	TC 40	72	72	39	PF00189 (C-terminal domain), K02982	TIGR01009 (4), TIGR01008 archaeal (68)	used first in the rpsC GraftM package
+rpsH	uS8	rpsH_rpp	TC 46	92	92	24	PF00410	K02994 (2)	no TIGRFAM model
+rpsJ	uS10	PF00338	GA 21.2	85	85	15	graftm_ACE	TIGR01049 (4), K02946 (1), TIGR01046 archaeal (81)	no custom HMM in rp_phyloprofiler
+rpsQ	uS17	rpsQ_rpp	TC 36	93	93	9	PF00366	TIGR03635 (9), K02961 (3), TIGR03630 archaeal (91)	TIGR03635 is too strict here
+rpsS	uS19	rpsS_rpp	TC 65	98	98	9	PF00203, graftm_ACE	TIGR01050 (4), K02965 (4), TIGR01025 archaeal (94)	

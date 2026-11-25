@@ -1,0 +1,23 @@
+# rp16: the 16 ribosomal proteins of Hug et al. 2016 (Nat Microbiol 1:16048), used as single-copy phylogenetic markers.
+# rpp_*: custom HMMs in /global/homes/u/ukaraoz/bin/rp_phyloprofiler/data/hmm (built from Hug et al. alignments; rpsC = rpS3_Diamond2019); rpsJ has none there.
+# tigrfam_*, pfam: models in /global/cfs/cdirs/m3260/refdata/rp16_hmms/rp16.{TIGRFAM,pfam}.hmm (TC / GA = trusted / gathering cutoff).
+# pfam lists only the uL/uS family models (eL/eS paralogs such as L15e, L24e, S8e excluded); for rplB, rplE, rpsC it covers one domain only.
+# kofam: KEGG KO for the bacterial/universal protein with its ko_list threshold and score type (/global/cfs/cdirs/m4915/ref_data/kegg/kegg_2022_microtrait/kofam).
+# graftm_package: ACE GraftM store (data.ace.uq.edu.au/public/graftm/7/) or our own build; "-" = none.
+gene	protein	subunit	rpp_hmm	rpp_name	rpp_length	rpp_nseq	rpp_tc	tigrfam_bact	tigrfam_bact_tc	tigrfam_arch_euk	tigrfam_arch_euk_tc	pfam	pfam_ga	kofam	kofam_threshold	kofam_score_type	graftm_package
+rplB	uL2	LSU	rplB.hmm	rplB	277	1014	43.00	TIGR01171	174.50	-	-	PF00181 (N-terminal domain)	27.20	K02886	164.63	full	7.07.ribosomal_protein_L2_rplB.gpkg
+rplC	uL3	LSU	rplC.hmm	rplC	304	970	37.00	TIGR03625	142.90	TIGR03626	308.70	PF00297	22.60	K02906	107.37	full	7.08.ribosomal_protein_L3_rplC.gpkg
+rplD	uL4	LSU	rplD.hmm	rplD	302	1012	40.00	TIGR03953	130.10	TIGR03672	269.75	PF00573	21.20	K02926	99.57	domain	-
+rplE	uL5	LSU	rplE.hmm	rplE	306	1036	51.00	-	-	-	-	PF00281 (N-terminal domain)	23.80	K02931	108.90	full	7.09.ribosomal_protein_L5_rplE.gpkg
+rplF	uL6	LSU	rplF.hmm	rplF	187	1035	46.00	TIGR03654	168.55	TIGR03653	185.40	PF00347	21.50	K02933	80.67	domain	7.10.ribosomal_protein_L6_rplF.gpkg
+rplN	uL14	LSU	rplN.hmm	rplN	132	1049	50.00	TIGR01067	111.10	TIGR03673	191.45	PF00238	23.60	K02874	99.33	domain	7.13.ribosomal_protein_L14b_L23e_rplN.gpkg
+rplO	uL15	LSU	rplO.hmm	rplO	255	1003	45.00	TIGR01071	77.95	-	-	PF00828	21.70	K02876	46.73	full	-
+rplP	uL16	LSU	rplP.hmm	rplP	175	832	26.00	TIGR01164	76.85	TIGR00279	223.55	PF00252	20.70	K02878	105.17	full	7.14.ribosomal_protein_L16_L10E_rplP.gpkg
+rplR	uL18	LSU	rplR.hmm	rplR	233	1016	51.00	TIGR00060	87.85	-	-	PF00861	27.80	K02881	43.27	domain	-
+rplV	uL22	LSU	rplV.hmm	rplV	201	1000	27.00	TIGR01044	73.65	TIGR01038	79.85	PF00237	22.90	K02890	78.80	full	-
+rplX	uL24	LSU	rplX.hmm	rplX	205	1030	50.00	TIGR01079	53.70	TIGR01080	47.65	PF17136	27.00	K02895	41.53	domain	-
+rpsC	uS3	SSU	rpsC.hmm	rpS3_Diamond2019	231	2249	40.00	TIGR01009	114.50	TIGR01008	150.25	PF00189 (C-terminal domain)	27.60	K02982	106.57	full	rpsC.GTDB_r232.cap2.gpkg (built here, GTDB r232)
+rpsH	uS8	SSU	rpsH.hmm	rpsH	149	1048	46.00	-	-	-	-	PF00410	24.00	K02994	77.47	domain	S8.GTDB.nr.gpkg (laxeye/graftm-add-gpkg)
+rpsJ	uS10	SSU	-	-	-	-	-	TIGR01049	72.75	TIGR01046	96.25	PF00338	21.20	K02946	55.70	domain	7.18.ribosomal_protein_S10_rpsJ.gpkg
+rpsQ	uS17	SSU	rpsQ.hmm	rpsQ	259	970	36.00	TIGR03635	88.70	TIGR03630	105.00	PF00366	23.10	K02961	80.47	domain	-
+rpsS	uS19	SSU	rpsS.hmm	rpsS	182	931	65.00	TIGR01050	89.35	TIGR01025	139.00	PF00203	21.00	K02965	102.57	domain	7.21.ribosomal_protein_S19_rpsS.gpkg
