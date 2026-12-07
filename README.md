@@ -204,6 +204,10 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
     - 70 samples were sequenced in two fastqs: 60 banfield-plant_types, 9 NEON and 1 WHONDRS.
     - Their fastqs are pooled as if mapped together, each weighted by its mapped bp (fastq bp × % reads mapped).
     - Duplicated-name copies (`use` = FALSE) and the 3 fastqs without metadata are excluded.
+- `scripts/make_er_community_traits.R`: builds the East River community trait table keyed by SampleSiteCode, `results/er_community_traits/ER_community_microbial_traits_countpermbp.csv` (from `sample2traits_countpermbp.txt`; `--version=raw` writes `ER_community_microbial_traits.csv` from `sample2traits.txt`). This is the microbial target table of the AlphaSubsurface prediction tasks (github.com/NicolaFalco/AlphaSubsurface, `data_repo/CO/fetch_microbialtraits.py` pulls it from here).
+  - All 904 samples. The ER 2018 soil metagenomes `<SampleSiteCode>-SC-SDNA` get the soil SampleSiteCode (250; each checked on IGSN against `ersynthesis_metadata.xlsx`); every other sample keeps its sample name.
+  - Drops traits that are 0 in every sample (24) and traits identical to an earlier trait in every sample (11), keeping 201. Values are copied as text.
+  - A `.source.json` next to each CSV records the input commit, the soil table and its MD5, and the dropped traits. Both CSVs are committed.
 - Archived: `scripts/archive/prepare_analysis_inputs_covweighting.R` (the earlier coverage-weighting script) and `scripts/archive/make_fastq2traits_covweighting.R` (its reimplementation, compared with `fastq2traits.txt`).
   - Weights are trimmed-mean coverage ÷ filtered fastq bp × 1e6, summed rather than averaged over genomes.
   - Covers 974 fastqs.

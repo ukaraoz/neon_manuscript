@@ -1,0 +1,29 @@
+{
+  "input": "data/sample2traits_countpermbp.txt",
+  "input_commit": "1fbbe7b6d723ce7507e35aceb503252b6f8200fc",
+  "version": "countpermbp",
+  "soil_table": "/Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote/ESSDIVE-submission/ER_2018_NEON_soil-physical-chemical-measurements.csv",
+  "soil_table_md5": "edf0449b0cb2383c4b9e2493c8ea8009",
+  "metadata": "/Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx",
+  "built_utc": "2026-12-07T22:18:29Z",
+  "n_samples": 904,
+  "n_source_traits": 236,
+  "n_soil_samples": 438,
+  "n_matched_soil_samples": 250,
+  "igsn_checked": true,
+  "n_traits": 201,
+  "dropped_zero_sum_traits": ["Resource Acquisition:Substrate uptake:N compound transport:uric acid transport", "Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:3-hydroxypropionate pathway", "Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:dicarboxylate-hydroxybutyrate pathway", "Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation of pyruvate to isobutanol", "Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation of acetylene to acetate", "Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation of acetylene to acetate and ethanol", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:S as terminal electron acceptor:sulfur", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:S as terminal electron acceptor:DMSP", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:methylotrophic methanogenesis:from methanethiol", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:methylotrophic methanogenesis:from methanol", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:methylotrophic methanogenesis:from TMAO", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:methylotrophic methanogenesis:from monomethylamine", "Resource Use:Chemotrophy:chemolithoheterotrophy:anaerobic respiration:methylotrophic methanogenesis:from dimethylamine", "Resource Use:Chemotrophy:chemolithoautotrophy:anaerobic ammonia oxidation", "Resource Use:Phototrophy:photosystem:anoxygenic:anoxygenic photosystem I", "Resource Use:Phototrophy:pigments:core:anoxygenic:bacteriochlorophyll a", "Resource Use:Phototrophy:pigments:core:anoxygenic:bacteriochlorophyll b", "Resource Use:Phototrophy:pigments:core:anoxygenic:bacteriochlorophyll c", "Resource Use:Phototrophy:pigments:core:anoxygenic:bacteriochlorophyll d", "Resource Use:Phototrophy:pigments:core:anoxygenic:bacteriochlorophyll e", "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:diaponeurosporene", "Resource Use:Phototrophy:pigments:accessory:carotenoid:xanthophyll:spheroidenone", "Resource Use:Phototrophy:pigments:accessory:phycobiliprotein:phycoerythrocyanin", "Resource Use:Phototrophy:pigments:accessory:phycobiliprotein:chlorophyll a/b binding light-harvesting protein"],
+  "dropped_redundant_traits": {
+    "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:lycopene": "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:neurosporene",
+    "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:betacarotene": "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:gammacarotene",
+    "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:betaisorenieratene": "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:chlorobactene",
+    "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:isorenieratene": "Resource Use:Phototrophy:pigments:accessory:carotenoid:carotene:chlorobactene",
+    "Resource Use:Phototrophy:pigments:accessory:phycobiliprotein:phycocyanin": "Resource Use:Phototrophy:photosystem:oxygenic:cytochrome b6f complex",
+    "Stress Tolerance:Specific:temperature:high:protection, repair, degradation of denatured/misfolded proteins:heat shock proteins": "Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:heat shock proteins",
+    "Stress Tolerance:Specific:temperature:high:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases": "Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases",
+    "Stress Tolerance:Specific:desiccation/osmotic/salt stress:enhancement of microenvironment:EPS biosynthesis/export": "Stress Tolerance:General:biofilm formation:EPS biosynthesis/export",
+    "Stress Tolerance:Specific:pH stress:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases": "Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases",
+    "Stress Tolerance:Specific:oxidative stress:redox sensing:redox sensing two component systems": "Stress Tolerance:Specific:pH stress:redox sensing:redox sensing two component systems",
+    "Stress Tolerance:Specific:oxygen limitation:redox sensing:redox sensing two component systems": "Stress Tolerance:Specific:pH stress:redox sensing:redox sensing two component systems"
+  }
+}
