@@ -2,10 +2,10 @@
   "input": "data/sample2traits.txt",
   "input_commit": "1fbbe7b6d723ce7507e35aceb503252b6f8200fc",
   "version": "raw",
-  "soil_table": "/Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote/ESSDIVE-submission/ER_2018_NEON_soil-physical-chemical-measurements.csv",
+  "soil_table": "data/ER_2018_NEON_soil-physical-chemical-measurements.csv",
   "soil_table_md5": "edf0449b0cb2383c4b9e2493c8ea8009",
   "metadata": "/Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx",
-  "built_utc": "2026-12-07T22:18:29Z",
+  "built_utc": "2026-12-07T22:34:16Z",
   "n_samples": 904,
   "n_source_traits": 236,
   "n_soil_samples": 438,
@@ -25,5 +25,27 @@
     "Stress Tolerance:Specific:pH stress:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases": "Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases",
     "Stress Tolerance:Specific:oxidative stress:redox sensing:redox sensing two component systems": "Stress Tolerance:Specific:pH stress:redox sensing:redox sensing two component systems",
     "Stress Tolerance:Specific:oxygen limitation:redox sensing:redox sensing two component systems": "Stress Tolerance:Specific:pH stress:redox sensing:redox sensing two component systems"
+  },
+  "growth_temperature": {
+    "genome_file": "data/microtrait_pooled_bins_comp50cont25_wneoncoassembly/trait_matrixatgranularity1.txt",
+    "genome_file_commit": [],
+    "abundance_file": "data/sample2relabundance.txt",
+    "abundance_file_commit": [],
+    "n_genomes": 6216,
+    "max_mgt_h": 100,
+    "dropped_mgt_genomes": {
+      "3300043609.004_sub": 183.731159757408,
+      "3300046319.004": 556.907130853144,
+      "3300046328.003_sub": 590.542593531139,
+      "3300052979_86": 101.919743992955,
+      "3300052984_22": 193.377776109522,
+      "3300053031_95": 176.456222495729,
+      "PLM3_93cm_b1_jun2017_Maxbin2_005_sub.contigs": 6859.11326018586,
+      "metabat.3300043592.5": 220.402707340155,
+      "metabat.3300044541.14_sub": 304.248016797948,
+      "metabat.3300046334.11_sub": 19776.9686048093,
+      "metabat.3300054999.29_sub": 1.4259472038108e+20
+    },
+    "columns": ["mgt_wmean_h", "mgt_wmedian_h", "ogt_wmean_C", "ogt_wmedian_C"]
   }
 }
