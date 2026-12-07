@@ -5,14 +5,16 @@
 ###         data/ER_2018_NEON_soil-physical-chemical-measurements.csv: the ER 2018 soil table (ESS-DIVE submission, 438
 ###           soil samples keyed by SampleSiteCode and IGSN; copied from
 ###           /Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote/ESSDIVE-submission/, MD5 edf0449b0cb2383c4b9e2493c8ea8009)
-###         /Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx (sheet ersynthesis_metadata: sample -> IGSN)
+###         /Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx (sheet ersynthesis_metadata: sample -> IGSN,
+###           latitude, longitude)
 ###         data/microtrait_pooled_bins_comp50cont25_wneoncoassembly/trait_matrixatgranularity1.txt: per-genome microTrait
 ###           predictions mingentime (minimum generation time, h, from codon usage bias) and optimumT (optimum growth
 ###           temperature, C) for the 12,898 genomes
 ###         data/sample2relabundance.txt: genome x sample relative abundance (%) of the 6,216 dRep genomes in the 904 samples
 ### Output: results/er_community_traits/ER_community_microbial_traits_countpermbp.csv (or ER_community_microbial_traits.csv
-###           for --version=raw): comma-separated, SampleSiteCode, the kept traits, then the 4 growth rate/temperature
-###           columns; one row per sample (904), in the
+###           for --version=raw): comma-separated, SampleSiteCode, latitude, longitude (decimal degrees, from the
+###           metadata sheet; NA for the 5 tas-riverwater samples without coordinates), the sample metadata columns below,
+###           the kept traits, then the 4 growth rate/temperature columns; one row per sample (904), in the
 ###           order of the input; trait names containing commas are quoted; values copied as text, unchanged
 ###         the same name with .source.json: input file and its commit, soil table and MD5, counts, the dropped traits
 ### SampleSiteCode: the ER 2018 soil metagenomes (project brodie-neon-Gs0149986) are named <SampleSiteCode>-SC-SDNA, e.g.
@@ -20,6 +22,13 @@
 ###   code (250 samples); every other sample (other East River synthesis projects) keeps its sample name as SampleSiteCode.
 ###   Every name match is checked on IGSN (metadata IGSN of the sample = soil-table IGSN of the code); the script stops on
 ###   any disagreement.
+### Sample metadata (after longitude; from the metadata sheet, the text "NA" read as missing):
+###   IGSN; sampling_date (YYYY-MM-DD); depth_cm (as written in the sheet, e.g. "0-5", "30", "15-..") with depth_top_cm and
+###   depth_bottom_cm parsed from it (a single depth gives top = bottom; "15-.." gives top 15, bottom NA; the 6 Mancos shale
+###   samples' "50000" is not a plausible depth and gives NA for both); then the design factors, each recorded for one or
+###   two projects: vegetation, vegetation_stream (banfield plant_types), meander_stream (banfield floodplain), snowpit
+###   (brodie snowmelt), flooded_drained (keiluweit floodplain time series), drought_site, drought_vegetation,
+###   drought_timepoint, drought_replicate (banfield drought), vegetation_type, plant_species (brodie NEON)
 ### Growth rate and optimum temperature (appended after the traits, the same in both versions): abundance-weighted mean and
 ###   median over the genomes in each sample: mgt_wmean_h, mgt_wmedian_h, ogt_wmean_C, ogt_wmedian_C. Generation times above
 ###   --max_mgt hours (default 100) are failed predictions (a few genomes reach 10^3-10^20 h) and are left out, with the
@@ -65,8 +74,8 @@ code = ifelse(matched, prefix, st$sample)
 stopifnot(!anyDuplicated(code))
 
 # IGSN check of every name match
-md = as.data.frame(read_excel(metadata_xlsx, sheet = "ersynthesis_metadata"))[, c("sample", "IGSN")]
-md = md[!is.na(md$sample) & !is.na(md$IGSN), ]
+md_all = as.data.frame(read_excel(metadata_xlsx, sheet = "ersynthesis_metadata"))
+md = md_all[!is.na(md_all$sample) & !is.na(md_all$IGSN), c("sample", "IGSN")]
 igsn = trimws(as.character(md$IGSN[match(st$sample[matched], md$sample)]))
 code_by_igsn = soil$SampleSiteCode[match(igsn, trimws(soil$IGSN))]
 bad = which(is.na(code_by_igsn) | code_by_igsn != code[matched])
@@ -98,7 +107,38 @@ gt = data.frame(
   ogt_wmedian_C = apply(W, 2, function(w) wmedian(g$optimumT, w)))
 
 dir.create(out_dir, showWarnings = FALSE)
-res = data.frame(SampleSiteCode = code, V[, keep, drop = FALSE], gt, check.names = FALSE)
+# sample coordinates from the metadata sheet (every sample name is in it once); the ER 2018 soil samples agree with the
+# soil table's Latitude/Longitude
+md_all = md_all[!is.na(md_all$sample), ]
+stopifnot(all(st$sample %in% md_all$sample), !anyDuplicated(md_all$sample[md_all$sample %in% st$sample]))
+lat = as.numeric(md_all$latitude[match(st$sample, md_all$sample)])
+lon = as.numeric(md_all$longitude[match(st$sample, md_all$sample)])
+stopifnot(identical(is.na(lat), is.na(lon)), all(is.na(lat) | (lat > 38 & lat < 40 & lon > -108 & lon < -106)))
+i = match(code[matched], soil$SampleSiteCode)
+stopifnot(isTRUE(all.equal(lat[matched], as.numeric(soil$Latitude[i]))), isTRUE(all.equal(lon[matched], as.numeric(soil$Longitude[i]))))
+
+# sample metadata and design factors
+mrow = md_all[match(st$sample, md_all$sample), ]
+txt = function(x) { x = trimws(as.character(x)); x[x %in% c("", "NA")] = NA; x }
+depth = txt(mrow[["depth (cm)"]])
+dpart = strsplit(ifelse(is.na(depth), "", depth), "-", fixed = TRUE)
+num = function(x) suppressWarnings(as.numeric(x))
+depth_top = num(vapply(dpart, function(x) if (length(x)) x[1] else NA_character_, ""))
+depth_bottom = num(vapply(dpart, function(x) if (length(x) == 2) x[2] else if (length(x) == 1) x[1] else NA_character_, ""))
+bad_depth = !is.na(depth_top) & depth_top > 1000
+depth_top[bad_depth] = NA; depth_bottom[bad_depth] = NA
+stopifnot(all(is.na(depth) | !is.na(depth_top) | bad_depth), all(depth_top <= depth_bottom, na.rm = TRUE))
+date = as.Date(mrow$sampling_date)
+stopifnot(all(is.na(date) | (date >= as.Date("2009-01-01") & date <= as.Date("2024-12-31"))))
+design = c(vegetation = "vegetation", vegetation_stream = "vegetation_stream", meander_stream = "meander_stream",
+           snowpit = "snowpit", flooded_drained = "flooded/drained", drought_site = "drought_site",
+           drought_vegetation = "drought_vegetation", drought_timepoint = "drought_timepoint",
+           drought_replicate = "drought_replicate", vegetation_type = "Vegetation Type", plant_species = "Plant Species")
+smeta = data.frame(IGSN = txt(mrow$IGSN), sampling_date = format(date, "%Y-%m-%d"), depth_cm = depth,
+                   depth_top_cm = depth_top, depth_bottom_cm = depth_bottom,
+                   lapply(design, function(x) txt(mrow[[x]])), check.names = FALSE)
+
+res = data.frame(SampleSiteCode = code, latitude = lat, longitude = lon, smeta, V[, keep, drop = FALSE], gt, check.names = FALSE)
 fwrite(res, out, sep = ",", quote = "auto", eol = "\n")
 gitc = function(f) system2("git", c("-C", repo, "log", "-1", "--format=%H", "--", f), stdout = TRUE)
 commit = gitc(input)
@@ -106,7 +146,9 @@ meta = list(input = input, input_commit = commit, version = version,
             soil_table = soil_csv, soil_table_md5 = unname(tools::md5sum(file.path(repo, soil_csv))), metadata = metadata_xlsx,
             built_utc = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
             n_samples = nrow(res), n_source_traits = length(traits), n_soil_samples = nrow(soil),
-            n_matched_soil_samples = sum(matched), igsn_checked = TRUE, n_traits = length(keep),
+            n_matched_soil_samples = sum(matched), igsn_checked = TRUE, n_samples_with_coordinates = sum(!is.na(lat)),
+            sample_metadata = list(columns = names(smeta), design_factor_source_columns = as.list(design),
+              n_samples_with_value = as.list(colSums(!is.na(smeta))), implausible_depth_set_to_NA = sum(bad_depth)), n_traits = length(keep),
             dropped_zero_sum_traits = dropped_zero, dropped_redundant_traits = redundant,
             growth_temperature = list(genome_file = genome_file, genome_file_commit = gitc(genome_file),
               abundance_file = abund_file, abundance_file_commit = gitc(abund_file), n_genomes = nrow(g),
