@@ -8,7 +8,7 @@
 ###         data/sample2relabundance.txt: the 6,216 dRep genomes (rows) and their abundances in the 904 samples
 ### Output: results/er_genome_traits/ER_drep_genome_traits.tsv: tab-separated, one row per dRep genome, in the order of
 ###           sample2relabundance.txt: genome, the 8 taxonomy columns of bins2traits_final.txt (classification, domain,
-###           phylum .. species), mingentime_h, optimumT_C, then the 236 traits (values copied as text, unchanged)
+###           phylum .. species), the 236 traits, then mingentime_h and optimumT_C (values copied as text, unchanged)
 ###         the same name with .source.json: inputs and commits, counts
 ### mingentime_h is the prediction as is: a few genomes have implausible values (11 over 100 h, up to 1.4e20 h), which the
 ###   community tables leave out (make_er_community_traits.R --max_mgt); filter them here the same way when using the column.
@@ -34,8 +34,8 @@ stopifnot(!anyDuplicated(drep), all(drep %in% bt$id), all(drep %in% mt$id))
 b = bt[match(drep, bt$id), ]
 m = mt[match(drep, mt$id), ]
 stopifnot(!anyNA(as.numeric(m$mingentime)), !anyNA(as.numeric(m$optimumT)))
-res = data.frame(genome = drep, b[, tax], mingentime_h = m$mingentime, optimumT_C = m$optimumT,
-                 b[, -(1:9)], check.names = FALSE)
+res = data.frame(genome = drep, b[, tax], b[, -(1:9)], mingentime_h = m$mingentime, optimumT_C = m$optimumT,
+                 check.names = FALSE)
 dir.create(dirname(out), showWarnings = FALSE)
 fwrite(res, out, sep = "\t", quote = FALSE, na = "NA", eol = "\n")
 
