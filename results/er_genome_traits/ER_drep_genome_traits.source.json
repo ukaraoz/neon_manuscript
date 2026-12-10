@@ -1,13 +1,15 @@
 {
   "traits_file": "data/bins2traits_final.txt",
   "microtrait_file": "data/microtrait_pooled_bins_comp50cont25_wneoncoassembly/trait_matrixatgranularity1.txt",
+  "checkm_file": "data/pooled_bins_checkm.tsv",
   "drep_genomes_from": "data/sample2relabundance.txt",
   "input_commits": {
     "traits_file": [],
     "microtrait_file": [],
+    "checkm_file": [],
     "abund_file": []
   },
-  "built_utc": "2026-12-10T05:49:44Z",
+  "built_utc": "2026-12-10T05:52:57Z",
   "n_genomes": 6216,
   "n_genomes_all": 12898,
   "n_traits": 236,
