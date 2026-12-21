@@ -1,0 +1,15 @@
+model	source	subunit
+amoA	additional_hmms	A
+pmoA	additional_hmms	A
+K10944	additional_hmms	A
+K28504	additional_hmms	A
+K10944_pmoA	additional_hmms	A
+pmoA-amoA	microtrait	A
+amoB	additional_hmms	B
+pmoB	additional_hmms	B
+K10945	additional_hmms	B
+pmoB-amoB	microtrait	B
+amoC	additional_hmms	C
+pmoC	additional_hmms	C
+K10946	additional_hmms	C
+pmoC-amoC	microtrait	C

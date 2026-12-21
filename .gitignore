@@ -1,0 +1,7 @@
+# genome_traits outputs: large tables live on Perlmutter and locally, not in git
+results/er_genome_traits/microtrait/
+results/er_genome_traits/additional_hmms/
+results/er_genome_traits/gtdbtk/
+results/er_genome_traits/*_tree/
+results/er_genome_traits/coxl_forms/
+results/er_genome_traits/variance_curve/*.rds

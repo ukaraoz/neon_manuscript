@@ -1,0 +1,195 @@
+label	ref_id	accession	subgroup	group	role	organism	phylum	order	taxopath	length
+REF__nife1a_WP_015407385	nife1a_WP_015407385	WP_015407385.1	1a	1	group1	Dehalococcoides mccartyi	Chloroflexi	Dehalogenimonas	HydNiFe;group1;1a	526
+REF__nife1a_WP_013217520	nife1a_WP_013217520	WP_013217520.1	1a	1	group1	Dehalogenimonas lykanthroporepellens	Chloroflexi	Dehalogenimonas	HydNiFe;group1;1a	523
+REF__nife1a_WP_013218717	nife1a_WP_013218717	WP_013218717.1	1a	1	group1	Dehalogenimonas lykanthroporepellens	Chloroflexi	Dehalogenimonas	HydNiFe;group1;1a	536
+REF__nife1a_WP_013011808	nife1a_WP_013011808	WP_013011808.1	1a	1	group1	Denitrovibrio acetiphilus	Deferribacteres	Deferribacterales	HydNiFe;group1;1a	479
+REF__nife1a_WP_013885747	nife1a_WP_013885747	WP_013885747.1	1a	1	group1	Flexistipes sinusarabici	Deferribacteres	Deferribacterales	HydNiFe;group1;1a	478
+REF__nife1a_WP_020589054	nife1a_WP_020589054	WP_020589054.1	1a	1	group1	Desulfobacter curvatus	Deltaproteobacteria	Desulfobacterales	HydNiFe;group1;1a	480
+REF__nife1a_WP_004071552	nife1a_WP_004071552	WP_004071552.1	1a	1	group1	Desulfobacter postgatei	Deltaproteobacteria	Desulfobacterales	HydNiFe;group1;1a	482
+REF__nife1a_WP_009380431	nife1a_WP_009380431	WP_009380431.1	1a	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1a	474
+REF__nife1a_WP_009368189	nife1a_WP_009368189	WP_009368189.1	1a	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1a	479
+REF__nife1a_WP_010939204	nife1a_WP_010939204	WP_010939204.1	1a	1	group1	Desulfovibrio vulgaris	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1a	510
+REF__nife1a_WP_026688533	nife1a_WP_026688533	WP_026688533.1	1a	1	group1	Bacillus aurantiacus	Firmicutes	Bacillales	HydNiFe;group1;1a	469
+REF__nife1a_WP_010244488	nife1a_WP_010244488	WP_010244488.1	1a	1	group1	Acetivibrio cellulolyticus	Firmicutes	Clostridiales	HydNiFe;group1;1a	470
+REF__nife1a_WP_021169773	nife1a_WP_021169773	WP_021169773.1	1a	1	group1	Sporomusa ovata	Firmicutes	Selenomonadales	HydNiFe;group1;1a	458
+REF__nife1a_WP_015739219	nife1a_WP_015739219	WP_015739219.1	1a	1	group1	Ammonifex degensii	Firmicutes	Thermoanaerobacterales	HydNiFe;group1;1a	458
+REF__nife1b_WP_012675774	nife1b_WP_012675774	WP_012675774.1	1b	1	group1	Persephonella marina	Aquificae	Aquificales	HydNiFe;group1;1b	586
+REF__nife1b_WP_029520216	nife1b_WP_029520216	WP_029520216.1	1b	1	group1	Persephonella sp. IF05-L8	Aquificae	Aquificales	HydNiFe;group1;1b	587
+REF__nife1b_WP_029523035	nife1b_WP_029523035	WP_029523035.1	1b	1	group1	Persephonella sp. KM09-Lau-8	Aquificae	Aquificales	HydNiFe;group1;1b	587
+REF__nife1b_WP_027390843	nife1b_WP_027390843	WP_027390843.1	1b	1	group1	Chrysiogenes arsenatis	Chrysiogenetes	Chrysiogenales	HydNiFe;group1;1b	568
+REF__nife1b_WP_013505701	nife1b_WP_013505701	WP_013505701.1	1b	1	group1	Desulfurispirillum indicum	Chrysiogenetes	Chrysiogenales	HydNiFe;group1;1b	570
+REF__nife1b_WP_028324338	nife1b_WP_028324338	WP_028324338.1	1b	1	group1	Desulfatirhabdium butyrativorans	Deltaproteobacteria	Desulfobacterales	HydNiFe;group1;1b	546
+REF__nife1b_WP_009380705	nife1b_WP_009380705	WP_009380705.1	1b	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1b	557
+REF__nife1b_WP_021760964	nife1b_WP_021760964	WP_021760964.1	1b	1	group1	Desulfovibrio gigas	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1b	551
+REF__nife1b_WP_010939208	nife1b_WP_010939208	WP_010939208.1	1b	1	group1	Desulfovibrio vulgaris	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1b	566
+REF__nife1b_WP_014468932	nife1b_WP_014468932	WP_014468932.1	1b	1	group1	Arcobacter butzleri	Epsilonproteobacteria	Campylobacterales	HydNiFe;group1;1b	576
+REF__nife1b_WP_011139497	nife1b_WP_011139497	WP_011139497.1	1b	1	group1	Wolinella succinogenes	Epsilonproteobacteria	Campylobacterales	HydNiFe;group1;1b	576
+REF__nife1b_WP_013163129	nife1b_WP_013163129	WP_013163129.1	1b	1	group1	Desulfurivibrio alkaliphilus	Epsilonproteobacteria	Desulfobacterales	HydNiFe;group1;1b	566
+REF__nife1b_WP_014353799	nife1b_WP_014353799	WP_014353799.1	1b	1	group1	Sulfobacillus acidophilus	Firmicutes	Clostridiales	HydNiFe;group1;1b	564
+REF__nife1b_WP_020374232	nife1b_WP_020374232	WP_020374232.1	1b	1	group1	Sulfobacillus thermosulfidooxidans	Firmicutes	Clostridiales	HydNiFe;group1;1b	564
+REF__nife1b_WP_013344606	nife1b_WP_013344606	WP_013344606.1	1b	1	group1	Ferrimonas balearica	Gammaproteobacteria	Alteromonadales	HydNiFe;group1;1b	567
+REF__nife1b_WP_011371454	nife1b_WP_011371454	WP_011371454.1	1b	1	group1	Thiomicrospira crunogena	Gammaproteobacteria	Thiotrichales	HydNiFe;group1;1b	568
+REF__nife1c_WP_011688559	nife1c_WP_011688559	WP_011688559.1	1c	1	group1	Solibacter usitatus	Acidobacteria	Solibacterales	HydNiFe;group1;1c	566
+REF__nife1c_WP_011525039	nife1c_WP_011525039	WP_011525039.1	1c	1	group1	Koribacter versatilis	Acidobacteria	Unclassified	HydNiFe;group1;1c	563
+REF__nife1c_WP_011714122	nife1c_WP_011714122	WP_011714122.1	1c	1	group1	Magnetococcus marinus	Alphaproteobacteria	Magnetococcales	HydNiFe;group1;1c	567
+REF__nife1c_WP_014198378	nife1c_WP_014198378	WP_014198378.1	1c	1	group1	Azospirillum brasilense	Alphaproteobacteria	Rhodospirillales	HydNiFe;group1;1c	545
+REF__nife1c_WP_022846122	nife1c_WP_022846122	WP_022846122.1	1c	1	group1	Desulfurobacterium sp. TC5-1	Aquificae	Desulfurobacteriales	HydNiFe;group1;1c	574
+REF__nife1c_WP_013638066	nife1c_WP_013638066	WP_013638066.1	1c	1	group1	Desulfurobacterium thermolithotrophum	Aquificae	Desulfurobacteriales	HydNiFe;group1;1c	575
+REF__nife1c_WP_011466351	nife1c_WP_011466351	WP_011466351.1	1c	1	group1	Rhodoferax ferrireducens	Betaproteobacteria	Burkholderiales	HydNiFe;group1;1c	568
+REF__nife1c_WP_009206448	nife1c_WP_009206448	WP_009206448.1	1c	1	group1	Sulfuricella denitrificans	Betaproteobacteria	Hydrogenophilales	HydNiFe;group1;1c	567
+REF__nife1c_WP_013010514	nife1c_WP_013010514	WP_013010514.1	1c	1	group1	Denitrovibrio acetiphilus	Deferribacteres	Deferribacterales	HydNiFe;group1;1c	560
+REF__nife1c_WP_013886108	nife1c_WP_013886108	WP_013886108.1	1c	1	group1	Flexistipes sinusarabici	Deferribacteres	Deferribacterales	HydNiFe;group1;1c	560
+REF__nife1c_WP_028581743	nife1c_WP_028581743	WP_028581743.1	1c	1	group1	Desulfobulbus japonicus	Deltaproteobacteria	Desulfobacterales	HydNiFe;group1;1c	566
+REF__nife1c_WP_010941450	nife1c_WP_010941450	WP_010941450.1	1c	1	group1	Geobacter sulfurreducens	Deltaproteobacteria	Desulfobacterales	HydNiFe;group1;1c	560
+REF__nife1c_WP_027371077	nife1c_WP_027371077	WP_027371077.1	1c	1	group1	Desulfovermiculus halophilus	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1c	566
+REF__nife1c_WP_010674404	nife1c_WP_010674404	WP_010674404.1	1c	1	group1	Aeromonas caviae	Gammaproteobacteria	Aeromonadales	HydNiFe;group1;1c	567
+REF__nife1c_WP_021568771	nife1c_WP_021568771	WP_021568771.1	1c	1	group1	Escherichia coli	Gammaproteobacteria	Enterobacteriales	HydNiFe;group1;1c	567
+REF__nife1c_WP_022854121	nife1c_WP_022854121	WP_022854121.1	1c	1	group1	Thermodesulfatator atlanticus	Thermodesulfobacteria	Thermodesulfobacteriales	HydNiFe;group1;1c	566
+REF__nife1d_WP_023457248	nife1d_WP_023457248	WP_023457248.1	1d	1	group1	Asticcacaulis sp. AC466	Alphaproteobacteria	Caulobacterales	HydNiFe;group1;1d	604
+REF__nife1d_WP_018391449	nife1d_WP_018391449	WP_018391449.1	1d	1	group1	Ancylobacter sp. FA202	Alphaproteobacteria	Rhizobiales	HydNiFe;group1;1d	605
+REF__nife1d_WP_015668917	nife1d_WP_015668917	WP_015668917.1	1d	1	group1	Bradyrhizobium oligotrophicum	Alphaproteobacteria	Rhizobiales	HydNiFe;group1;1d	596
+REF__nife1d_WP_009505608	nife1d_WP_009505608	WP_009505608.1	1d	1	group1	Citreicella sp. 357	Alphaproteobacteria	Rhodobacterales	HydNiFe;group1;1d	597
+REF__nife1d_WP_010880393	nife1d_WP_010880393	WP_010880393.1	1d	1	group1	Aquifex aeolicus	Aquificae	Aquificales	HydNiFe;group1;1d	633
+REF__nife1d_WP_008286892	nife1d_WP_008286892	WP_008286892.1	1d	1	group1	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	HydNiFe;group1;1d	633
+REF__nife1d_WP_008862337	nife1d_WP_008862337	WP_008862337.1	1d	1	group1	Barnesiella intestinihominis	Bacteroidetes	Bacteroidales	HydNiFe;group1;1d	572
+REF__nife1d_WP_012025884	nife1d_WP_012025884	WP_012025884.1	1d	1	group1	Flavobacterium johnsoniae	Bacteroidetes	Flavobacteriales	HydNiFe;group1;1d	578
+REF__nife1d_WP_026436975	nife1d_WP_026436975	WP_026436975.1	1d	1	group1	Acidovorax sp. JHL-9	Betaproteobacteria	Burkholderiales	HydNiFe;group1;1d	619
+REF__nife1d_WP_011153927	nife1d_WP_011153927	WP_011153927.1	1d	1	group1	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	HydNiFe;group1;1d	618
+REF__nife1d_WP_006930451	nife1d_WP_006930451	WP_006930451.1	1d	1	group1	Caldithrix abyssi	Caldithrix	Caldithrixales	HydNiFe;group1;1d	571
+REF__nife1d_WP_012502532	nife1d_WP_012502532	WP_012502532.1	1d	1	group1	Chlorobaculum parvum	Chlorobi	Chlorobiales	HydNiFe;group1;1d	572
+REF__nife1d_WP_006366944	nife1d_WP_006366944	WP_006366944.1	1d	1	group1	Chlorobium ferrooxidans	Chlorobi	Chlorobiales	HydNiFe;group1;1d	572
+REF__nife1d_WP_009378513	nife1d_WP_009378513	WP_009378513.1	1d	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1d	598
+REF__nife1d_WP_005026843	nife1d_WP_005026843	WP_005026843.1	1d	1	group1	Bilophila wadsworthia	Deltaproteobacteria	Desulfovibrionales	HydNiFe;group1;1d	598
+REF__nife1d_WP_020745479	nife1d_WP_020745479	WP_020745479.1	1d	1	group1	Alteromonas macleodii	Gammaproteobacteria	Alteromonadales	HydNiFe;group1;1d	602
+REF__nife1d_WP_011629764	nife1d_WP_011629764	WP_011629764.1	1d	1	group1	Alkalilimnicola ehrlichii	Gammaproteobacteria	Chromatiales	HydNiFe;group1;1d	595
+REF__nife1d_WP_021522685	nife1d_WP_021522685	WP_021522685.1	1d	1	group1	Escherichia coli	Gammaproteobacteria	Enterobacteriales	HydNiFe;group1;1d	597
+REF__nife1d_WP_009059758	nife1d_WP_009059758	WP_009059758.1	1d	1	group1	Methylacidiphilum fumariolicum	Verrucomicrobia	Methylacidiphilales	HydNiFe;group1;1d	599
+REF__nife1d_WP_012463656	nife1d_WP_012463656	WP_012463656.1	1d	1	group1	Methylacidiphilum infernorum	Verrucomicrobia	Methylacidiphilales	HydNiFe;group1;1d	600
+REF__nife1e_WP_008030254	nife1e_WP_008030254	WP_008030254.1	1e	1	group1	Rhodobacter sp. SW2	Alphaproteobacteria	Rhodobacterales	HydNiFe;group1;1e	581
+REF__nife1e_WP_010880593	nife1e_WP_010880593	WP_010880593.1	1e	1	group1	Aquifex aeolicus	Aquificae	Aquificales	HydNiFe;group1;1e	564
+REF__nife1e_WP_008287448	nife1e_WP_008287448	WP_008287448.1	1e	1	group1	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	HydNiFe;group1;1e	564
+REF__nife1e_WP_012962745	nife1e_WP_012962745	WP_012962745.1	1e	1	group1	Hydrogenobacter thermophilus	Aquificae	Aquificales	HydNiFe;group1;1e	565
+REF__nife1e_WP_012992451	nife1e_WP_012992451	WP_012992451.1	1e	1	group1	Thermocrinis albus	Aquificae	Aquificales	HydNiFe;group1;1e	559
+REF__nife1e_WP_013029748	nife1e_WP_013029748	WP_013029748.1	1e	1	group1	Sideroxydans lithotrophicus	Betaproteobacteria	Gallionellales	HydNiFe;group1;1e	589
+REF__nife1e_WP_018077111	nife1e_WP_018077111	WP_018077111.1	1e	1	group1	Thiobacillus denitrificans	Betaproteobacteria	Hydrogenophilales	HydNiFe;group1;1e	588
+REF__nife1e_WP_018610610	nife1e_WP_018610610	WP_018610610.1	1e	1	group1	Uliginosibacterium gangwonense	Betaproteobacteria	Rhodocyclales	HydNiFe;group1;1e	604
+REF__nife1e_WP_012537694	nife1e_WP_012537694	WP_012537694.1	1e	1	group1	Acidithiobacillus ferrooxidans	Gammaproteobacteria	Acidithiobacillales	HydNiFe;group1;1e	585
+REF__nife1e_WP_015066016	nife1e_WP_015066016	WP_015066016.1	1e	1	group1	Alteromonas macleodii	Gammaproteobacteria	Alteromonadales	HydNiFe;group1;1e	625
+REF__nife1e_WP_012971230	nife1e_WP_012971230	WP_012971230.1	1e	1	group1	Allochromatium vinosum	Gammaproteobacteria	Chromatiales	HydNiFe;group1;1e	576
+REF__nife1e_AAC38282	nife1e_AAC38282	AAC38282.1	1e	1	group1	Thiocapsa roseopersicina	Gammaproteobacteria	Chromatiales	HydNiFe;group1;1e	576
+REF__nife1f_WP_015898101	nife1f_WP_015898101	WP_015898101.1	1f	1	group1	Acidobacterium capsulatum	Acidobacteria	Acidobacteriales	HydNiFe;group1;1f	578
+REF__nife1f_WP_026441619	nife1f_WP_026441619	WP_026441619.1	1f	1	group1	Acidobacterium sp. PMMR2	Acidobacteria	Acidobacteriales	HydNiFe;group1;1f	571
+REF__nife1f_WP_005509950	nife1f_WP_005509950	WP_005509950.1	1f	1	group1	Corynebacterium amycolatum	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	582
+REF__nife1f_WP_014310124	nife1f_WP_014310124	WP_014310124.1	1f	1	group1	Corynebacterium diphtheriae	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	581
+REF__nife1f_WP_006062526	nife1f_WP_006062526	WP_006062526.1	1f	1	group1	Corynebacterium durum	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	581
+REF__nife1f_WP_018502767	nife1f_WP_018502767	WP_018502767.1	1f	1	group1	Frankia sp. BCU110501	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	573
+REF__nife1f_WP_018637732	nife1f_WP_018637732	WP_018637732.1	1f	1	group1	Frankia sp. BMG5.12	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	571
+REF__nife1f_WP_020460947	nife1f_WP_020460947	WP_020460947.1	1f	1	group1	Frankia sp. EAN1pec	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	573
+REF__nife1f_WP_006544185	nife1f_WP_006544185	WP_006544185.1	1f	1	group1	Frankia sp. EUN1f	Actinobacteria	Actinomycetales	HydNiFe;group1;1f	573
+REF__nife1f_WP_006562194	nife1f_WP_006562194	WP_006562194.1	1f	1	group1	Oscillochloris trichoides	Chloroflexi	Chloroflexales	HydNiFe;group1;1f	571
+REF__nife1f_WP_012121625	nife1f_WP_012121625	WP_012121625.1	1f	1	group1	Roseiflexus castenholzii	Chloroflexi	Chloroflexales	HydNiFe;group1;1f	570
+REF__nife1f_WP_011957045	nife1f_WP_011957045	WP_011957045.1	1f	1	group1	Roseiflexus sp. RS-1	Chloroflexi	Chloroflexales	HydNiFe;group1;1f	570
+REF__nife1f_WP_013450229	nife1f_WP_013450229	WP_013450229.1	1f	1	group1	Calditerrivibrio nitroreducens	Deferribacteres	Deferribacterales	HydNiFe;group1;1f	570
+REF__nife1f_WP_013006836	nife1f_WP_013006836	WP_013006836.1	1f	1	group1	Deferribacter desulfuricans	Deferribacteres	Deferribacterales	HydNiFe;group1;1f	570
+REF__nife1f_WP_027713781	nife1f_WP_027713781	WP_027713781.1	1f	1	group1	Desulfuromonas sp. TF	Deltaproteobacteria	Desulfuromonadales	HydNiFe;group1;1f	570
+REF__nife1f_WP_010940798	nife1f_WP_010940798	WP_010940798.1	1f	1	group1	Geobacter sulfurreducens	Deltaproteobacteria	Desulfuromonadales	HydNiFe;group1;1f	566
+REF__nife1f_WP_025324524	nife1f_WP_025324524	WP_025324524.1	1f	1	group1	Deferrisoma camini	Deltaproteobacteria	Unclassified	HydNiFe;group1;1f	573
+REF__nife1f_WP_020489980	nife1f_WP_020489980	WP_020489980.1	1f	1	group1	Dehalobacter sp. FTH1	Firmicutes	Clostridiales	HydNiFe;group1;1f	580
+REF__nife1f_WP_028842875	nife1f_WP_028842875	WP_028842875.1	1f	1	group1	Thermodesulfovibrio islandicus	Nitrospirae	Nitrospirales	HydNiFe;group1;1f	556
+REF__nife1f_WP_028845527	nife1f_WP_028845527	WP_028845527.1	1f	1	group1	Thermodesulfovibrio thiophilus	Nitrospirae	Nitrospirales	HydNiFe;group1;1f	556
+REF__nife1f_WP_012421152	nife1f_WP_012421152	WP_012421152.1	1f	1	group1	Akkermansia muciniphila	Verrucomicrobia	Verrucomicrobiales	HydNiFe;group1;1f	585
+REF__nife1f_WP_022397361	nife1f_WP_022397361	WP_022397361.1	1f	1	group1	Akkermansia sp. CAG:344	Verrucomicrobia	Verrucomicrobiales	HydNiFe;group1;1f	585
+REF__nife1g_WP_012813797	nife1g_WP_012813797	WP_012813797.1	1g	1	group1	Robiginitalea biformata	Bacteroidetes	Flavobacteriales	HydNiFe;group1;1g	624
+REF__nife1g_WP_011822511	nife1g_WP_011822511	WP_011822511.1	1g	1	group1	Hyperthermus butylicus	Crenarchaeota	Desulfurococcales	HydNiFe;group1;1g	641
+REF__nife1g_WP_012123507	nife1g_WP_012123507	WP_012123507.1	1g	1	group1	Ignicoccus hospitalis	Crenarchaeota	Desulfurococcales	HydNiFe;group1;1g	664
+REF__nife1g_WP_014025627	nife1g_WP_014025627	WP_014025627.1	1g	1	group1	Pyrolobus fumarii	Crenarchaeota	Desulfurococcales	HydNiFe;group1;1g	641
+REF__nife1g_WP_014512387	nife1g_WP_014512387	WP_014512387.1	1g	1	group1	Sulfolobus islandicus	Crenarchaeota	Sulfolobales	HydNiFe;group1;1g	604
+REF__nife1g_WP_011900768	nife1g_WP_011900768	WP_011900768.1	1g	1	group1	Pyrobaculum arsenaticum	Crenarchaeota	Thermoproteales	HydNiFe;group1;1g	638
+REF__nife1g_WP_011850254	nife1g_WP_011850254	WP_011850254.1	1g	1	group1	Pyrobaculum calidifontis	Crenarchaeota	Thermoproteales	HydNiFe;group1;1g	638
+REF__nife1g_WP_011761956	nife1g_WP_011761956	WP_011761956.1	1g	1	group1	Pyrobaculum islandicum	Crenarchaeota	Thermoproteales	HydNiFe;group1;1g	638
+REF__nife1h_WP_014267363	nife1h_WP_014267363	WP_014267363.1	1h	1	group1	Granulicella mallensis	Acidobacteria	Acidobacteriales	HydNiFe;group1;1h	600
+REF__nife1h_WP_011688202	nife1h_WP_011688202	WP_011688202.1	1h	1	group1	Solibacter usitatus	Acidobacteria	Solibacterales	HydNiFe;group1;1h	598
+REF__nife1h_WP_021597135	nife1h_WP_021597135	WP_021597135.1	1h	1	group1	Actinomadura madurae	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	602
+REF__nife1h_WP_026402909	nife1h_WP_026402909	WP_026402909.1	1h	1	group1	Actinomadura rifamycini	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	601
+REF__nife1h_WP_018330638	nife1h_WP_018330638	WP_018330638.1	1h	1	group1	Actinomycetospora chiangmaiensis	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	600
+REF__nife1h_WP_020516695	nife1h_WP_020516695	WP_020516695.1	1h	1	group1	Actinoplanes globisporus	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	586
+REF__nife1h_WP_026468830	nife1h_WP_026468830	WP_026468830.1	1h	1	group1	Amycolatopsis balhimycina	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	589
+REF__nife1h_WP_007034607	nife1h_WP_007034607	WP_007034607.1	1h	1	group1	Amycolatopsis decaplanina	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	590
+REF__nife1h_WP_013225646	nife1h_WP_013225646	WP_013225646.1	1h	1	group1	Amycolatopsis mediterranei	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	598
+REF__nife1h_WP_027944444	nife1h_WP_027944444	WP_027944444.1	1h	1	group1	Amycolatopsis taiwanensis	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	598
+REF__nife1h_WP_003894103	nife1h_WP_003894103	WP_003894103.1	1h	1	group1	Mycobacterium smegmatis	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	598
+REF__nife1h_WP_003935326	nife1h_WP_003935326	WP_003935326.1	1h	1	group1	Rhodococcus ruber	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	594
+REF__nife1h_WP_010988762	nife1h_WP_010988762	WP_010988762.1	1h	1	group1	Streptomyces avermitilis	Actinobacteria	Actinomycetales	HydNiFe;group1;1h	594
+REF__nife1h_WP_012934014	nife1h_WP_012934014	WP_012934014.1	1h	1	group1	Conexibacter woesei	Actinobacteria	Solirubrobacterales	HydNiFe;group1;1h	593
+REF__nife1h_WP_028062027	nife1h_WP_028062027	WP_028062027.1	1h	1	group1	Solirubrobacter soli	Actinobacteria	Solirubrobacterales	HydNiFe;group1;1h	595
+REF__nife1h_WP_028059415	nife1h_WP_028059415	WP_028059415.1	1h	1	group1	Solirubrobacter sp. URHD0082	Actinobacteria	Solirubrobacterales	HydNiFe;group1;1h	589
+REF__nife1h_WP_016920676	nife1h_WP_016920676	WP_016920676.1	1h	1	group1	Methylocystis parvus	Alphaproteobacteria	Rhizobiales	HydNiFe;group1;1h	600
+REF__nife1h_WP_029651411	nife1h_WP_029651411	WP_029651411.1	1h	1	group1	Methylocystis sp. SB2	Alphaproteobacteria	Rhizobiales	HydNiFe;group1;1h	606
+REF__nife1h_WP_014892893	nife1h_WP_014892893	WP_014892893.1	1h	1	group1	Methylocystis sp. SC2	Alphaproteobacteria	Rhizobiales	HydNiFe;group1;1h	606
+REF__nife1h_WP_003612931	nife1h_WP_003612931	WP_003612931.1	1h	1	group1	Methylosinus trichosporium	Alphaproteobacteria	Rhizobiales	HydNiFe;group1;1h	602
+REF__nife1h_WP_011153987	nife1h_WP_011153987	WP_011153987.1	1h	1	group1	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	HydNiFe;group1;1h	603
+REF__nife1h_WP_007904650	nife1h_WP_007904650	WP_007904650.1	1h	1	group1	Ktedonobacter racemifer	Chloroflexi	Ktedonobacteriales	HydNiFe;group1;1h	598
+REF__nife1h_WP_008474746	nife1h_WP_008474746	WP_008474746.1	1h	1	group1	Nitrolancea hollandica	Chloroflexi	Sphaerobacterales	HydNiFe;group1;1h	595
+REF__nife1h_WP_012872944	nife1h_WP_012872944	WP_012872944.1	1h	1	group1	Sphaerobacter thermophilus	Chloroflexi	Sphaerobacterales	HydNiFe;group1;1h	595
+REF__nife1h_WP_015922819	nife1h_WP_015922819	WP_015922819.1	1h	1	group1	Thermomicrobium roseum	Chloroflexi	Thermomicrobiales	HydNiFe;group1;1h	588
+REF__nife1h_WP_020375837	nife1h_WP_020375837	WP_020375837.1	1h	1	group1	Sulfobacillus thermosulfidooxidans	Firmicutes	Bacillales	HydNiFe;group1;1h	603
+REF__nife1h_WP_010587703	nife1h_WP_010587703	WP_010587703.1	1h	1	group1	Schlesneria paludicola	Planctomycetes	Planctomycetales	HydNiFe;group1;1h	601
+REF__nife1h_WP_015247797	nife1h_WP_015247797	WP_015247797.1	1h	1	group1	Singulisphaera acidiphila	Planctomycetes	Planctomycetales	HydNiFe;group1;1h	600
+REF__nife1h_WP_009061231	nife1h_WP_009061231	WP_009061231.1	1h	1	group1	Methylacidiphilum fumariolicum	Verrucomicrobia	Methylacidiphiales	HydNiFe;group1;1h	604
+REF__nife1h_WP_007412921	nife1h_WP_007412921	WP_007412921.1	1h	1	group1	Pedosphaera parvula	Verrucomicrobia	Verrucomicrobiales	HydNiFe;group1;1h	604
+REF__nife1i_WP_022740096	nife1i_WP_022740096	WP_022740096.1	1i	1	group1	Adlercreutzia equolifaciens	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	557
+REF__nife1i_WP_009141216	nife1i_WP_009141216	WP_009141216.1	1i	1	group1	Collinsella tanakaei	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	554
+REF__nife1i_WP_012803243	nife1i_WP_012803243	WP_012803243.1	1i	1	group1	Cryptobacterium curtum	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	548
+REF__nife1i_WP_022379409	nife1i_WP_022379409	WP_022379409.1	1i	1	group1	Cryptobacterium sp. CAG:338	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	562
+REF__nife1i_WP_009304598	nife1i_WP_009304598	WP_009304598.1	1i	1	group1	Eggerthella lenta	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	554
+REF__nife1i_WP_021900186	nife1i_WP_021900186	WP_021900186.1	1i	1	group1	Eggerthella sp. CAG:1427	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	562
+REF__nife1i_WP_022184401	nife1i_WP_022184401	WP_022184401.1	1i	1	group1	Eggerthella sp. CAG:209	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	562
+REF__nife1i_WP_022363273	nife1i_WP_022363273	WP_022363273.1	1i	1	group1	Eggerthella sp. CAG:298	Actinobacteria	Coriobacteriales	HydNiFe;group1;1i	567
+REF__nife1j_WP_010878877	nife1j_WP_010878877	WP_010878877.1	1j	1	group1	Archaeoglobus fulgidus	Euryarchaeota	Archaeoglobales	HydNiFe;group1;1j	569
+REF__nife1j_WP_012940402	nife1j_WP_012940402	WP_012940402.1	1j	1	group1	Archaeoglobus profundus	Euryarchaeota	Archaeoglobales	HydNiFe;group1;1j	574
+REF__nife1j_WP_015591799	nife1j_WP_015591799	WP_015591799.1	1j	1	group1	Archaeoglobus sulfaticallidus	Euryarchaeota	Archaeoglobales	HydNiFe;group1;1j	568
+REF__nife1j_WP_013682857	nife1j_WP_013682857	WP_013682857.1	1j	1	group1	Archaeoglobus veneficus	Euryarchaeota	Archaeoglobales	HydNiFe;group1;1j	575
+REF__nife1j_WP_012965344	nife1j_WP_012965344	WP_012965344.1	1j	1	group1	Ferroglobus placidus	Euryarchaeota	Archaeoglobales	HydNiFe;group1;1j	568
+REF__nife1k_WP_023846630	nife1k_WP_023846630	WP_023846630.1	1k	1	group1	Methanolobus tindarius	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	595
+REF__nife1k_WP_013898215	nife1k_WP_013898215	WP_013898215.1	1k	1	group1	Methanosalsum zhilinae	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	596
+REF__nife1k_WP_011021171	nife1k_WP_011021171	WP_011021171.1	1k	1	group1	Methanosarcina acetivorans	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	596
+REF__nife1k_WP_011021166	nife1k_WP_011021166	WP_011021166.1	1k	1	group1	Methanosarcina acetivorans	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	595
+REF__nife1k_WP_011306833	nife1k_WP_011306833	WP_011306833.1	1k	1	group1	Methanosarcina barkeri	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	591
+REF__nife1k_WP_011306827	nife1k_WP_011306827	WP_011306827.1	1k	1	group1	Methanosarcina barkeri	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	596
+REF__nife1k_WP_011034237	nife1k_WP_011034237	WP_011034237.1	1k	1	group1	Methanosarcina mazei	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	596
+REF__nife1k_WP_011034101	nife1k_WP_011034101	WP_011034101.1	1k	1	group1	Methanosarcina mazei	Euryarchaeota	Methanosarcinales	HydNiFe;group1;1k	591
+REF__nife2a_WP_011603008	nife2a_WP_011603008	WP_011603008.1	2a	2	outgroup	Frankia alni	Actinobacteria	Actinomycetales	HydNiFe;group2;2a	537
+REF__nife2a_WP_003893634	nife2a_WP_003893634	WP_003893634.1	2a	2	outgroup	Mycobacterium smegmatis	Actinobacteria	Actinomycetales	HydNiFe;group2;2a	535
+REF__nife2a_WP_013896580	nife2a_WP_013896580	WP_013896580.1	2a	2	outgroup	Mesorhizobium opportunistum	Alphaproteobacteria	Rhizobiales	HydNiFe;group2;2a	532
+REF__nife2a_WP_012963102	nife2a_WP_012963102	WP_012963102.1	2a	2	outgroup	Hydrogenobacter thermophilus	Aquificae	Aquificales	HydNiFe;group2;2a	544
+REF__nife2a_WP_009185102	nife2a_WP_009185102	WP_009185102.1	2a	2	outgroup	Cecembia lonarensis	Bacteroidetes	Cytophagales	HydNiFe;group2;2a	530
+REF__nife2a_WP_012615778	nife2a_WP_012615778	WP_012615778.1	2a	2	outgroup	Chloroflexus aggregans	Chloroflexi	Chloroflexales	HydNiFe;group2;2a	545
+REF__nife2a_WP_007308441	nife2a_WP_007308441	WP_007308441.1	2a	2	outgroup	Crocosphaera watsonii	Cyanobacteria	Chroococcales	HydNiFe;group2;2a	531
+REF__nife2a_WP_014511332	nife2a_WP_014511332	WP_014511332.1	2a	2	outgroup	Thermus thermophilus	Deinococcus-Thermus	Thermales	HydNiFe;group2;2a	542
+REF__nife2a_WP_029421095	nife2a_WP_029421095	WP_029421095.1	2a	2	outgroup	Alicyclobacillus macrosporangiidus	Firmicutes	Bacillales	HydNiFe;group2;2a	542
+REF__nife2a_WP_012536298	nife2a_WP_012536298	WP_012536298.1	2a	2	outgroup	Acidithiobacillus ferrooxidans	Gammaproteobacteria	Acidithiobacillales	HydNiFe;group2;2a	532
+REF__nife2b_WP_011714112	nife2b_WP_011714112	WP_011714112.1	2b	2	outgroup	Magnetococcus marinus	Alphaproteobacteria	Magnetococcales	HydNiFe;group2;2b	484
+REF__nife2b_WP_026436955	nife2b_WP_026436955	WP_026436955.1	2b	2	outgroup	Acidovorax sp. JHL-9	Betaproteobacteria	Burkholderiales	HydNiFe;group2;2b	485
+REF__nife2b_WP_011153946	nife2b_WP_011153946	WP_011153946.1	2b	2	outgroup	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	HydNiFe;group2;2b	485
+REF__nife2b_WP_020745474	nife2b_WP_020745474	WP_020745474.1	2b	2	outgroup	Alteromonas macleodii	Gammaproteobacteria	Alteromonadales	HydNiFe;group2;2b	483
+REF__nife2c_WP_011383527	nife2c_WP_011383527	WP_011383527.1	2c	2	outgroup	Magnetospirillum magneticum	Alphaproteobacteria	Rhodospiralles	HydNiFe;group2;2c	512
+REF__nife2c_WP_022980127	nife2c_WP_022980127	WP_022980127.1	2c	2	outgroup	Ideonella sp. B508-1	Betaproteobacteria	Burkholderiales	HydNiFe;group2;2c	510
+REF__nife2c_WP_028315676	nife2c_WP_028315676	WP_028315676.1	2c	2	outgroup	Desulfatibacillum aliphaticivorans	Deltaproteobacteria	Desulfobacterales	HydNiFe;group2;2c	507
+REF__nife2d_WP_010880487	nife2d_WP_010880487	WP_010880487.1	2d	2	outgroup	Aquifex aeolicus	Aquificae	Aquificales	HydNiFe;group2;2d	416
+REF__nife2d_WP_008286852	nife2d_WP_008286852	WP_008286852.1	2d	2	outgroup	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	HydNiFe;group2;2d	448
+REF__nife2d_WP_020848144	nife2d_WP_020848144	WP_020848144.1	2d	2	outgroup	Arcobacter butzleri	Epsilonproteobacteria	Campylobacterales	HydNiFe;group2;2d	449
+REF__nife2d_WP_007473987	nife2d_WP_007473987	WP_007473987.1	2d	2	outgroup	Caminibacter mediatlanticus	Epsilonproteobacteria	Nautiliales	HydNiFe;group2;2d	386
+REF__nife2e_WP_012020882	nife2e_WP_012020882	WP_012020882.1	2e	2	outgroup	Metallosphaera sedula	Crenarchaeota	Sulfolobales	HydNiFe;group2;2e	513
+REF__nife2e_WP_009070398	nife2e_WP_009070398	WP_009070398.1	2e	2	outgroup	Metallosphaera yellowstonensis	Crenarchaeota	Sulfolobales	HydNiFe;group2;2e	513
+REF__nife3b_WP_011719855	nife3b_WP_011719855	WP_011719855.1	3b	3	outgroup	Acidothermus cellulolyticus	Actinobacteria	Actinomycetales	HydNiFe;group3;3b	431
+REF__nife3b_WP_011712560	nife3b_WP_011712560	WP_011712560.1	3b	3	outgroup	Magnetococcus marinus	Alphaproteobacteria	Magnetococcales	HydNiFe;group3;3b	432
+REF__nife3b_WP_008286766	nife3b_WP_008286766	WP_008286766.1	3b	3	outgroup	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	HydNiFe;group3;3b	419
+REF__nife3d_WP_011686721	nife3d_WP_011686721	WP_011686721.1	3d	3	outgroup	Solibacter usitatus	Acidobacteria	Solibacterales	HydNiFe;group3;3d	474
+REF__nife3d_WP_014208491	nife3d_WP_014208491	WP_014208491.1	3d	3	outgroup	Mycobacterium rhodesiae	Actinobacteria	Actinomycetales	HydNiFe;group3;3d	493
+REF__nife3d_WP_011154013	nife3d_WP_011154013	WP_011154013.1	3d	3	outgroup	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	HydNiFe;group3;3d	488
+REF__nife4a_WP_022739022	nife4a_WP_022739022	WP_022739022.1	4a	4	outgroup	Adlercreutzia equolifaciens	Actinobacteria	Coriobacterales	HydNiFe;group4;4a	579
+REF__nife4a_WP_011474970	nife4a_WP_011474970	WP_011474970.1	4a	4	outgroup	Rhodopseudomonas palustris	Alphaproteobacteria	Rhizobiales	HydNiFe;group4;4a	571
+REF__nife4a_WP_028536385	nife4a_WP_028536385	WP_028536385.1	4a	4	outgroup	Paludibacterium yongneupense	Betaproteobacteria	Neisseriales	HydNiFe;group4;4a	571
+REF__nife4e_WP_022739883	nife4e_WP_022739883	WP_022739883.1	4e	4	outgroup	Adlercreutzia equolifaciens	Actinobacteria	Coriobacteriales	HydNiFe;group4;4e	362
+REF__nife4e_WP_013537236	nife4e_WP_013537236	WP_013537236.1	4e	4	outgroup	Thermovibrio ammonificans	Aquificae	Desulfobacterales	HydNiFe;group4;4e	361
+REF__nife4e_WP_010936594	nife4e_WP_010936594	WP_010936594.1	4e	4	outgroup	Dehalococcoides mccartyi	Chloroflexi	Dehalococcoidales	HydNiFe;group4;4e	359

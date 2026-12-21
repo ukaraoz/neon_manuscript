@@ -1,0 +1,32 @@
+ref_id	source	query	max_genomes	max_candidates	group	clade	note
+Avinosum	ncbi_taxon	Allochromatium vinosum DSM 180	1		oxidative	gammaproteobacteria_SOB	oxidative bacterial-type DsrAB reference sequence of Muller et al. 2015 ISME J 9:1152 (NC_013851); Chromatiaceae purple sulfur bacterium
+Mpurpuratum	ncbi_taxon	Marichromatium purpuratum	1		oxidative	gammaproteobacteria_SOB	Chromatiaceae SOB; gammaproteobacterial SOB cluster of the oxidative-type branch (Muller et al. 2015 ISME J 9:1152)
+Tmobilis	ncbi_taxon	Thioflavicoccus mobilis	1		oxidative	gammaproteobacteria_SOB	Chromatiaceae SOB (Muller et al. 2015 ISME J 9:1152: Gammaproteobacteria SOB cluster)
+Rmagnifica	ncbi_taxon	Candidatus Ruthia magnifica	1		oxidative	gammaproteobacteria_SOB	sulfur-oxidizing clam symbiont with rDsrAB (Muller et al. 2015 ISME J 9:1152; Loy et al. 2009)
+Tdenitrificans	ncbi_taxon	Thiobacillus denitrificans ATCC 25259	1		oxidative	betaproteobacteria_SOB	betaproteobacterial SOB cluster of the oxidative-type branch (Muller et al. 2015 ISME J 9:1152)
+Slithotrophicus	ncbi_taxon	Sideroxydans lithotrophicus ES-1	1		oxidative	betaproteobacteria_SOB	Gallionellaceae SOB/Fe oxidizer with rDsr (Muller et al. 2015 ISME J 9:1152: Betaproteobacteria SOB)
+Mmarinus	ncbi_taxon	Magnetococcus marinus MC-1	1		oxidative	chlorobi_magnetococcus	oxidative-type DsrAB clustering with Chlorobi (Muller et al. 2015 ISME J 9:1152)
+Ctepidum	ncbi_taxon	Chlorobaculum tepidum TLS	1		oxidative	chlorobi_magnetococcus	green sulfur bacterium; Chlorobi oxidative-type DsrAB (Muller et al. 2015 ISME J 9:1152)
+Cphaeobacteroides	ncbi_taxon	Chlorobium phaeobacteroides DSM 266	1		oxidative	chlorobi_magnetococcus	green sulfur bacterium (Muller et al. 2015 ISME J 9:1152)
+Paestuarii	ncbi_taxon	Prosthecochloris aestuarii DSM 271	1		oxidative	chlorobi_magnetococcus	green sulfur bacterium (Muller et al. 2015 ISME J 9:1152)
+SAR324	gtdb_taxon	p__SAR324	2	60	oxidative	sar324_rdsr	deltaproteobacterial SAR324 reverse DsrAB branching with Chlorobi/Magnetococcus (Muller et al. 2015 ISME J 9:1152); GTDB genomes with a DsrAB hit
+Dvulgaris	assembly	GCF_000195755.1	1		reductive	deltaproteobacteria_SRB	Desulfovibrio vulgaris Hildenborough (NC_002937), reductive bacterial-type DsrAB reference of Muller et al. 2015 ISME J 9:1152
+Dautotrophicum	ncbi_taxon	Desulfobacterium autotrophicum HRM2	1		reductive	deltaproteobacteria_SRB	sulfate reducer, Deltaproteobacteria supercluster (Muller et al. 2015 ISME J 9:1152)
+Dmultivorans	ncbi_taxon	Desulfococcus multivorans	1		reductive	deltaproteobacteria_SRB	sulfate reducer (Muller et al. 2015 ISME J 9:1152)
+Sfumaroxidans	ncbi_taxon	Syntrophobacter fumaroxidans MPOB	1		reductive	deltaproteobacteria_SRB	sulfate reducer/syntroph (Muller et al. 2015 ISME J 9:1152)
+Dpropionicus	ncbi_taxon	Desulfobulbus propionicus DSM 2032	1		reductive	deltaproteobacteria_SRB	sulfate reducer (Muller et al. 2015 ISME J 9:1152)
+Dalkaliphilus	assembly	GCF_000092205.1	1		reductive	deltaproteobacteria_SRB	reductive-type DsrAB although it oxidizes sulfide (Thorup et al. 2017; Diao et al. 2023 FEMS Microbiol Rev 47:fuad058): labels give the enzyme family, not the direction in every organism; GTDB r232 s__Desulfurivibrio alkaliphilus (RS_GCF_000092205.1)
+Druminis	ncbi_taxon	Desulforamulus ruminis	1		reductive	firmicutes_SRB	Firmicutes sulfate reducer (Desulfotomaculum ruminis; Muller et al. 2015 ISME J 9:1152)
+Dorientis	ncbi_taxon	Desulfosporosinus orientis DSM 765	1		reductive	firmicutes_SRB	Firmicutes sulfate reducer (Muller et al. 2015 ISME J 9:1152)
+Tyellowstonii	ncbi_taxon	Thermodesulfovibrio yellowstonii DSM 11347	1		reductive	nitrospirota_SRB	Nitrospirae (Thermodesulfovibrio) supercluster of reductive DsrAB (Muller et al. 2015 ISME J 9:1152)
+Sulfobium	ncbi_taxon	Candidatus Sulfobium mesophilum	1		reductive	nitrospirota_SRB	rice-paddy Nitrospirota (GTDB family UBA6898) sulfate reducer with an expressed Dsr pathway (Zecchin et al. 2018; Diao et al. 2023 FEMS Microbiol Rev 47:fuad058)
+Tcommune	ncbi_taxon	Thermodesulfobacterium commune	1		reductive	thermodesulfobacteria_SRB	Thermodesulfobacteria sulfate reducer (Muller et al. 2015 ISME J 9:1152)
+Afulgidus	ncbi_taxon	Archaeoglobus fulgidus DSM 4304	1		reductive	archaeoglobus_LA	Archaeoglobus DsrAB forms a branch within the reductive bacterial-type family (lateral transfer; Muller et al. 2015 ISME J 9:1152)
+Sulfotelmatobacter	ncbi_taxon	Candidatus Sulfotelmatobacter kueseliae	1		reductive	acidobacteria_terriglobia	peatland Acidobacteria with reductive DsrAB (Hausmann et al. 2018 ISME J; Diao et al. 2023 FEMS Microbiol Rev 47:fuad058)
+Sulfotelmatobacter_GTDB	gtdb_taxon	g__Sulfotelmatobacter	3	60	reductive	acidobacteria_terriglobia	GTDB r232 genus Sulfotelmatobacter (Acidobacteriaceae; former family SbA1, which r232 merged into Acidobacteriaceae): peatland/soil Terriglobia with reductive DsrAB (Hausmann et al. 2018 ISME J; Diao et al. 2023 FEMS Microbiol Rev 47:fuad058); GTDB genomes with a DsrAB hit
+Terriglobia_UBA7540	gtdb_taxon	f__UBA7540	2	60	reductive	acidobacteria_terriglobia	Terriglobia family UBA7540 with reductive DsrAB (Diao et al. 2023 FEMS Microbiol Rev 47:fuad058); GTDB genomes with a DsrAB hit
+Chloroflexi_RBG_13_60_13	ncbi_taxon	Chloroflexi bacterium RBG_13_60_13	1		reductive	chloroflexota_reductive	Chloroflexota MAG with reductive DsrAB (Anantharaman et al. 2018 ISME J; Diao et al. 2023 FEMS Microbiol Rev 47:fuad058)
+Chloroflexi_RBG_13_52_14	ncbi_taxon	Chloroflexi bacterium RBG_13_52_14	1		reductive	chloroflexota_reductive	Chloroflexota MAG with reductive DsrAB (Anantharaman et al. 2018 ISME J; Diao et al. 2023 FEMS Microbiol Rev 47:fuad058)
+Paerophilum	ncbi_taxon	Pyrobaculum aerophilum str. IM2	1		reductive_archaeal	thermoproteaceae	reductive archaeal-type DsrAB (Thermoproteaceae: Pyrobaculum, Vulcanisaeta, Caldivirga; Muller et al. 2015 ISME J 9:1152); root
+Vdistributa	ncbi_taxon	Vulcanisaeta distributa DSM 14429	1		reductive_archaeal	thermoproteaceae	reductive archaeal-type DsrAB (Muller et al. 2015 ISME J 9:1152); root
+Cmaquilingensis	ncbi_taxon	Caldivirga maquilingensis IC-167	1		reductive_archaeal	thermoproteaceae	reductive archaeal-type DsrAB (Muller et al. 2015 ISME J 9:1152); root

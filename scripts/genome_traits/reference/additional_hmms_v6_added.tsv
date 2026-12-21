@@ -1,0 +1,14 @@
+ko	name	tier	gene
+K00510	K00510	2	hmuO/HO-1, heme oxygenase (biliverdin-IXalpha, releases CO)
+K21480	K21480	2	pbsA1/hemeO, ferredoxin-dependent heme oxygenase (releases CO)
+K07215	K07215	2	hemO/pigA, heme oxygenase (biliverdin-IXbeta/delta, releases CO)
+K07226	K07226	2	hugZ-type heme oxygenase (biliverdin-IXbeta/delta, releases CO)
+K07145	K07145	2	isdG/isdI, heme oxygenase (staphylobilin; releases formaldehyde, not CO): competitor, not counted
+K21481	K21481	2	mhuD, heme oxygenase (mycobilin; no CO): competitor, not counted
+K06166	K06166	2	phnG, C-P lyase subunit
+K06165	K06165	2	phnH, C-P lyase subunit
+K06164	K06164	2	phnI, C-P lyase subunit
+K06163	K06163	2	phnJ, C-P lyase (C-P bond cleavage; releases CH4 from methylphosphonate)
+K05781	K05781	2	phnK, C-P lyase ATP-binding subunit
+K05780	K05780	2	phnL, C-P lyase ATP-binding subunit
+K06162	K06162	2	phnM, alpha-D-ribose 1-methylphosphonate 5-triphosphate diphosphatase

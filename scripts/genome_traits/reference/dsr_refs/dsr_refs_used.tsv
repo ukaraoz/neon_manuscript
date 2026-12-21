@@ -1,0 +1,33 @@
+ref_id	accession	organism	group	clade	n_A	n_B
+Afulgidus	GCF_000008665.1	Archaeoglobus fulgidus DSM 4304	reductive	archaeoglobus_LA	1	1
+Avinosum	GCF_000025485.1	Allochromatium vinosum DSM 180	oxidative	gammaproteobacteria_SOB	1	1
+Chloroflexi_RBG_13_52_14	GCA_001796575.1	Chloroflexi bacterium RBG_13_52_14	reductive	chloroflexota_reductive	1	1
+Chloroflexi_RBG_13_60_13	GCA_001796685.1	Chloroflexi bacterium RBG_13_60_13	reductive	chloroflexota_reductive	1	1
+Cmaquilingensis	GCF_000018305.1	Caldivirga maquilingensis IC-167	reductive_archaeal	thermoproteaceae	1	1
+Cphaeobacteroides	GCF_000015125.1	Chlorobium phaeobacteroides DSM 266	oxidative	chlorobi_magnetococcus	1	1
+Ctepidum	GCF_000006985.1	Chlorobaculum tepidum TLS	oxidative	chlorobi_magnetococcus	2	2
+Dalkaliphilus	GCF_000092205.1	Dalkaliphilus	reductive	deltaproteobacteria_SRB	1	1
+Dautotrophicum	GCF_000020365.1	Desulforapulum autotrophicum HRM2	reductive	deltaproteobacteria_SRB	1	1
+Dmultivorans	GCF_001854245.1	Desulfococcus multivorans DSM 2059	reductive	deltaproteobacteria_SRB	1	1
+Dorientis	GCF_000235605.1	Desulfosporosinus orientis DSM 765	reductive	firmicutes_SRB	1	1
+Dpropionicus	GCF_000186885.1	Desulfobulbus propionicus DSM 2032	reductive	deltaproteobacteria_SRB	1	1
+Druminis	GCF_000215085.1	Desulforamulus ruminis DSM 2154	reductive	firmicutes_SRB	2	2
+Dvulgaris	GCF_000195755.1	Dvulgaris	reductive	deltaproteobacteria_SRB	1	1
+Mmarinus	GCF_000014865.1	Magnetococcus marinus MC-1	oxidative	chlorobi_magnetococcus	1	1
+Mpurpuratum	GCF_000224005.2	Marichromatium purpuratum 984	oxidative	gammaproteobacteria_SOB	1	1
+Paerophilum	GCF_000007225.1	Pyrobaculum aerophilum str. IM2	reductive_archaeal	thermoproteaceae	2	2
+Paestuarii	GCF_000020625.1	Prosthecochloris aestuarii DSM 271	oxidative	chlorobi_magnetococcus	1	1
+Rmagnifica	GCF_000015105.1	Candidatus Ruthia magnifica str. Cm (Calyptogena magnifica)	oxidative	gammaproteobacteria_SOB	1	1
+SAR324	GCA_001783695.1	s__XYD2-FULL-50-16 sp001783695	oxidative	sar324_rdsr	1	1
+SAR324	GCA_001783715.1	s__XYC1-FULL-56-13 sp001783715	oxidative	sar324_rdsr	1	1
+Sfumaroxidans	GCF_000014965.1	Syntrophobacter fumaroxidans MPOB	reductive	deltaproteobacteria_SRB	1	1
+Slithotrophicus	GCF_000025705.1	Sideroxydans lithotrophicus ES-1	oxidative	betaproteobacteria_SOB	1	1
+Sulfobium	GCF_900302705.1	Candidatus Sulfobium mesophilum	reductive	nitrospirota_SRB	1	1
+Sulfotelmatobacter	GCF_900290255.1	Candidatus Sulfotelmatobacter kueseliae Peat soil MAG SbA1	reductive	acidobacteria_terriglobia	1	1
+Tcommune	GCF_000734015.1	Thermodesulfobacterium commune DSM 2178	reductive	thermodesulfobacteria_SRB	1	1
+Tdenitrificans	GCF_000012745.1	Thiobacillus denitrificans ATCC 25259	oxidative	betaproteobacteria_SOB	3	1
+Terriglobia_UBA7540	GCA_020072905.1	s__JAIQGB01 sp020072905	reductive	acidobacteria_terriglobia	1	1
+Terriglobia_UBA7540	GCA_020072925.1	s__JAIQGA01 sp020072925	reductive	acidobacteria_terriglobia	1	1
+Tmobilis	GCF_000327045.1	Thioflavicoccus mobilis 8321	oxidative	gammaproteobacteria_SOB	1	1
+Tyellowstonii	GCF_000020985.1	Thermodesulfovibrio yellowstonii DSM 11347	reductive	nitrospirota_SRB	1	1
+Vdistributa	GCF_000148385.1	Vulcanisaeta distributa DSM 14429	reductive_archaeal	thermoproteaceae	1	1

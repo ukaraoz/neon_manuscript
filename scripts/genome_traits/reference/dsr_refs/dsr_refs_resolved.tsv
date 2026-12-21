@@ -1,0 +1,209 @@
+ref_id	order	accession	organism	group	clade	max_genomes	needs_hit
+Avinosum	1	GCF_000025485.1	Allochromatium vinosum DSM 180	oxidative	gammaproteobacteria_SOB	1	no
+Mpurpuratum	1	GCF_000224005.2	Marichromatium purpuratum 984	oxidative	gammaproteobacteria_SOB	1	no
+Tmobilis	1	GCF_000327045.1	Thioflavicoccus mobilis 8321	oxidative	gammaproteobacteria_SOB	1	no
+Rmagnifica	1	GCF_000015105.1	Candidatus Ruthia magnifica str. Cm (Calyptogena magnifica)	oxidative	gammaproteobacteria_SOB	1	no
+Tdenitrificans	1	GCF_000012745.1	Thiobacillus denitrificans ATCC 25259	oxidative	betaproteobacteria_SOB	1	no
+Slithotrophicus	1	GCF_000025705.1	Sideroxydans lithotrophicus ES-1	oxidative	betaproteobacteria_SOB	1	no
+Mmarinus	1	GCF_000014865.1	Magnetococcus marinus MC-1	oxidative	chlorobi_magnetococcus	1	no
+Ctepidum	1	GCF_000006985.1	Chlorobaculum tepidum TLS	oxidative	chlorobi_magnetococcus	1	no
+Cphaeobacteroides	1	GCF_000015125.1	Chlorobium phaeobacteroides DSM 266	oxidative	chlorobi_magnetococcus	1	no
+Paestuarii	1	GCF_000020625.1	Prosthecochloris aestuarii DSM 271	oxidative	chlorobi_magnetococcus	1	no
+SAR324	1	GCA_000224765.2	s__JCVI-SCAAA005 sp000224765	oxidative	sar324_rdsr	2	yes
+SAR324	2	GCA_001469005.2	s__UBA1014 sp001469005	oxidative	sar324_rdsr	2	yes
+SAR324	3	GCA_001627865.1	s__Arctic96AD-7 sp001627865	oxidative	sar324_rdsr	2	yes
+SAR324	4	GCA_001783695.1	s__XYD2-FULL-50-16 sp001783695	oxidative	sar324_rdsr	2	yes
+SAR324	5	GCA_001783715.1	s__XYC1-FULL-56-13 sp001783715	oxidative	sar324_rdsr	2	yes
+SAR324	6	GCA_002082305.1	s__Arctic96AD-7 sp002082305	oxidative	sar324_rdsr	2	yes
+SAR324	7	GCA_002401295.1	s__GCA-002401295 sp002401295	oxidative	sar324_rdsr	2	yes
+SAR324	8	GCA_002683655.1	s__JCVI-SCAAA005 sp002683655	oxidative	sar324_rdsr	2	yes
+SAR324	9	GCA_002683785.1	s__UBA1014 sp002683785	oxidative	sar324_rdsr	2	yes
+SAR324	10	GCA_002684675.1	s__JCVI-SCAAA005 sp002684675	oxidative	sar324_rdsr	2	yes
+SAR324	11	GCA_002685535.1	s__Arctic96AD-7 sp002685535	oxidative	sar324_rdsr	2	yes
+SAR324	12	GCA_002716165.1	s__Arctic96AD-7 sp002716165	oxidative	sar324_rdsr	2	yes
+SAR324	13	GCA_002726945.1	s__UBA8110 sp002726945	oxidative	sar324_rdsr	2	yes
+SAR324	14	GCA_002995645.1	s__HCM1 sp002995645	oxidative	sar324_rdsr	2	yes
+SAR324	15	GCA_003541985.1	s__JCVI-SCAAA005 sp003541985	oxidative	sar324_rdsr	2	yes
+SAR324	16	GCA_004213175.1	s__Arctic96AD-7 sp002704555	oxidative	sar324_rdsr	2	yes
+SAR324	17	GCA_011522845.1	s__JCVI-SCAAA005 sp011522845	oxidative	sar324_rdsr	2	yes
+SAR324	18	GCA_012964265.1	s__Arctic96AD-7 sp012964265	oxidative	sar324_rdsr	2	yes
+SAR324	19	GCA_014381795.1	s__Arctic96AD-7 sp014381795	oxidative	sar324_rdsr	2	yes
+SAR324	20	GCA_014382365.1	s__Arctic96AD-7 sp014382365	oxidative	sar324_rdsr	2	yes
+SAR324	21	GCA_015231825.1	s__JADGAV01 sp015231825	oxidative	sar324_rdsr	2	yes
+SAR324	22	GCA_015231885.1	s__GCA-2753255 sp002753255	oxidative	sar324_rdsr	2	yes
+SAR324	23	GCA_015232315.1	s__JADFZZ01 sp015232315	oxidative	sar324_rdsr	2	yes
+SAR324	24	GCA_016199125.1	s__JACQHH01 sp016199125	oxidative	sar324_rdsr	2	yes
+SAR324	25	GCA_016204605.1	s__JACQKK01 sp016204605	oxidative	sar324_rdsr	2	yes
+SAR324	26	GCA_016735295.1	s__JAERRU01 sp016735295	oxidative	sar324_rdsr	2	yes
+SAR324	27	GCA_016764995.1	s__Arctic96AD-7 sp016764995	oxidative	sar324_rdsr	2	yes
+SAR324	28	GCA_018645005.1	s__JAHJRI01 sp018645005	oxidative	sar324_rdsr	2	yes
+SAR324	29	GCA_018645085.1	s__Arctic96AD-7 sp018645085	oxidative	sar324_rdsr	2	yes
+SAR324	30	GCA_018657625.1	s__JABHWU01 sp018657625	oxidative	sar324_rdsr	2	yes
+SAR324	31	GCA_018829445.1	s__JAHJTV01 sp018829445	oxidative	sar324_rdsr	2	yes
+SAR324	32	GCA_018830885.1	s__JAHJRI01 sp018830885	oxidative	sar324_rdsr	2	yes
+SAR324	33	GCA_022448485.1	s__Arctic96AD-7 sp022448485	oxidative	sar324_rdsr	2	yes
+SAR324	34	GCA_022448705.1	s__Arctic96AD-7 sp022448705	oxidative	sar324_rdsr	2	yes
+SAR324	35	GCA_022572825.1	s__JACZVE01 sp022572825	oxidative	sar324_rdsr	2	yes
+SAR324	36	GCA_022573975.1	s__JACZSY01 sp022573975	oxidative	sar324_rdsr	2	yes
+SAR324	37	GCA_022574555.1	s__JACZRV01 sp022574555	oxidative	sar324_rdsr	2	yes
+SAR324	38	GCA_024275165.1	s__JAJRZQ01 sp024275165	oxidative	sar324_rdsr	2	yes
+SAR324	39	GCA_027296185.1	s__JAPUJL01 sp027296185	oxidative	sar324_rdsr	2	yes
+SAR324	40	GCA_027297205.1	s__JAPUIH01 sp027297205	oxidative	sar324_rdsr	2	yes
+SAR324	41	GCA_028280735.1	s__JAHJTV01 sp028280735	oxidative	sar324_rdsr	2	yes
+SAR324	42	GCA_028281495.1	s__JANQJU01 sp028281495	oxidative	sar324_rdsr	2	yes
+SAR324	43	GCA_028282505.1	s__GCA-2753255 sp028282505	oxidative	sar324_rdsr	2	yes
+SAR324	44	GCA_028282825.1	s__JAHJTV01 sp028282825	oxidative	sar324_rdsr	2	yes
+SAR324	45	GCA_028282885.1	s__JAHJTV01 sp028282885	oxidative	sar324_rdsr	2	yes
+SAR324	46	GCA_028822475.1	s__Arctic96AD-7 sp028822475	oxidative	sar324_rdsr	2	yes
+SAR324	47	GCA_029245725.1	s__JCVI-SCAAA005 sp029245725	oxidative	sar324_rdsr	2	yes
+SAR324	48	GCA_029858165.1	s__JAOUFO01 sp029858165	oxidative	sar324_rdsr	2	yes
+SAR324	49	GCA_029858505.1	s__JAOUEW01 sp029858505	oxidative	sar324_rdsr	2	yes
+SAR324	50	GCA_029879595.1	s__JAOUPZ01 sp029879595	oxidative	sar324_rdsr	2	yes
+SAR324	51	GCA_029881655.1	s__JAOUME01 sp029881655	oxidative	sar324_rdsr	2	yes
+SAR324	52	GCA_029940215.1	s__JAHJRI01 sp029940215	oxidative	sar324_rdsr	2	yes
+SAR324	53	GCA_032250835.1	s__TamC13-09 sp032250835	oxidative	sar324_rdsr	2	yes
+SAR324	54	GCA_033791585.1	s__JASJGK01 sp033791585	oxidative	sar324_rdsr	2	yes
+SAR324	55	GCA_035266845.1	s__DATFMP01 sp035266845	oxidative	sar324_rdsr	2	yes
+SAR324	56	GCA_038133845.1	s__JAYPUA01 sp038133845	oxidative	sar324_rdsr	2	yes
+SAR324	57	GCA_038150265.1	s__JAYPUA01 sp038150265	oxidative	sar324_rdsr	2	yes
+SAR324	58	GCA_041476685.1	s__JBGPEV01 sp041476685	oxidative	sar324_rdsr	2	yes
+SAR324	59	GCA_041477795.1	s__DATFMP01 sp041477795	oxidative	sar324_rdsr	2	yes
+SAR324	60	GCA_041482995.1	s__JBGPEV01 sp041482995	oxidative	sar324_rdsr	2	yes
+Dvulgaris	1	GCF_000195755.1	Dvulgaris	reductive	deltaproteobacteria_SRB	1	no
+Dautotrophicum	1	GCF_000020365.1	Desulforapulum autotrophicum HRM2	reductive	deltaproteobacteria_SRB	1	no
+Dmultivorans	1	GCF_001854245.1	Desulfococcus multivorans DSM 2059	reductive	deltaproteobacteria_SRB	1	no
+Sfumaroxidans	1	GCF_000014965.1	Syntrophobacter fumaroxidans MPOB	reductive	deltaproteobacteria_SRB	1	no
+Dpropionicus	1	GCF_000186885.1	Desulfobulbus propionicus DSM 2032	reductive	deltaproteobacteria_SRB	1	no
+Dalkaliphilus	1	GCF_000092205.1	Dalkaliphilus	reductive	deltaproteobacteria_SRB	1	no
+Druminis	1	GCF_000215085.1	Desulforamulus ruminis DSM 2154	reductive	firmicutes_SRB	1	no
+Dorientis	1	GCF_000235605.1	Desulfosporosinus orientis DSM 765	reductive	firmicutes_SRB	1	no
+Tyellowstonii	1	GCF_000020985.1	Thermodesulfovibrio yellowstonii DSM 11347	reductive	nitrospirota_SRB	1	no
+Sulfobium	1	GCF_900302705.1	Candidatus Sulfobium mesophilum	reductive	nitrospirota_SRB	1	no
+Tcommune	1	GCF_000734015.1	Thermodesulfobacterium commune DSM 2178	reductive	thermodesulfobacteria_SRB	1	no
+Afulgidus	1	GCF_000008665.1	Archaeoglobus fulgidus DSM 4304	reductive	archaeoglobus_LA	1	no
+Sulfotelmatobacter	1	GCF_900290255.1	Candidatus Sulfotelmatobacter kueseliae Peat soil MAG SbA1	reductive	acidobacteria_terriglobia	1	no
+Sulfotelmatobacter_GTDB	1	GCA_003131585.1	s__Sulfotelmatobacter sp003131585	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	2	GCA_003131635.1	s__Sulfotelmatobacter sp003131635	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	3	GCA_003132445.1	s__Sulfotelmatobacter sp003132445	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	4	GCA_003134655.1	s__Sulfotelmatobacter sp003134655	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	5	GCA_003134995.1	s__Sulfotelmatobacter sp003134995	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	6	GCA_003138975.1	s__Sulfotelmatobacter sp003138975	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	7	GCA_003140075.1	s__Sulfotelmatobacter sp003140075	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	8	GCA_003140655.1	s__Sulfotelmatobacter sp003140655	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	9	GCA_003156805.1	s__Sulfotelmatobacter sp003156805	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	10	GCA_003164855.1	s__Sulfotelmatobacter sp003164855	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	11	GCA_003165455.1	s__Sulfotelmatobacter sp003165455	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	12	GCA_003165855.1	s__Sulfotelmatobacter sp003165855	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	13	GCA_003166855.1	s__Sulfotelmatobacter sp003166855	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	14	GCA_003168355.1	s__Sulfotelmatobacter sp003168355	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	15	GCA_003223595.1	s__Sulfotelmatobacter sp003223595	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	16	GCA_003225005.1	s__Sulfotelmatobacter sp003225005	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	17	GCA_003225515.1	s__Sulfotelmatobacter sp003225515	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	18	GCA_003225535.1	s__Sulfotelmatobacter sp003225535	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	19	GCA_003225555.1	s__Sulfotelmatobacter sp003225555	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	20	GCA_013289685.1	s__Sulfotelmatobacter sp013289685	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	21	GCA_013289765.1	s__Sulfotelmatobacter sp013289765	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	22	GCA_017883385.1	s__Sulfotelmatobacter sp017883385	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	23	GCA_017883425.1	s__Sulfotelmatobacter sp017883425	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	24	GCA_020073385.1	s__Sulfotelmatobacter sp020073385	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	25	GCA_020073465.1	s__Sulfotelmatobacter sp020073465	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	26	GCA_025462865.1	s__Sulfotelmatobacter sp025462865	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	27	GCA_025928375.1	s__Sulfotelmatobacter sp025928375	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	28	GCA_027452245.1	s__Sulfotelmatobacter sp027452245	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	29	GCA_030037515.1	s__Sulfotelmatobacter sp030037515	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	30	GCA_030037575.1	s__Sulfotelmatobacter sp030037575	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	31	GCA_030038125.1	s__Sulfotelmatobacter sp030038125	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	32	GCA_030038255.1	s__Sulfotelmatobacter sp030038255	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	33	GCA_030039165.1	s__Sulfotelmatobacter sp030039165	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	34	GCA_030039195.1	s__Sulfotelmatobacter sp030039195	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	35	GCA_030040725.1	s__Sulfotelmatobacter sp030040725	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	36	GCA_030040965.1	s__Sulfotelmatobacter sp030040965	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	37	GCA_030041215.1	s__Sulfotelmatobacter sp030041215	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	38	GCA_030041415.1	s__Sulfotelmatobacter sp030041415	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	39	GCA_030041475.1	s__Sulfotelmatobacter sp030041475	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	40	GCA_030044775.1	s__Sulfotelmatobacter sp030044775	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	41	GCA_030045935.1	s__Sulfotelmatobacter sp030045935	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	42	GCA_030049565.1	s__Sulfotelmatobacter sp030049565	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	43	GCA_030838305.1	s__Sulfotelmatobacter sp030838305	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	44	GCA_035264195.1	s__Sulfotelmatobacter sp035264195	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	45	GCA_035266285.1	s__Sulfotelmatobacter sp035266285	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	46	GCA_035266345.1	s__Sulfotelmatobacter sp035266345	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	47	GCA_035272245.1	s__Sulfotelmatobacter sp035272245	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	48	GCA_035277905.1	s__Sulfotelmatobacter sp035277905	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	49	GCA_035279505.1	s__Sulfotelmatobacter sp035279505	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	50	GCA_035307485.1	s__Sulfotelmatobacter sp035307485	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	51	GCA_035308125.1	s__Sulfotelmatobacter sp035308125	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	52	GCA_035309485.1	s__Sulfotelmatobacter sp035309485	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	53	GCA_035482825.1	s__Sulfotelmatobacter sp035482825	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	54	GCA_035484995.1	s__Sulfotelmatobacter sp035484995	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	55	GCA_035486715.1	s__Sulfotelmatobacter sp035486715	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	56	GCA_035486795.1	s__Sulfotelmatobacter sp035486795	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	57	GCA_035500795.1	s__Sulfotelmatobacter sp035500795	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	58	GCA_035501655.1	s__Sulfotelmatobacter sp035501655	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	59	GCA_035504195.1	s__Sulfotelmatobacter sp035504195	reductive	acidobacteria_terriglobia	3	yes
+Sulfotelmatobacter_GTDB	60	GCA_035507635.1	s__Sulfotelmatobacter sp035507635	reductive	acidobacteria_terriglobia	3	yes
+Terriglobia_UBA7540	1	GCA_002197525.1	s__RH2-MAG17b sp002197525	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	2	GCA_003165315.1	s__Bog-366 sp003165315	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	3	GCA_003171295.1	s__Bog-366 sp003171295	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	4	GCA_003224635.1	s__QHZK01 sp003224635	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	5	GCA_003224665.1	s__QHZM01 sp003224665	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	6	GCA_003224695.1	s__Gp13-AA74 sp003224695	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	7	GCA_003225365.1	s__Gp13-AA74 sp003225365	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	8	GCA_004298155.1	s__SCRD01 sp004298155	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	9	GCA_016202975.1	s__JACQNR01 sp016202975	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	10	GCA_020072655.1	s__JAIQGB01 sp020072655	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	11	GCA_020072905.1	s__JAIQGB01 sp020072905	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	12	GCA_020072925.1	s__JAIQGA01 sp020072925	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	13	GCA_020073545.1	s__Bog-366 sp020073545	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	14	GCA_021784615.1	s__JAMCXS01 sp021784615	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	15	GCA_021786455.1	s__JAKCCV01 sp021786455	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	16	GCA_021787735.1	s__SCRD01 sp021787735	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	17	GCA_021817045.1	s__RH2-MAG17b sp021817045	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	18	GCA_021827255.1	s__JAKCCV01 sp021827255	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	19	GCA_021828245.1	s__JAKCCV01 sp021828245	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	20	GCA_021828285.1	s__JAKASG01 sp021828285	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	21	GCA_021838785.1	s__JAKCCV01 sp021838785	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	22	GCA_022866195.1	s__JALHUF01 sp022866195	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	23	GCA_023474345.1	s__JAMCXS01 sp023474345	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	24	GCA_024638215.1	s__JAHEKS01 sp024638215	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	25	GCA_030036915.1	s__Bog-366 sp030036915	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	26	GCA_030037755.1	s__Gp13-AA77 sp030037755	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	27	GCA_030038235.1	s__Gp13-AA77 sp030038235	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	28	GCA_030040295.1	s__Bog-366 sp030040295	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	29	GCA_030040315.1	s__Bog-366 sp030040315	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	30	GCA_030040455.1	s__RH2-MAG17b sp030040455	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	31	GCA_030040515.1	s__Bog-366 sp030040515	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	32	GCA_030040995.1	s__JASHON01 sp030040995	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	33	GCA_030041095.1	s__JASHON01 sp030041095	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	34	GCA_030049455.1	s__Bog-366 sp030049455	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	35	GCA_031292775.1	s__Bog-366 sp031292775	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	36	GCA_035277665.1	s__SCRD01 sp035277665	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	37	GCA_035294685.1	s__RH2-MAG17b sp035294685	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	38	GCA_035308965.1	s__DASYXZ01 sp035308965	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	39	GCA_035315065.1	s__DATFYM01 sp035315065	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	40	GCA_035490955.1	s__DATJKY01 sp035490955	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	41	GCA_035501695.1	s__Bog-366 sp035501695	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	42	GCA_035516075.1	s__Gp13-AA77 sp035516075	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	43	GCA_035528275.1	s__DATKYV01 sp035528275	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	44	GCA_035531475.1	s__CALCEB01 sp035531475	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	45	GCA_035532595.1	s__JAMCXS01 sp035532595	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	46	GCA_035576145.1	s__SCRD01 sp035576145	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	47	GCA_035578005.1	s__Gp13-AA77 sp035578005	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	48	GCA_035652895.1	s__SCRD01 sp035652895	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	49	GCA_035691365.1	s__SCRD01 sp035691365	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	50	GCA_035712365.1	s__SCRD01 sp035712365	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	51	GCA_035934315.1	s__DASYXZ01 sp035934315	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	52	GCA_035934405.1	s__DASYXW01 sp035934405	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	53	GCA_035945295.1	s__QHZK01 sp035945295	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	54	GCA_035945515.1	s__RH2-MAG17b sp035945515	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	55	GCA_035945615.1	s__RH2-MAG17b sp035945615	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	56	GCA_035946575.1	s__Gp13-AA77 sp035946575	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	57	GCA_035946625.1	s__DASYXZ01 sp035946625	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	58	GCA_035946735.1	s__Gp13-AA77 sp035946735	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	59	GCA_035949375.1	s__Gp13-AA77 sp035949375	reductive	acidobacteria_terriglobia	2	yes
+Terriglobia_UBA7540	60	GCA_036278555.1	s__RH2-MAG17b sp036278555	reductive	acidobacteria_terriglobia	2	yes
+Chloroflexi_RBG_13_60_13	1	GCA_001796685.1	Chloroflexi bacterium RBG_13_60_13	reductive	chloroflexota_reductive	1	no
+Chloroflexi_RBG_13_52_14	1	GCA_001796575.1	Chloroflexi bacterium RBG_13_52_14	reductive	chloroflexota_reductive	1	no
+Paerophilum	1	GCF_000007225.1	Pyrobaculum aerophilum str. IM2	reductive_archaeal	thermoproteaceae	1	no
+Vdistributa	1	GCF_000148385.1	Vulcanisaeta distributa DSM 14429	reductive_archaeal	thermoproteaceae	1	no
+Cmaquilingensis	1	GCF_000018305.1	Caldivirga maquilingensis IC-167	reductive_archaeal	thermoproteaceae	1	no

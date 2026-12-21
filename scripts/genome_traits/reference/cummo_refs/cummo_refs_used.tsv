@@ -1,0 +1,79 @@
+ref_id	accession	organism	group	clade	n_A	n_B	n_C
+Angelarchaeales	GCA_005878385.1	s__RBG-16-68-12 sp005878385	UNKNOWN	thermoplasmata_angelarchaeales	0	0	1
+Angelarchaeales	GCA_005878485.1	s__RBG-16-68-12 sp005878485	UNKNOWN	thermoplasmata_angelarchaeales	1	0	1
+Angelarchaeales	GCA_005879015.1	s__RBG-16-68-12 sp005879015	UNKNOWN	thermoplasmata_angelarchaeales	1	0	1
+Angelarchaeales	GCA_005879045.1	s__RBG-16-68-12 sp005879045	UNKNOWN	thermoplasmata_angelarchaeales	1	0	1
+Angelarchaeales	GCA_005879065.1	s__RBG-16-68-12 sp005879065	UNKNOWN	thermoplasmata_angelarchaeales	1	0	1
+Angelarchaeales	GCA_035283985.1	s__EA-19 sp035283985	UNKNOWN	thermoplasmata_angelarchaeales	1	0	1
+Angelarchaeales	GCA_035557795.1	s__RBG-16-68-12 sp035557795	UNKNOWN	thermoplasmata_angelarchaeales	1	0	1
+Angelarchaeales	GCA_036393695.1	s__RBG-16-68-12 sp036393695	UNKNOWN	thermoplasmata_angelarchaeales	1	0	0
+Bin18	GCA_005804965.1	s__SYOC01 sp005804965	CONTEXT	binatota	1	1	1
+Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	2	2	2
+Bin18	GCA_013140885.1	s__JABFSC01 sp013140885	CONTEXT	binatota	0	1	0
+Bin18	GCA_016197285.1	s__SYOC01 sp016197285	CONTEXT	binatota	1	1	1
+Binatales	GCA_003135855.1	s__Binatus sp003135855	CONTEXT	binatota	1	1	1
+Binatales	GCA_015478645.1	s__JADMIL01 sp015478645	CONTEXT	binatota	1	1	1
+Binatales	GCA_019237115.1	s__JAFAHS01 sp019237115	CONTEXT	binatota	1	0	1
+Binatales	GCA_021323675.1	s__JAFAHS01 sp021323675	CONTEXT	binatota	1	1	1
+Binatales	GCA_021323945.1	s__JAMXLL01 sp021323945	CONTEXT	binatota	1	1	1
+Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	2	2	2
+Binatales	GCA_021325355.1	s__JAJPHI01 sp021325355	CONTEXT	binatota	1	1	1
+Binatales	GCA_021780755.1	s__JADMIL01 sp021780755	CONTEXT	binatota	1	1	1
+Binatales	GCA_021801125.1	s__JAJYYI01 sp021801125	CONTEXT	binatota	1	1	1
+Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	2	2	2
+Haliea	LC064121.1	Haliea sp. ETY-M DNA, novel operon containing particulate methane monooxygenase-type genes and epoxy	UNKNOWN	haliea_ethylene	1	1	1
+Haliea	AB691747.1	Haliea sp. ETY-NAG DNA, emo operon, complete sequence	UNKNOWN	haliea_ethylene	1	1	1
+Hydrogenophaga_T4	GCA_000576245.1	Hydrogenophaga sp. T4	UNKNOWN	proteo_xmo_unknown	1	1	1
+Malcaliphilum	GCF_000968535.2	Methylotuvimicrobium alcaliphilum 20Z	PMO	gamma_typeI	1	1	1
+Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	1	1	4
+Mcapsa_aurea	GCF_000746085.1	Methylocapsa aurea KYG	PMO	alpha_Methylocapsa	1	1	3
+Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	2	2	3
+Mchubuense_NBB4	GCF_000266905.1	Mycolicibacterium chubuense NBB4	HMO	actino_hmo	1	1	1
+Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	1	1	4
+Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	3	3	5
+Methylomirabilis_NC10	GCF_003044035.1	Candidatus Methylomirabilis limnetica Zug	PMO	NC10	1	1	1
+Methylomirabilis_NC10	GCF_000091165.1	Methylomirabilis oxygeniifera (SeqCode)	PMO	NC10	1	1	2
+Mfibrata	GCF_000372865.1	Methylosarcina fibrata AML-C10	PMO	gamma_typeI	1	2	2
+Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	3	3	4
+Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	3	3	4
+Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PMO	gamma_typeI	2	2	2
+Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	3	3	7
+Mrhodesiae_NBB3	GCF_000230895.2	Mycolicibacterium rhodesiae NBB3	HMO	actino_hmo	1	1	1
+Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	2	2	5
+Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	2	2	3
+Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PMO	gamma_typeI	2	2	2
+Ndevanaterra	GCF_900065925.1	Nitrosotalea devaniterrae	OUTGROUP	archaea_AOA	1	1	1
+Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	2	2	3
+Ninopinata	GCF_001458695.1	Candidatus Nitrospira inopinata	AMO	comammox	1	1	3
+Nitrosoglobus_terrae	GCF_002356115.1	Candidatus Nitrosoglobus terrae TAO100	AMO	gamma_AOB	1	1	1
+Nmaritimus_SCM1	GCF_000018465.1	Nitrosopumilus maritimus SCM1	OUTGROUP	archaea_AOA	1	1	1
+Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	3	3	5
+Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	2	1	4
+Nocardioides_CF8	GCF_000389985.1	Nocardioides sp. CF8	HMO	actino_bmo	1	1	1
+Noceani	GCF_000012805.1	Nitrosococcus oceani ATCC 19707 ATCC 19707; JCM30415 (Type strain)	AMO	gamma_AOB	1	1	1
+Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	1	1	6
+Rokubacteria_AR15	GCA_003220675	Rokubacteria_AR15	OTHER	rokubacteria_xmo	1	1	1
+Rokubacteriales	GCA_003220675.1	s__20CM-2-70-11 sp003220675	OTHER	rokubacteria_xmo	1	1	1
+Rokubacteriales	GCA_016201575.1	s__AR9 sp016201575	OTHER	rokubacteria_xmo	0	1	0
+SAR324	GCA_022574555.1	s__JACZRV01 sp022574555	HMO	SAR324	0	1	1
+SAR324	GCA_964582835.1	s__Arctic96AD-7 sp964582835	HMO	SAR324	0	1	0
+Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	2	2	2
+USCgamma_JACCXJ01	GCA_013697045.1	s__JACCXJ01 sp013697045	PMO	USCgamma	1	1	0
+USCgamma_JACCXJ01	GCA_030860485.1	s__JACCXJ01 sp030860485	PMO	USCgamma	1	1	1
+USCgamma_JACCXJ01	GCA_050740695.1	s__JACCXJ01 sp050740695	PMO	USCgamma	1	1	1
+USCgamma_JACCXJ01	GCA_050740755.1	s__JACCXJ01 sp050740755	PMO	USCgamma	1	1	1
+USCgamma_JACCXJ01	GCA_052387115.1	s__JACCXJ01 sp052387115	PMO	USCgamma	1	1	1
+comammoxB_AU	GCA_035275205.1	comammoxB_AU	AMO	comammox_cladeB	1	1	3
+comammoxB_CN	GCA_036380815.1	comammoxB_CN	AMO	comammox_cladeB	1	1	0
+comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	1	1	4
+xmo_BP-133	GCA_025923175.1	s__BP-133 sp025923175	OTHER	actinomycetota_xmo	1	1	1
+xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	2	2	2
+xmo_CALGFH01	GCA_035263405.1	s__DATFRI01 sp035263405	OTHER	actinomycetota_xmo	1	1	1
+xmo_CALGFH01	GCA_035275125.1	s__CALGFH01 sp035275125	OTHER	actinomycetota_xmo	1	1	1
+xmo_CALGFH01	GCA_035640005.1	s__DASQWY01 sp035640005	OTHER	actinomycetota_xmo	1	1	1
+xmo_CALGFH01	GCA_036000965.1	s__DASYUT01 sp036000965	OTHER	actinomycetota_xmo	1	1	1
+xmo_CF-72	GCA_005883405.1	s__CF-72 sp005883405	OTHER	chloroflexota_xmo	1	1	1
+xmo_CF-72	GCA_035309865.1	s__CF-72 sp035309865	OTHER	chloroflexota_xmo	1	1	1
+xmo_CF-72	GCA_035995405.1	s__CF-72 sp035995405	OTHER	chloroflexota_xmo	1	1	1
+xmo_Dormibacteraceae	GCA_035259145.1	s__CF-161 sp035259145	OTHER	chloroflexota_xmo	1	1	0
+xmo_Dormibacteraceae	GCA_035263645.1	s__CF-161 sp035263645	OTHER	chloroflexota_xmo	1	1	1

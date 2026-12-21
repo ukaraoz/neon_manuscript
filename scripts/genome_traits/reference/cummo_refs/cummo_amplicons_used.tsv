@@ -1,0 +1,37 @@
+ref_id	accession	organism	group	clade	n_A	n_B	n_C
+amp_Cluster1	AF358041	Uncultured bacterium clone LOPA12.4 particulate methane monooxygenase (pmoA) gene, partial cds	UNKNOWN	amp_cluster1	1	0	0
+amp_Cluster1	AJ868244	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase alpha subunit, isolate 	UNKNOWN	amp_cluster1	1	0	0
+amp_Cluster1	AF547181	Uncultured methanotrophic proteobacterium isolate K-1 (2) particulate methane monooxygenase (pmoA) g	UNKNOWN	amp_cluster1	1	0	0
+amp_Cluster4_MO3	AF283229	Uncultured proteobacterium pmoA-MO3 particulate methane monooxygenase pMMO (pmoA) gene, partial cds	PMO	amp_cluster4_MO3	1	0	0
+amp_Cluster4_MO3	AM410177	Uncultured bacterium partial pmoA gene for methane monooxygenase, isolate 1.1m-6	PMO	amp_cluster4_MO3	1	0	0
+amp_JR2	AY654695	Uncultured bacterium clone JR60-661-3 particulate methane monooxygenase (pmoA) gene, partial cds	PMO	amp_JR2	1	0	0
+amp_JR2	KC122283	Uncultured bacterium clone CH_210 particulate methane monooxygenase beta subunit (pmoA) gene, partia	PMO	amp_JR2	1	0	0
+amp_JR2	KC122301	Uncultured bacterium clone CH_323 particulate methane monooxygenase beta subunit (pmoA) gene, partia	PMO	amp_JR2	1	0	0
+amp_JR3	AY654702	Uncultured bacterium clone JR107-661-20 particulate methane monooxygenase (pmoA) gene, partial cds	PMO	amp_JR3	1	0	0
+amp_JR3	KM390988	Uncultured bacterium clone IM-17 particulate methane monooxygenase (pmoA) gene, partial cds	PMO	amp_JR3	1	0	0
+amp_LL_F11	HE613038	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase, clone LL_F11	PMO	amp_LL_F11	1	0	0
+amp_LL_F11	KC122282	Uncultured bacterium clone CH_28 particulate methane monooxygenase beta subunit (pmoA) gene, partial	PMO	amp_LL_F11	1	0	0
+amp_LS_mat	JF780903	Uncultured methane-oxidizing bacterium clone podzol-agro 6 methane monooxygenase subunit A (pmoA) ge	PMO	amp_LS_mat	1	0	0
+amp_LS_mat	FR670562	Uncultured bacterium partial mRNA for particulate methane monooxygenase alpha subunit (pmoA gene), c	PMO	amp_LS_mat	1	0	0
+amp_LS_mat	JF780909	Uncultured methane-oxidizing bacterium clone natural kastanozem 1 methane monooxygenase subunit A (p	PMO	amp_LS_mat	1	0	0
+amp_M84-P22	AJ299963	Uncultured bacterium M84-P22 partial pmoA gene for particulate methane monooxygenase, clone M84-P22	UNKNOWN	amp_M84-P22	1	0	0
+amp_MR1	AF200729	Uncultured bacterium MR1 particulate methane monooxygenase (pmoA) gene, partial cds	UNKNOWN	amp_MR1	1	0	0
+amp_MR1	GQ219583	Uncultured bacterium clone late_DF_60_51_3-F04 particulate methane monooxygenase (pmoA) gene, partia	UNKNOWN	amp_MR1	1	0	0
+amp_RA21	AF148522	Uncultured methanotroph RA21 particulate methane monooxygenase protein A (pmoA) gene, partial cds	UNKNOWN	amp_RA21	1	0	0
+amp_RA21	FJ210291	Uncultured bacterium clone ISA00001 ammonia monooxygenase/particulate methane monooxygenase subunit 	UNKNOWN	amp_RA21	1	0	0
+amp_RA21	FJ210332	Uncultured bacterium clone ISA00042 ammonia monooxygenase/particulate methane monooxygenase subunit 	UNKNOWN	amp_RA21	1	0	0
+amp_TUSC	AJ579663	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase, DGGE band E5FB-f	UNKNOWN	amp_TUSC	1	0	0
+amp_TUSC	AJ868246	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase alpha subunit, isolate 	UNKNOWN	amp_TUSC	1	0	0
+amp_TUSC	EU723743	Uncultured bacterium clone CCRd318 particulate methane monooxygenase (pmoA) gene, partial cds	UNKNOWN	amp_TUSC	1	0	0
+amp_TUSC	KC122308	Uncultured bacterium clone TXS1_110 methane/ammonia monooxygenase gene, partial cds	UNKNOWN	amp_TUSC	1	0	0
+amp_TXS	KC122309	Uncultured bacterium clone TXS1_116 methane/ammonia monooxygenase gene, partial cds	PMO	amp_TXS	1	0	0
+amp_TXS	KJ026966	Uncultured bacterium clone TXS3_G12 particulate methane monooxygenase (pmoA) gene, partial cds	PMO	amp_TXS	1	0	0
+amp_TXS	KC122329	Uncultured bacterium clone TXS2_27A methane/ammonia monooxygenase gene, partial cds	PMO	amp_TXS	1	0	0
+amp_USCa_JR1	AJ868264	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase alpha subunit, isolate 	PMO	amp_USCalpha_JR1	1	0	0
+amp_USCa_JR1	AY662381	Uncultured bacterium clone LIW-22 particulate methane monooxygenase (pmoA) gene, partial cds	PMO	amp_USCalpha_JR1	1	0	0
+amp_USCa_MHP	EF644609	Uncultured bacterium clone MHPCr7 PmoA (pmoA) gene, partial cds	PMO	amp_USCalpha_MHP	1	0	0
+amp_USCa_MHP	AJ868263	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase alpha subunit, isolate 	PMO	amp_USCalpha_MHP	1	0	0
+amp_USCa_RA14	AF148521	Uncultured methanotroph RA14 particulate methane monooxygenase protein A (pmoA) gene, partial cds	PMO	amp_USCalpha_RA14	1	0	0
+amp_USCg	AJ579667	Uncultured bacterium partial pmoA gene for particulate methane monooxygenase, DGGE band E5FB-F	PMO	amp_USCgamma	1	0	0
+amp_USCg	AY662351	Uncultured bacterium clone LIU-09 particulate methane monooxygenase (pmoA) gene, partial cds	PMO	amp_USCgamma	1	0	0
+amp_USCg	KC122280	Uncultured bacterium clone CH_23A particulate methane monooxygenase beta subunit (pmoA) gene, partia	PMO	amp_USCgamma	1	0	0

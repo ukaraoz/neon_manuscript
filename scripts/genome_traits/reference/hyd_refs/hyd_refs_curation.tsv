@@ -1,0 +1,7 @@
+accession	status	reason
+WP_011289709.1	drop	leave-one-out (2026-12-03): labelled 1a (Dechloromonas aromatica) but placed in 1d with aLWR 1.00; sits inside the 1d reference clade
+WP_025324287.1	drop	leave-one-out (2026-12-03): labelled 1a (Deferrisoma camini), no subgroup placement (aLWR 0 at subgroup level)
+WP_011767509.1	drop	leave-one-out (2026-12-03): labelled 1d (Azoarcus sp. BH72), placed towards 1a (aLWR 0.18), not 1d
+WP_027414715.1	drop	leave-one-out (2026-12-03): labelled 1d (Aneurinibacillus terranovensis), placed towards 1e (aLWR 0.37), not 1d
+WP_025206080.1	drop	leave-one-out (2026-12-03): labelled 1d (Dehalobacter restrictus), no subgroup placement (aLWR 0)
+WP_014450582.1	drop	leave-one-out (2026-12-03): labelled 1d (Leptospirillum ferrooxidans), no subgroup placement (aLWR 0)

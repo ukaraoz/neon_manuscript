@@ -1,0 +1,58 @@
+# genome_traits: the 1,514 floodplain sediment dRep genomes (comp >= 50, con <= 10, 98% ANI), on Perlmutter.
+# Relative paths (keys ending in _file, _files, _dir) are resolved against this file's folder.
+#   Rscript 01_run_microtrait.R      config/floodplain_drep1514.yaml   (node allocation)
+#   bash    02_run_additional_hmms.sh config/floodplain_drep1514.yaml  (node allocation)
+#   Rscript 03_hmmhits2traits.R      config/floodplain_drep1514.yaml
+#   Rscript 04_build_trait_matrix.R  config/floodplain_drep1514.yaml
+
+genomes:
+  fasta_dir: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/bins/drep_comp50con10_ani98_fastani/drep/dereplicated_genomes
+  fasta_ext: .fa
+  ids_file: null                  # optional: one genome id per line; default = every *.fa in fasta_dir
+
+gtdbtk:                           # step 0 (00_run_gtdbtk.sh)
+  bin_dir: /global/homes/u/ukaraoz/bin/miniconda3/envs/checkm_drep/bin    # GTDB-Tk 2.7.2
+  data_dir: /global/cfs/cdirs/m4915/ref_data/gtdb/db/release232
+  release: r232                   # must match the data's metadata.txt
+  out_dir: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits/gtdbtk
+  cpus: 128
+  pplacer_cpus: 32
+  min_af: 0.5                     # GTDB-Tk default: alignment fraction to accept an ANI species assignment
+  full_tree: false                # false = split bacterial trees (much less memory)
+  tmp_dir: null
+
+microtrait:
+  per_genome_dir: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits/microtrait/per_genome
+  tables_dir: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits/microtrait
+  type: genomic
+  mode: meta                      # prodigal mode
+  optimalT_predict: true
+  growthrate: true
+  save_tempfiles: true            # keeps <id>.prodigal.faa, needed by step 2
+  ncores_extract: 128
+  ncores_combine: 64
+
+additional_hmms:
+  hmm_file: /global/homes/u/ukaraoz/m3523/bgbgc_sfa/blodgett/soil_warming_omics/binning/additional_hmms/hmm_select/all_additional_hmms_v4.hmm
+  names_file: ../reference/all_additional_hmms_v4_names.txt
+  info_file: ../reference/additional_hmms_info.tsv
+  hmmsearch: /global/homes/u/ukaraoz/bin/hmmsearch
+  cpu_per_job: 4
+  jobs: 60
+  domtblout_dir: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits/additional_hmms/domtblout
+  domtblout_suffix: .all_additional_hmms_v4.domtblout
+  cov_threshold: 80               # % of the HMM covered by the alignment
+  ncores: 16
+  out_file: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits/additional_hmms/genome2additionaltraits.tsv
+
+trait_matrix:
+  microtrait_tables_dir: null     # default: microtrait.tables_dir
+  additional_traits_file: null    # default: additional_hmms.out_file
+  taxonomy_files:                 # GTDB-Tk summary file(s) covering all genomes (to be made for the 1,514 genomes)
+    - /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits/gtdbtk/gtdbtk.ar53bac120.summary.tsv
+  amopmo_file: null               # optional curated pmo/amo calls (id + the two trait columns); null keeps microtrait's
+  final_columns_file: ../reference/microtrait_final_columns.txt
+  abundance_file: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/bins/drep_comp50con10_ani98_fastani/coverm/coverm_relative_abundance.tsv
+  abundance_drop_rows: [unmapped]
+  abundance_renormalize: true     # relative abundance within mapped reads
+  out_dir: /global/cfs/cdirs/m4915/ersynthesis/floodplain_sediment/data/genome_traits

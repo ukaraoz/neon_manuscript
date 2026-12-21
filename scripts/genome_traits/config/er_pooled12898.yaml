@@ -1,0 +1,184 @@
+# genome_traits: the 12,898 pooled East River genomes (pooled_bins_comp50cont25_wneoncoassembly), on Perlmutter.
+# Relative paths (keys ending in _file, _files, _dir) are resolved against this file's folder (../../.. = repo root);
+# a clone of this repository on Perlmutter is assumed. Outputs go to results/er_genome_traits/.
+#
+# What is reused and what is recomputed (2026-12-21; the earlier annotation is archived under */archive/microtrait_2026-12-21/):
+#   step 0  GTDB-Tk         RECOMPUTE: the old taxonomy is GTDB r207 (GTDB-Tk 2.1.1, data/gtdbtk.ar53bac120.summary.tsv);
+#                           the trait rules (ANME taxa, group 4 hydrogenase lineage rule) are written for r232
+#   step 1  microtrait      REUSE: microtrait 1.0.0 (R env), run 2026-05 on all 12,898 genomes; per-genome .rds and
+#                           .prodigal.faa stay on Perlmutter (microtrait.per_genome_dir below); the five genome-set tables
+#                           were copied from data/archive/microtrait_2026-12-21/ to results/er_genome_traits/microtrait/.
+#                           Do not rerun step 1.
+#   step 2  additional HMMs RECOMPUTE: the old run used v4 (491 models); this workflow uses v6 (v4 + v5 + v6 models)
+#   steps 3-15              RECOMPUTE (new rules, tree placements, guilds)
+#
+#   bash    00_run_gtdbtk.sh          config/er_pooled12898.yaml   (node allocation)
+#   bash    02_run_additional_hmms.sh config/er_pooled12898.yaml   (node allocation)
+#   Rscript 03_hmmhits2traits.R       config/er_pooled12898.yaml
+#   Rscript 03b_coxl_forms.R          config/er_pooled12898.yaml
+#   Rscript 04_build_trait_matrix.R   config/er_pooled12898.yaml   (after the tree steps it uses: 5-11, 14-15)
+
+set_label: East River pooled MAGs
+
+genomes:
+  fasta_dir: /global/cfs/cdirs/m4915/ersynthesis/results/all-binning/pooled_bins_comp50cont25_wneoncoassembly
+  fasta_ext: .fa
+  ids_file: er_pooled12898_ids.txt   # the 12,898 ids of the microtrait tables (= data/pooled_bins_checkm.tsv)
+
+genome_info:                      # completeness and assembled size per genome (steps 12, 13)
+  info_file: ../../../data/pooled_bins_checkm.tsv   # CheckM, all 12,898 (scripts/merge_checkm_pooled.R)
+  id_col: genome
+  completeness_col: completeness
+  size_col: length
+
+gtdbtk:                           # step 0 (00_run_gtdbtk.sh); optional, step 4 uses Table S5's GTDB lineages by default
+  bin_dir: /global/homes/u/ukaraoz/bin/miniconda3/envs/checkm_drep/bin    # GTDB-Tk 2.7.2
+  data_dir: /global/cfs/cdirs/m4915/ref_data/gtdb/db/release232
+  release: r232                   # must match the data's metadata.txt
+  out_dir: ../../../results/er_genome_traits/gtdbtk
+  cpus: 128
+  pplacer_cpus: 32
+  min_af: 0.5
+  full_tree: false
+  tmp_dir: null
+
+microtrait:
+  per_genome_dir: /global/cfs/cdirs/m4915/ersynthesis/results/all-binning/microtrait/pooled_bins_comp50cont25_wneoncoassembly_isolates   # REUSED (2026-05 run): <id>.microtrait.rds, <id>.prodigal.faa
+  tables_dir: ../../../results/er_genome_traits/microtrait   # copied from data/archive/microtrait_2026-12-21/microtrait_pooled_bins_comp50cont25_wneoncoassembly/
+  type: genomic
+  mode: meta                      # prodigal mode
+  optimalT_predict: true
+  growthrate: true
+  save_tempfiles: true            # keeps <id>.prodigal.faa, needed by step 2
+  ncores_extract: 128
+  ncores_combine: 64
+
+additional_hmms:
+  hmm_file: /global/cfs/cdirs/m4915/ref_data/additional_hmms/all_additional_hmms_v6.hmm   # v5 + 13 KOfam Tier 2 (reference/build_additional_hmms_v6.sh; v5 models unchanged)
+  names_file: ../reference/all_additional_hmms_v6_names.txt
+  info_file: ../reference/additional_hmms_info.tsv
+  hmmsearch: /global/homes/u/ukaraoz/bin/hmmsearch
+  cpu_per_job: 2                  # hmmsearch threads per genome (HMMER 3.2 gains little beyond 2)
+  jobs: 128                       # genomes in parallel per node (128 cores)
+  domtblout_dir: ../../../results/er_genome_traits/additional_hmms/domtblout
+  domtblout_suffix: .all_additional_hmms_v6.domtblout
+  cov_threshold: 80               # % of the HMM covered by the alignment
+  ncores: 16
+  out_file: ../../../results/er_genome_traits/additional_hmms/genome2additionaltraits.tsv
+
+trait_matrix:
+  microtrait_tables_dir: null     # default: microtrait.tables_dir
+  additional_traits_file: null    # default: additional_hmms.out_file
+  taxonomy_files:                 # GTDB r232 lineages from step 0
+    - ../../../results/er_genome_traits/gtdbtk/gtdbtk.ar53bac120.summary.tsv
+  taxonomy_id_col: user_genome    # (old r207 taxonomy: ../../../data/gtdbtk.ar53bac120.summary.tsv, same columns)
+  taxonomy_classification_col: classification
+  amopmo_file: ../../../results/er_genome_traits/bin2amopmo.txt   # curated AMO/PMO calls (step 5); null keeps microtrait's
+  final_columns_file: ../reference/microtrait_final_columns.txt
+  anme_taxa: [Methanoperedenaceae, Methanocomedenaceae, Methanogasteraceae, Methanophagales]   # ANME-2d, 2a/b, 2c, ANME-1 (GTDB): reverse methanogenesis
+  renames_file: ../reference/trait_renames.tsv        # hierarchy relabelling (old_name -> new_name), applied after the rules
+  abundance_file: ../../../data/sample2relabundance.txt   # the 6,216 dRep winners x 904 metagenomes (relative abundance, %)
+  abundance_drop_rows: []
+  abundance_renormalize: false    # kept as in the file
+  out_dir: ../../../results/er_genome_traits
+
+cummo_tree:                       # steps 6-7: pmoA/amoA (CuMMO) reference set and tree placement
+  refs_dir: ../reference/cummo_refs           # refs.tsv, cummo_models.tsv (curated) + the reusable reference set (step 6)
+  work_dir: ../../../results/er_genome_traits/cummo_tree
+  ref_genomes_dir: /global/cfs/cdirs/m4915/ref_data/ncbi_genomes   # shared NCBI genome store (<acc>.fna, .faa), fetch_ncbi_genomes.sh
+  microtrait_hmm_file: /global/homes/u/ukaraoz/bin/miniconda3/envs/R/lib/R/library/microtrait/extdata/hmm/microtrait-hmmdb/microtrait.hmmdb
+  gtdb_taxonomy_dir: /global/cfs/cdirs/m4915/ref_data/gtdb/db/release232/taxonomy
+  gtdb_oversample: 4              # gtdb_taxon rows: genomes listed per kept genome (not all carry a CuMMO)
+  evalue: 1.0e-10                 # full-sequence E-value, CuMMO HMMs (references and queries alike)
+  min_hmm_cov: 0.4                # fraction of the HMM covered (keeps partial genes at contig ends)
+  controls_per_family: 5          # already-called candidates placed alongside the targets, per GTDB family
+  min_alwr: 0.7                   # accumulated likelihood weight needed for a group-level (PMO/AMO/HMO...) call
+  threads: 32
+
+hyd_tree:                         # steps 8-9: [NiFe]-hydrogenase group 1 subgroups (1h etc.) by tree placement
+  refs_dir: ../reference/hyd_refs                 # hyd_refs.tsv (curated) + the reusable reference set (step 8)
+  work_dir: ../../../results/er_genome_traits/hyd_tree
+  query_models: [nife-group-1, nife-group-2ade]   # large subunits placed (HMM names in additional_hmms.hmm_file)
+  nife_models: [nife-group-1, nife-group-2ade, nife-group-2bc, nife-group-3abd, nife-group-3c, nife-group-4a-g, nife-group-4hi]
+  min_hmm_cov: 0.5                # fraction of the HMM covered by a query protein
+  min_alwr: 0.7                   # accumulated likelihood weight needed for a subgroup (or group) call
+  neighbor_window: 5              # genes either side of a large subunit searched for cytochrome b / small subunit
+  kofam_profiles_dir: /global/cfs/cdirs/m4915/ref_data/kegg/kofamscan_052026/profiles
+  kofam_ko_list: /global/cfs/cdirs/m4915/ref_data/kegg/kofamscan_052026/ko_list
+  marker_kos: {cytb: [K03620], ssu: [K06282, K05927]}   # b-type cytochrome (HyaC/HoxZ); [NiFe] small subunits
+  marker_ko_list: [K03620, K06282, K05927]
+  threads: 64
+
+hyd4_tree:                        # steps 8/8b/9 with HYD_SECTION=hyd4_tree: [NiFe] group 4 large subunits vs complex I NuoD,
+                                  # Mbx and other relatives the group 4 HMM also hits (H2 production calls)
+  refs_dir: ../reference/hyd4_refs                # hyd_refs.tsv from make_hyd4_refs.py (Greening 2016 group 4 + UniProt)
+  source_file: ../reference/hyd_refs/nife_lsu_greening2016.tsv   # sequences of the Greening rows
+  work_dir: ../../../results/er_genome_traits/hyd4_tree
+  query_models: [nife-group-4a-g, nife-group-4hi] # proteins placed: best [NiFe] model is group 4
+  nife_models: [nife-group-1, nife-group-2ade, nife-group-2bc, nife-group-3abd, nife-group-3c, nife-group-4a-g, nife-group-4hi]
+  root_groups: [complexI, mbx]    # outgroup: complex I NuoD / FpoD + MbxL (Mbx nests inside complex I)
+  min_hmm_cov: 0.5
+  min_alwr: 0.7
+  neighbor_window: 5
+  marker_ko_list: []              # no neighbourhood markers
+  kofam_profiles_dir: /global/cfs/cdirs/m4915/ref_data/kegg/kofamscan_052026/profiles
+  kofam_ko_list: /global/cfs/cdirs/m4915/ref_data/kegg/kofamscan_052026/ko_list
+  maturation_ko_list: [K04651, K04652, K04653, K04654, K04655, K04656]   # hypA-F -> hyd_maturation.tsv
+  # step 4 group 4 H2 evolution call (hyd4_h2; signed off 2026-12-18): a large subunit placed in h2_subgroups, and
+  #   h2_rule lineage (in use): >= min_maturation HypA-F genes, or fewer when the MAG is < lineage_max_completeness %
+  #     complete and another MAG of the same lineage_rank with a placement in the same subgroup has >= min_maturation
+  #   h2_rule hyp4 (kept for reference): >= min_maturation HypA-F genes, no lineage rescue
+  #   h2_rule tree: placement only (no maturation requirement)
+  h2_subgroups: [4a, 4b, 4c, 4d, 4e]   # 4f left out: lacks the C-terminal [NiFe] motif (all Greening refs and NEON hits)
+  h2_rule: lineage
+  min_maturation: 4
+  lineage_rank: family
+  lineage_max_completeness: 70
+  completeness_file: ../../../data/pooled_bins_checkm.tsv   # CheckM completeness
+  completeness_id_col: genome
+  completeness_col: completeness
+  threads: 32
+
+coxl_forms:                       # step 3b: form I (CO dehydrogenase) vs form II CoxL by active-site motif
+  out_dir: ../../../results/er_genome_traits/coxl_forms
+  models: [K03520, coxL_v2]       # additional-HMM coxL models (query names in the step 2 domtblout)
+  form1_motif: AY.CSFR            # King & Weber 2007
+  form2_motif: AY.GAGR
+
+dsr_tree:                         # steps 10-11: DsrAB type (oxidative = reverse Dsr / reductive) by tree placement
+  refs_dir: ../reference/dsr_refs                 # dsr_refs.tsv (curated) + the reusable reference set (step 10)
+  work_dir: ../../../results/er_genome_traits/dsr_tree
+  ref_genomes_dir: /global/cfs/cdirs/m4915/ref_data/ncbi_genomes   # shared genome store (fetch_ncbi_genomes.sh)
+  gtdb_oversample: 4
+  microtrait_hmm_file: /global/homes/u/ukaraoz/bin/miniconda3/envs/R/lib/R/library/microtrait/extdata/hmm/microtrait-hmmdb/microtrait.hmmdb
+  models: [dsrA, dsrB]            # microtrait HMMs (trusted cutoffs) for DsrA and DsrB; best model per protein
+  min_hmm_cov: 0.5                # fraction of the HMM covered
+  min_alwr: 0.7                   # accumulated likelihood weight needed for a type call
+  neighbor_window: 10             # genes either side searched for Dsr pathway genes
+  marker_mt: [dsrD, dsrE, dsrF, dsrH]               # microtrait HMMs (dsrE/F/H are TusD/C/B-like: weak evidence)
+  marker_kos: {dsrC: [K23077], dsrMKJOP: [K27187, K27188, K27189, K27190, K27191], dsrL: [K27196]}
+  marker_ko_list: [K23077, K27187, K27188, K27189, K27190, K27191, K27196]
+  kofam_profiles_dir: /global/cfs/cdirs/m4915/ref_data/kegg/kofamscan_052026/profiles
+  kofam_ko_list: /global/cfs/cdirs/m4915/ref_data/kegg/kofamscan_052026/ko_list
+  threads: 64
+
+nxr_tree:                         # steps 14-15: NxrA (nitrite oxidoreductase) vs NarG and relatives by tree placement
+  refs_dir: ../reference/nxr_refs                 # nxr_refs.tsv (curated UniProt proteins) + reference set (step 14)
+  work_dir: ../../../results/er_genome_traits/nxr_tree
+  models: [nitrite_oxidoreductase_nxrA, K00370]   # step 2 models (METABOLIC nxrA, KOfam narG); trusted cutoffs
+  min_hmm_cov: 0.5                # fraction of the HMM covered
+  min_alwr: 0.7                   # accumulated likelihood weight needed for a group call
+  group_min_alwr: {nxr_periplasmic: 0.5}   # Nitrospira-type NXR: 0.5 admits Nitrospirales NS-4 (user decision 2026-12-18)
+  threads: 16
+
+variance_curve:                   # step 12: inter-genome trait variance vs number of guilds (final trait matrix)
+  out_dir: ../../../results/er_genome_traits/variance_curve
+  completeness_thresholds: [50, 70, 90, 95]   # CheckM completeness (genome_info); distance recomputed per subset
+  cores: null                     # default: 80% of the node's cores
+
+guild_profiles:                   # step 13: guilds at a % of trait variance explained, and their trait profiles
+  out_dir: ../../../results/er_genome_traits/guild_profiles   # outputs in <out_dir>/var<V>_compl<C>/
+  variance_explained: 70          # fewest guilds explaining >= this % of inter-genome trait variance (--variance)
+  completeness: 50                # MAGs with CheckM completeness >= this % (--completeness)
+  min_guild_size: 50              # guilds with >= this many genomes are tested and plotted (--min-guild-size)
+  trait_sd_threshold: 0.01        # traits whose profile sd across guilds exceeds this are plotted (--trait-sd)

@@ -1,0 +1,21 @@
+subgroup	n_refs	clade_tips	clean	intruders
+1a	14	14	TRUE	
+1b	16	86	FALSE	1f:22 1d:20 1c:16 1e:12
+1c	16	16	TRUE	
+1d	20	32	FALSE	1e:12
+1e	12	12	TRUE	
+1f	22	54	FALSE	1d:20 1e:12
+1g	8	38	FALSE	1h:30
+1h	30	30	TRUE	
+1i	8	8	TRUE	
+1j	5	5	TRUE	
+1k	8	8	TRUE	
+2a	10	10	TRUE	
+2b	4	4	TRUE	
+2c	3	3	TRUE	
+2d	4	4	TRUE	
+2e	2	2	TRUE	
+3b	3	3	TRUE	
+3d	3	3	TRUE	
+4a	3	3	TRUE	
+4e	3	3	TRUE	

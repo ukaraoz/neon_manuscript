@@ -1,0 +1,229 @@
+Resource Acquisition:Substrate uptake:aromatic acid transport
+Resource Acquisition:Substrate uptake:biopolymer transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:amino sugar transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:carbohydrate acid transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:carbohydrate derivative transport:glycoside transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:carbohydrate phosphate transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:monosaccharide transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:oligosaccharide transport:other oligosaccharide transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:oligosaccharide transport:disaccharide transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:oligosaccharide transport:tetrasaccharide transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:oligosaccharide transport:trisaccharide transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:polysaccharide transport
+Resource Acquisition:Substrate uptake:carbohydrate transport:sugar alcohol transport
+Resource Acquisition:Substrate uptake:carboxylate transport:dicarboxylate transport
+Resource Acquisition:Substrate uptake:carboxylate transport:monocarboxylate transport
+Resource Acquisition:Substrate uptake:carboxylate transport:tricarboxylate transport
+Resource Acquisition:Substrate uptake:free amino acids transport
+Resource Acquisition:Substrate uptake:ion transport:inorganic ion transport
+Resource Acquisition:Substrate uptake:ion transport:metal ion transport
+Resource Acquisition:Substrate uptake:lipid transport:other lipid transport
+Resource Acquisition:Substrate uptake:lipid transport:cell membrane lipid transport
+Resource Acquisition:Substrate uptake:lipid transport:lipid precursor transport
+Resource Acquisition:Substrate uptake:N compound transport:amide transport
+Resource Acquisition:Substrate uptake:N compound transport:ammonium transport
+Resource Acquisition:Substrate uptake:N compound transport:nitrate transport
+Resource Acquisition:Substrate uptake:N compound transport:nitrite transport
+Resource Acquisition:Substrate uptake:N compound transport:nitrogen transport
+Resource Acquisition:Substrate uptake:N compound transport:urea transport
+Resource Acquisition:Substrate uptake:nucleic acid component transport:nucleobase transport
+Resource Acquisition:Substrate uptake:nucleic acid component transport:nucleoside transport
+Resource Acquisition:Substrate uptake:nucleic acid component transport:nucleotide transport
+Resource Acquisition:Substrate uptake:nucleic acid component transport:ribonucleoside transport
+Resource Acquisition:Substrate uptake:organophosphorus compound transport
+Resource Acquisition:Substrate uptake:osmolyte transport
+Resource Acquisition:Substrate uptake:other transport
+Resource Acquisition:Substrate uptake:peptide transport
+Resource Acquisition:Substrate uptake:S compound transport
+Resource Acquisition:Substrate uptake:secondary metabolite transport:siderophore-based transport
+Resource Acquisition:Substrate uptake:vitamin transport:vitamin B transport
+Resource Acquisition:Substrate uptake:vitamin transport:vitamin C transport
+Resource Acquisition:Substrate degradation:complex carbohydrate depolymerization:cellulose breakdown
+Resource Acquisition:Substrate degradation:complex carbohydrate depolymerization:chitin breakdown
+Resource Acquisition:Substrate degradation:complex carbohydrate depolymerization:heteromannan breakdown
+Resource Acquisition:Substrate degradation:complex carbohydrate depolymerization:mixed linkage glucan breakdown
+Resource Acquisition:Substrate degradation:complex carbohydrate depolymerization:xylan and heteroxylan breakdown
+Resource Acquisition:Substrate degradation:complex carbohydrate depolymerization:xyloglucan breakdown
+Resource Acquisition:Substrate degradation:protein depolymerization
+Resource Use:Central carbon metabolism:glycolysis:ED pathway
+Resource Use:Central carbon metabolism:glycolysis:EMP pathway
+Resource Acquisition:Substrate degradation:simple compound degradation:carbohydrate degradation:fructose degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:carbohydrate degradation:fucose degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:carbohydrate degradation:maltose degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:carbohydrate degradation:galactose degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:carbohydrate degradation:mannose degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:carbohydrate degradation:trehalose degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:sugar acid degradation:galacturonate degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:sugar acid degradation:glucuronate degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:alcohol degradation:glycerol degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:phenol degradation:resorcinol degradation
+Resource Acquisition:Substrate assimilation:N compounds:organic N mineralization:nitrile hydration to amides (nitrile hydratase)
+Resource Acquisition:Substrate assimilation:N compounds:organic N mineralization:cyanate hydrolysis (cyanase)
+Resource Acquisition:Substrate assimilation:N compounds:organic N mineralization:nitrile hydrolysis to ammonia (nitrilase)
+Resource Acquisition:Substrate assimilation:N compounds:organic N mineralization:urea hydrolysis (urease)
+Resource Acquisition:Substrate assimilation:N compounds:organic N mineralization:formamide hydrolysis (formamidase)
+Resource Acquisition:Substrate assimilation:N compounds:organic N mineralization:methylamine oxidation (methylamine dehydrogenase)
+Resource Acquisition:Substrate degradation:hydrocarbon oxidation:propane (propane monooxygenase)
+Resource Acquisition:Substrate degradation:hydrocarbon oxidation:toluene (toluene monooxygenase)
+Resource Acquisition:Substrate degradation:hydrocarbon oxidation:phenol/toluene (2-monooxygenase)
+Resource Acquisition:Substrate degradation:hydrocarbon oxidation:alkene (alkene monooxygenase)
+Resource Acquisition:Substrate degradation:hydrocarbon oxidation:butane (soluble butane monooxygenase)
+Resource Acquisition:Substrate degradation:halogenated compound degradation
+Resource Use:Chemotrophy:anaerobic respiration:Cl:perchlorate
+Resource Use:Chemotrophy:anaerobic respiration:Cl:chlorite dismutation (Cld)
+Stress Tolerance:Specific:metalloid stress:arsenate reduction for detoxification (ArsC)
+Resource Acquisition:Substrate transformation:metals:Mn(II) oxidation
+Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:Calvin Cycle
+Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:3-hydroxypropionate/4-hydroxybutyrate pathway
+Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:reductive acetyl-CoA pathway
+Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:reductive citric acid pathway
+Resource Acquisition:Substrate assimilation:C1 compounds:CO2 fixation:carboxysome
+Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:aerobic methane oxidation (pMMO)
+Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:anaerobic methane oxidation (reverse methanogenesis)
+Resource Acquisition:Substrate assimilation:C1 compounds:methanotrophy:atmospheric methane oxidation (USCalpha/USCgamma pMMO)
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:methanol oxidation:calcium-dependent (MxaF)
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:methanol oxidation:lanthanide-dependent (XoxF)
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde oxidation:direct (FdhA)
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde oxidation:glutathione-dependent
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde oxidation:H4MPT-linked (Fae)
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde oxidation:mycothiol-dependent
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formate oxidation
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:H4F pathway
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde assimilation:serine cycle
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde assimilation:RuMP pathway
+Resource Acquisition:Substrate assimilation:C1 compounds:methylotrophy:formaldehyde oxidation:H4MPT pathway
+Resource Acquisition:Substrate assimilation:N compounds:assimilatory nitrate reduction
+Resource Acquisition:Substrate assimilation:N compounds:nitrogen fixation
+Resource Acquisition:Substrate assimilation:N compounds:ammonia assimilation to aspartate
+Resource Acquisition:Substrate assimilation:N compounds:ammonia assimilation to glutamate
+Resource Acquisition:Substrate assimilation:N compounds:ammonia assimilation to glutamine
+Resource Acquisition:Substrate assimilation:S compounds:assimilatory sulfate reduction
+Resource Acquisition:Substrate assimilation:P compounds:phytase
+Resource Acquisition:Substrate assimilation:P compounds:phosphatase
+Resource Acquisition:Substrate assimilation:P compounds:phosphonate degradation (C-P bond cleavage)
+Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation:pyruvate to acetone
+Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation:pyruvate to lactate and ethanol
+Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation:pyruvate to alcohols
+Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation:pyruvate to SCFAs
+Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation:pyruvate to butylene glycol
+Resource Use:Chemotrophy:chemoorganoheterotrophy:fermentation:H2 production
+Resource Use:Chemotrophy:chemoorganoheterotrophy:energy-converting H2 evolution
+Resource Use:Chemotrophy:chemoorganoheterotrophy:redox balancing:bidirectional H2 cycling
+Resource Use:Central carbon metabolism:oxidative pentose phosphate pathway
+Resource Use:Central carbon metabolism:nonoxidative pentose phosphate pathway
+Resource Use:Central carbon metabolism:glyoxylate cycle
+Resource Use:Central carbon metabolism:TCA cycle
+Resource Use:Chemotrophy:electron transport chain:complex I
+Resource Use:Chemotrophy:electron transport chain:complex II
+Resource Use:Chemotrophy:electron transport chain:complex III
+Resource Use:Chemotrophy:aerobic respiration:terminal oxidase (complex IV)
+Resource Use:Chemotrophy:anaerobic respiration:N:DNRA
+Resource Use:Chemotrophy:anaerobic respiration:N:denitrification:nitrate to nitrite
+Resource Use:Chemotrophy:anaerobic respiration:N:denitrification:nitrite to nitric oxide
+Resource Use:Chemotrophy:anaerobic respiration:N:denitrification:nitric oxide to nitrous oxide
+Resource Use:Chemotrophy:anaerobic respiration:N:denitrification:nitrous oxide to nitrogen
+Resource Use:Chemotrophy:anaerobic respiration:N:denitrification:N2O reduction without N2O production (nosZ, no nor)
+Resource Use:Chemotrophy:anaerobic respiration:N:denitrification:N2O production without N2O reduction (nor, no nosZ)
+Resource Use:Chemotrophy:anaerobic respiration:S:sulfur
+Resource Use:Chemotrophy:anaerobic respiration:S:sulfate
+Resource Use:Chemotrophy:anaerobic respiration:S:sulfite
+Resource Use:Chemotrophy:anaerobic respiration:S:DMSO
+Resource Use:Chemotrophy:anaerobic respiration:S:thiosulfate
+Resource Use:Chemotrophy:anaerobic respiration:S:tetrathionate
+Resource Use:Chemotrophy:anaerobic respiration:Fe:ferric iron
+Resource Use:Chemotrophy:anaerobic respiration:As:arsenate
+Resource Use:Chemotrophy:anaerobic respiration:Se:selenate
+Resource Use:Chemotrophy:methanogenesis:hydrogenotrophic (H2/CO2)
+Resource Use:Chemotrophy:methanogenesis:acetoclastic
+Resource Use:Chemotrophy:methanogenesis:methylotrophic:methanethiol
+Resource Use:Chemotrophy:methanogenesis:methylotrophic:methanol
+Resource Use:Chemotrophy:methanogenesis:methylotrophic:monomethylamine
+Resource Use:Chemotrophy:methanogenesis:methylotrophic:dimethylamine
+Resource Use:Chemotrophy:methanogenesis:methylotrophic:trimethylamine
+Resource Use:Chemotrophy:chemolithotrophy:chemolithoautotrophy
+Resource Use:Chemotrophy:chemolithotrophy:chemolithoheterotrophy
+Resource Use:Chemotrophy:chemolithotrophy:N:ammonia oxidation (aerobic)
+Resource Use:Chemotrophy:chemolithotrophy:N:nitrite oxidation
+Resource Use:Chemotrophy:chemolithotrophy:S:sulfide oxidation
+Resource Use:Chemotrophy:chemolithotrophy:S:sulfur oxidation
+Resource Use:Chemotrophy:chemolithotrophy:S:sulfite oxidation
+Resource Use:Chemotrophy:chemolithotrophy:S:thiosulfate oxidation (Sox)
+Resource Use:Chemotrophy:chemolithotrophy:S:thiosulfate oxidation to tetrathionate (TsdA)
+Resource Use:Chemotrophy:chemolithotrophy:Fe:iron oxidation
+Resource Use:Chemotrophy:chemolithotrophy:As:arsenite oxidation
+Resource Use:Chemotrophy:chemolithotrophy:H2:atmospheric, high affinity
+Resource Use:Chemotrophy:chemolithotrophy:H2:aerobic, low affinity
+Resource Use:Chemotrophy:chemolithotrophy:H2:anaerobic respiratory
+Resource Use:Chemotrophy:chemolithotrophy:CO:aerobic (form I CoxL)
+Resource Use:Chemotrophy:chemolithotrophy:CO:anaerobic (Ni-CODH)
+Resource Use:Phototrophy:photosystem:oxygenic:oxygenic photosystem I
+Resource Use:Phototrophy:photosystem:oxygenic:oxygenic photosystem II
+Resource Use:Phototrophy:photosystem:anoxygenic:anoxygenic photosystem II
+Resource Use:Amino acid metabolism:aminotransferases:4-aminobutyrate aminotransferase and related aminotransferases
+Resource Use:Amino acid metabolism:aminotransferases:Ornithine/acetylornithine aminotransferase
+Resource Use:Amino acid metabolism:aminotransferases:Branched chain amino acid aminotransferase
+Resource Use:Amino acid metabolism:aminotransferases:Aspartate/tyrosine/aromatic aminotransferase
+Resource Use:Amino acid metabolism:aminotransferases:class I and II aminotransferase
+Resource Use:Amino acid metabolism:aminotransferases:Histidinol phosphate/aromatic aminotransferase
+Resource Use:Amino acid metabolism:aminotransferases:Serine-pyruvate/archaeal aspartate aminotransferase
+Resource Use:Amino acid metabolism:aminotransferases:Phosphoserine aminotransferase
+Resource Use:Storage compound degradation:TAG
+Resource Use:Storage compound degradation:PHA/PHB
+Resource Use:Storage compound degradation:trehalose
+Resource Use:Storage compound degradation:glycogen
+Resource Use:Storage compound degradation:polyphosphate
+Resource Use:Storage compound degradation:cyanophycin
+Resource Use:Salvage pathways:Purine salvage
+Resource Use:Salvage pathways:Pyrimidine salvage
+Resource Use:Salvage pathways:Methionine salvage
+Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:Lon protease
+Resource Acquisition:Substrate degradation:lipid degradation:lipases
+Resource Acquisition:Substrate degradation:lipid degradation:esterases
+Resource Acquisition:Substrate degradation:simple compound degradation:fatty acid degradation
+Resource Acquisition:Substrate degradation:simple compound degradation:aromatic compound degradation
+Stress Tolerance:General:scavenging of reactive oxygen species:ROS scavenging enzymes
+Stress Tolerance:General:biofilm formation:EPS biosynthesis/export
+Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:heat shock proteins
+Stress Tolerance:General:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases
+Stress Tolerance:General:Storage compound biosynthesis:TAG
+Stress Tolerance:General:Storage compound biosynthesis:PHA/PHB
+Stress Tolerance:General:Storage compound biosynthesis:trehalose
+Stress Tolerance:General:Storage compound biosynthesis:glycogen
+Stress Tolerance:General:Storage compound biosynthesis:polyphosphate
+Stress Tolerance:General:Storage compound biosynthesis:cyanophycin
+Stress Tolerance:Specific:temperature:high:protection, repair, degradation of denatured/misfolded proteins:heat shock proteins
+Stress Tolerance:Specific:temperature:high:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases
+Stress Tolerance:Specific:temperature:high:heat-induced transcriptional regulation:heat induced transcription factor
+Stress Tolerance:Specific:temperature:low:membrane stabilization:fatty acid desaturase
+Stress Tolerance:Specific:temperature:low:destabilization of secondary structures in mRNAs:mRNA chaperone
+Stress Tolerance:Specific:temperature:low:destabilization of secondary structures in mRNAs:mRNA stabilization
+Stress Tolerance:Specific:temperature:low:destabilization of secondary structures in mRNAs:RNA degradation
+Stress Tolerance:Specific:temperature:low:cold-sensing machinery:cold sensing two-component system
+Stress Tolerance:Specific:desiccation/osmotic/salt stress:accumulation of compatible solutes:transport of compatible solutes
+Stress Tolerance:Specific:desiccation/osmotic/salt stress:accumulation of compatible solutes:synthesis of compatible solutes
+Stress Tolerance:Specific:desiccation/osmotic/salt stress:enhancement of microenvironment:EPS biosynthesis/export
+Stress Tolerance:Specific:desiccation/osmotic/salt stress:osmotic sensing:two-component systems, osmotic sensors salt/potassium sensors
+Stress Tolerance:Specific:pH stress:protection, repair, degradation of denatured/misfolded proteins:periplasmic acid resistance protein
+Stress Tolerance:Specific:pH stress:protection, repair, degradation of denatured/misfolded proteins:ATP-dependent proteases
+Stress Tolerance:Specific:pH stress:membrane stabilization:cyclopropane fatty acid (CFA) synthase
+Stress Tolerance:Specific:pH stress:redox sensing:redox sensing two component systems
+Stress Tolerance:Specific:pH stress:redox sensing:redox sensitive transcription factor
+Stress Tolerance:Specific:pH stress:consumption of excessive cytoplasmic protons:urease system
+Stress Tolerance:Specific:pH stress:consumption of excessive cytoplasmic protons:decarboxylase and antiporter systems
+Stress Tolerance:Specific:oxidative stress:scavenging of reactive oxygen species:ROS scavenging enzymes
+Stress Tolerance:Specific:oxidative stress:redox sensing:redox sensing two component systems
+Stress Tolerance:Specific:oxygen limitation:redox sensing:redox sensing two component systems
+Stress Tolerance:Specific:oxygen limitation:oxygen sensing:oxygen sensing two component systems
+Stress Tolerance:Specific:envelope stress:misfolded protein/secretion stress sensing:misfolded proteins/secretion stress two component systems
+Stress Tolerance:Specific:envelope stress:phage resistance:phage-shock system
+Trace gas cycling:H2:consumption
+Trace gas cycling:H2:production
+Trace gas cycling:CO:consumption
+Trace gas cycling:CO:production (heme degradation)
+Trace gas cycling:CH4:consumption
+Trace gas cycling:CH4:production
+Trace gas cycling:CH4:production (methylphosphonate degradation)
+Trace gas cycling:N2O:consumption
+Trace gas cycling:N2O:production
+Trace gas cycling:atmospheric trace-gas scavenging
+Trace gas cycling:trace-gas oxidation with CO2 fixation

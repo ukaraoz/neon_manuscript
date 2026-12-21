@@ -1,0 +1,201 @@
+ref_id	source	accession	subgroup	group	role	organism	phylum	order	length	note	status	curation_reason
+nife1a_WP_011289709	greening2016_tableS1	WP_011289709.1	1a	1	group1	Dechloromonas aromatica	Betaproteobacteria	Rhodocyclales	598	Greening et al. 2016 ISME J Table S1, Group 1a	drop	leave-one-out (2026-12-03): labelled 1a (Dechloromonas aromatica) but placed in 1d with aLWR 1.00; sits inside the 1d reference clade
+nife1a_WP_015407385	greening2016_tableS1	WP_015407385.1	1a	1	group1	Dehalococcoides mccartyi	Chloroflexi	Dehalogenimonas	526	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_013217520	greening2016_tableS1	WP_013217520.1	1a	1	group1	Dehalogenimonas lykanthroporepellens	Chloroflexi	Dehalogenimonas	523	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_013218717	greening2016_tableS1	WP_013218717.1	1a	1	group1	Dehalogenimonas lykanthroporepellens	Chloroflexi	Dehalogenimonas	536	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_013011808	greening2016_tableS1	WP_013011808.1	1a	1	group1	Denitrovibrio acetiphilus	Deferribacteres	Deferribacterales	479	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_013885747	greening2016_tableS1	WP_013885747.1	1a	1	group1	Flexistipes sinusarabici	Deferribacteres	Deferribacterales	478	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_020589054	greening2016_tableS1	WP_020589054.1	1a	1	group1	Desulfobacter curvatus	Deltaproteobacteria	Desulfobacterales	480	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_004071552	greening2016_tableS1	WP_004071552.1	1a	1	group1	Desulfobacter postgatei	Deltaproteobacteria	Desulfobacterales	482	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_009380431	greening2016_tableS1	WP_009380431.1	1a	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	474	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_009368189	greening2016_tableS1	WP_009368189.1	1a	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	479	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_010939204	greening2016_tableS1	WP_010939204.1	1a	1	group1	Desulfovibrio vulgaris	Deltaproteobacteria	Desulfovibrionales	510	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_025324287	greening2016_tableS1	WP_025324287.1	1a	1	group1	Deferrisoma camini	Deltaproteobacteria	Unclassified	491	Greening et al. 2016 ISME J Table S1, Group 1a	drop	leave-one-out (2026-12-03): labelled 1a (Deferrisoma camini), no subgroup placement (aLWR 0 at subgroup level)
+nife1a_WP_026688533	greening2016_tableS1	WP_026688533.1	1a	1	group1	Bacillus aurantiacus	Firmicutes	Bacillales	469	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_010244488	greening2016_tableS1	WP_010244488.1	1a	1	group1	Acetivibrio cellulolyticus	Firmicutes	Clostridiales	470	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_021169773	greening2016_tableS1	WP_021169773.1	1a	1	group1	Sporomusa ovata	Firmicutes	Selenomonadales	458	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1a_WP_015739219	greening2016_tableS1	WP_015739219.1	1a	1	group1	Ammonifex degensii	Firmicutes	Thermoanaerobacterales	458	Greening et al. 2016 ISME J Table S1, Group 1a	keep	
+nife1b_WP_012675774	greening2016_tableS1	WP_012675774.1	1b	1	group1	Persephonella marina	Aquificae	Aquificales	586	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_029520216	greening2016_tableS1	WP_029520216.1	1b	1	group1	Persephonella sp. IF05-L8	Aquificae	Aquificales	587	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_029523035	greening2016_tableS1	WP_029523035.1	1b	1	group1	Persephonella sp. KM09-Lau-8	Aquificae	Aquificales	587	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_027390843	greening2016_tableS1	WP_027390843.1	1b	1	group1	Chrysiogenes arsenatis	Chrysiogenetes	Chrysiogenales	568	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_013505701	greening2016_tableS1	WP_013505701.1	1b	1	group1	Desulfurispirillum indicum	Chrysiogenetes	Chrysiogenales	570	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_028324338	greening2016_tableS1	WP_028324338.1	1b	1	group1	Desulfatirhabdium butyrativorans	Deltaproteobacteria	Desulfobacterales	546	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_009380705	greening2016_tableS1	WP_009380705.1	1b	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	557	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_021760964	greening2016_tableS1	WP_021760964.1	1b	1	group1	Desulfovibrio gigas	Deltaproteobacteria	Desulfovibrionales	551	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_010939208	greening2016_tableS1	WP_010939208.1	1b	1	group1	Desulfovibrio vulgaris	Deltaproteobacteria	Desulfovibrionales	566	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_014468932	greening2016_tableS1	WP_014468932.1	1b	1	group1	Arcobacter butzleri	Epsilonproteobacteria	Campylobacterales	576	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_011139497	greening2016_tableS1	WP_011139497.1	1b	1	group1	Wolinella succinogenes	Epsilonproteobacteria	Campylobacterales	576	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_013163129	greening2016_tableS1	WP_013163129.1	1b	1	group1	Desulfurivibrio alkaliphilus	Epsilonproteobacteria	Desulfobacterales	566	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_014353799	greening2016_tableS1	WP_014353799.1	1b	1	group1	Sulfobacillus acidophilus	Firmicutes	Clostridiales	564	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_020374232	greening2016_tableS1	WP_020374232.1	1b	1	group1	Sulfobacillus thermosulfidooxidans	Firmicutes	Clostridiales	564	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_013344606	greening2016_tableS1	WP_013344606.1	1b	1	group1	Ferrimonas balearica	Gammaproteobacteria	Alteromonadales	567	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1b_WP_011371454	greening2016_tableS1	WP_011371454.1	1b	1	group1	Thiomicrospira crunogena	Gammaproteobacteria	Thiotrichales	568	Greening et al. 2016 ISME J Table S1, Group 1b	keep	
+nife1c_WP_011688559	greening2016_tableS1	WP_011688559.1	1c	1	group1	Solibacter usitatus	Acidobacteria	Solibacterales	566	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_011525039	greening2016_tableS1	WP_011525039.1	1c	1	group1	Koribacter versatilis	Acidobacteria	Unclassified	563	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_011714122	greening2016_tableS1	WP_011714122.1	1c	1	group1	Magnetococcus marinus	Alphaproteobacteria	Magnetococcales	567	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_014198378	greening2016_tableS1	WP_014198378.1	1c	1	group1	Azospirillum brasilense	Alphaproteobacteria	Rhodospirillales	545	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_022846122	greening2016_tableS1	WP_022846122.1	1c	1	group1	Desulfurobacterium sp. TC5-1	Aquificae	Desulfurobacteriales	574	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_013638066	greening2016_tableS1	WP_013638066.1	1c	1	group1	Desulfurobacterium thermolithotrophum	Aquificae	Desulfurobacteriales	575	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_011466351	greening2016_tableS1	WP_011466351.1	1c	1	group1	Rhodoferax ferrireducens	Betaproteobacteria	Burkholderiales	568	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_009206448	greening2016_tableS1	WP_009206448.1	1c	1	group1	Sulfuricella denitrificans	Betaproteobacteria	Hydrogenophilales	567	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_013010514	greening2016_tableS1	WP_013010514.1	1c	1	group1	Denitrovibrio acetiphilus	Deferribacteres	Deferribacterales	560	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_013886108	greening2016_tableS1	WP_013886108.1	1c	1	group1	Flexistipes sinusarabici	Deferribacteres	Deferribacterales	560	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_028581743	greening2016_tableS1	WP_028581743.1	1c	1	group1	Desulfobulbus japonicus	Deltaproteobacteria	Desulfobacterales	566	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_010941450	greening2016_tableS1	WP_010941450.1	1c	1	group1	Geobacter sulfurreducens	Deltaproteobacteria	Desulfobacterales	560	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_027371077	greening2016_tableS1	WP_027371077.1	1c	1	group1	Desulfovermiculus halophilus	Deltaproteobacteria	Desulfovibrionales	566	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_010674404	greening2016_tableS1	WP_010674404.1	1c	1	group1	Aeromonas caviae	Gammaproteobacteria	Aeromonadales	567	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_021568771	greening2016_tableS1	WP_021568771.1	1c	1	group1	Escherichia coli	Gammaproteobacteria	Enterobacteriales	567	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1c_WP_022854121	greening2016_tableS1	WP_022854121.1	1c	1	group1	Thermodesulfatator atlanticus	Thermodesulfobacteria	Thermodesulfobacteriales	566	Greening et al. 2016 ISME J Table S1, Group 1c	keep	
+nife1d_WP_023457248	greening2016_tableS1	WP_023457248.1	1d	1	group1	Asticcacaulis sp. AC466	Alphaproteobacteria	Caulobacterales	604	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_018391449	greening2016_tableS1	WP_018391449.1	1d	1	group1	Ancylobacter sp. FA202	Alphaproteobacteria	Rhizobiales	605	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_015668917	greening2016_tableS1	WP_015668917.1	1d	1	group1	Bradyrhizobium oligotrophicum	Alphaproteobacteria	Rhizobiales	596	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_009505608	greening2016_tableS1	WP_009505608.1	1d	1	group1	Citreicella sp. 357	Alphaproteobacteria	Rhodobacterales	597	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_010880393	greening2016_tableS1	WP_010880393.1	1d	1	group1	Aquifex aeolicus	Aquificae	Aquificales	633	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_008286892	greening2016_tableS1	WP_008286892.1	1d	1	group1	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	633	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_008862337	greening2016_tableS1	WP_008862337.1	1d	1	group1	Barnesiella intestinihominis	Bacteroidetes	Bacteroidales	572	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_012025884	greening2016_tableS1	WP_012025884.1	1d	1	group1	Flavobacterium johnsoniae	Bacteroidetes	Flavobacteriales	578	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_026436975	greening2016_tableS1	WP_026436975.1	1d	1	group1	Acidovorax sp. JHL-9	Betaproteobacteria	Burkholderiales	619	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_011153927	greening2016_tableS1	WP_011153927.1	1d	1	group1	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	618	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_011767509	greening2016_tableS1	WP_011767509.1	1d	1	group1	Azoarcus sp. BH72	Betaproteobacteria	Rhodocyclales	598	Greening et al. 2016 ISME J Table S1, Group 1d	drop	leave-one-out (2026-12-03): labelled 1d (Azoarcus sp. BH72), placed towards 1a (aLWR 0.18), not 1d
+nife1d_WP_006930451	greening2016_tableS1	WP_006930451.1	1d	1	group1	Caldithrix abyssi	Caldithrix	Caldithrixales	571	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_012502532	greening2016_tableS1	WP_012502532.1	1d	1	group1	Chlorobaculum parvum	Chlorobi	Chlorobiales	572	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_006366944	greening2016_tableS1	WP_006366944.1	1d	1	group1	Chlorobium ferrooxidans	Chlorobi	Chlorobiales	572	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_009378513	greening2016_tableS1	WP_009378513.1	1d	1	group1	Bilophila sp. 4_1_30	Deltaproteobacteria	Desulfovibrionales	598	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_005026843	greening2016_tableS1	WP_005026843.1	1d	1	group1	Bilophila wadsworthia	Deltaproteobacteria	Desulfovibrionales	598	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_027414715	greening2016_tableS1	WP_027414715.1	1d	1	group1	Aneurinibacillus terranovensis	Firmicutes	Bacillales	571	Greening et al. 2016 ISME J Table S1, Group 1d	drop	leave-one-out (2026-12-03): labelled 1d (Aneurinibacillus terranovensis), placed towards 1e (aLWR 0.37), not 1d
+nife1d_WP_025206080	greening2016_tableS1	WP_025206080.1	1d	1	group1	Dehalobacter restrictus	Firmicutes	Clostridiales	568	Greening et al. 2016 ISME J Table S1, Group 1d	drop	leave-one-out (2026-12-03): labelled 1d (Dehalobacter restrictus), no subgroup placement (aLWR 0)
+nife1d_WP_020745479	greening2016_tableS1	WP_020745479.1	1d	1	group1	Alteromonas macleodii	Gammaproteobacteria	Alteromonadales	602	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_011629764	greening2016_tableS1	WP_011629764.1	1d	1	group1	Alkalilimnicola ehrlichii	Gammaproteobacteria	Chromatiales	595	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_021522685	greening2016_tableS1	WP_021522685.1	1d	1	group1	Escherichia coli	Gammaproteobacteria	Enterobacteriales	597	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_014450582	greening2016_tableS1	WP_014450582.1	1d	1	group1	Leptospirillum ferrooxidans	Nitrospirae	Nitrospirales	597	Greening et al. 2016 ISME J Table S1, Group 1d	drop	leave-one-out (2026-12-03): labelled 1d (Leptospirillum ferrooxidans), no subgroup placement (aLWR 0)
+nife1d_WP_009059758	greening2016_tableS1	WP_009059758.1	1d	1	group1	Methylacidiphilum fumariolicum	Verrucomicrobia	Methylacidiphilales	599	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1d_WP_012463656	greening2016_tableS1	WP_012463656.1	1d	1	group1	Methylacidiphilum infernorum	Verrucomicrobia	Methylacidiphilales	600	Greening et al. 2016 ISME J Table S1, Group 1d	keep	
+nife1e_WP_008030254	greening2016_tableS1	WP_008030254.1	1e	1	group1	Rhodobacter sp. SW2	Alphaproteobacteria	Rhodobacterales	581	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_010880593	greening2016_tableS1	WP_010880593.1	1e	1	group1	Aquifex aeolicus	Aquificae	Aquificales	564	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_008287448	greening2016_tableS1	WP_008287448.1	1e	1	group1	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	564	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_012962745	greening2016_tableS1	WP_012962745.1	1e	1	group1	Hydrogenobacter thermophilus	Aquificae	Aquificales	565	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_012992451	greening2016_tableS1	WP_012992451.1	1e	1	group1	Thermocrinis albus	Aquificae	Aquificales	559	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_013029748	greening2016_tableS1	WP_013029748.1	1e	1	group1	Sideroxydans lithotrophicus	Betaproteobacteria	Gallionellales	589	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_018077111	greening2016_tableS1	WP_018077111.1	1e	1	group1	Thiobacillus denitrificans	Betaproteobacteria	Hydrogenophilales	588	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_018610610	greening2016_tableS1	WP_018610610.1	1e	1	group1	Uliginosibacterium gangwonense	Betaproteobacteria	Rhodocyclales	604	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_012537694	greening2016_tableS1	WP_012537694.1	1e	1	group1	Acidithiobacillus ferrooxidans	Gammaproteobacteria	Acidithiobacillales	585	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_015066016	greening2016_tableS1	WP_015066016.1	1e	1	group1	Alteromonas macleodii	Gammaproteobacteria	Alteromonadales	625	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_WP_012971230	greening2016_tableS1	WP_012971230.1	1e	1	group1	Allochromatium vinosum	Gammaproteobacteria	Chromatiales	576	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1e_AAC38282	greening2016_tableS1	AAC38282.1	1e	1	group1	Thiocapsa roseopersicina	Gammaproteobacteria	Chromatiales	576	Greening et al. 2016 ISME J Table S1, Group 1e	keep	
+nife1f_WP_015898101	greening2016_tableS1	WP_015898101.1	1f	1	group1	Acidobacterium capsulatum	Acidobacteria	Acidobacteriales	578	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_026441619	greening2016_tableS1	WP_026441619.1	1f	1	group1	Acidobacterium sp. PMMR2	Acidobacteria	Acidobacteriales	571	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_005509950	greening2016_tableS1	WP_005509950.1	1f	1	group1	Corynebacterium amycolatum	Actinobacteria	Actinomycetales	582	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_014310124	greening2016_tableS1	WP_014310124.1	1f	1	group1	Corynebacterium diphtheriae	Actinobacteria	Actinomycetales	581	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_006062526	greening2016_tableS1	WP_006062526.1	1f	1	group1	Corynebacterium durum	Actinobacteria	Actinomycetales	581	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_018502767	greening2016_tableS1	WP_018502767.1	1f	1	group1	Frankia sp. BCU110501	Actinobacteria	Actinomycetales	573	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_018637732	greening2016_tableS1	WP_018637732.1	1f	1	group1	Frankia sp. BMG5.12	Actinobacteria	Actinomycetales	571	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_020460947	greening2016_tableS1	WP_020460947.1	1f	1	group1	Frankia sp. EAN1pec	Actinobacteria	Actinomycetales	573	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_006544185	greening2016_tableS1	WP_006544185.1	1f	1	group1	Frankia sp. EUN1f	Actinobacteria	Actinomycetales	573	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_006562194	greening2016_tableS1	WP_006562194.1	1f	1	group1	Oscillochloris trichoides	Chloroflexi	Chloroflexales	571	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_012121625	greening2016_tableS1	WP_012121625.1	1f	1	group1	Roseiflexus castenholzii	Chloroflexi	Chloroflexales	570	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_011957045	greening2016_tableS1	WP_011957045.1	1f	1	group1	Roseiflexus sp. RS-1	Chloroflexi	Chloroflexales	570	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_013450229	greening2016_tableS1	WP_013450229.1	1f	1	group1	Calditerrivibrio nitroreducens	Deferribacteres	Deferribacterales	570	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_013006836	greening2016_tableS1	WP_013006836.1	1f	1	group1	Deferribacter desulfuricans	Deferribacteres	Deferribacterales	570	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_027713781	greening2016_tableS1	WP_027713781.1	1f	1	group1	Desulfuromonas sp. TF	Deltaproteobacteria	Desulfuromonadales	570	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_010940798	greening2016_tableS1	WP_010940798.1	1f	1	group1	Geobacter sulfurreducens	Deltaproteobacteria	Desulfuromonadales	566	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_025324524	greening2016_tableS1	WP_025324524.1	1f	1	group1	Deferrisoma camini	Deltaproteobacteria	Unclassified	573	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_020489980	greening2016_tableS1	WP_020489980.1	1f	1	group1	Dehalobacter sp. FTH1	Firmicutes	Clostridiales	580	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_028842875	greening2016_tableS1	WP_028842875.1	1f	1	group1	Thermodesulfovibrio islandicus	Nitrospirae	Nitrospirales	556	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_028845527	greening2016_tableS1	WP_028845527.1	1f	1	group1	Thermodesulfovibrio thiophilus	Nitrospirae	Nitrospirales	556	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_012421152	greening2016_tableS1	WP_012421152.1	1f	1	group1	Akkermansia muciniphila	Verrucomicrobia	Verrucomicrobiales	585	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1f_WP_022397361	greening2016_tableS1	WP_022397361.1	1f	1	group1	Akkermansia sp. CAG:344	Verrucomicrobia	Verrucomicrobiales	585	Greening et al. 2016 ISME J Table S1, Group 1f	keep	
+nife1g_WP_012813797	greening2016_tableS1	WP_012813797.1	1g	1	group1	Robiginitalea biformata	Bacteroidetes	Flavobacteriales	624	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_011822511	greening2016_tableS1	WP_011822511.1	1g	1	group1	Hyperthermus butylicus	Crenarchaeota	Desulfurococcales	641	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_012123507	greening2016_tableS1	WP_012123507.1	1g	1	group1	Ignicoccus hospitalis	Crenarchaeota	Desulfurococcales	664	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_014025627	greening2016_tableS1	WP_014025627.1	1g	1	group1	Pyrolobus fumarii	Crenarchaeota	Desulfurococcales	641	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_014512387	greening2016_tableS1	WP_014512387.1	1g	1	group1	Sulfolobus islandicus	Crenarchaeota	Sulfolobales	604	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_011900768	greening2016_tableS1	WP_011900768.1	1g	1	group1	Pyrobaculum arsenaticum	Crenarchaeota	Thermoproteales	638	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_011850254	greening2016_tableS1	WP_011850254.1	1g	1	group1	Pyrobaculum calidifontis	Crenarchaeota	Thermoproteales	638	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1g_WP_011761956	greening2016_tableS1	WP_011761956.1	1g	1	group1	Pyrobaculum islandicum	Crenarchaeota	Thermoproteales	638	Greening et al. 2016 ISME J Table S1, Group 1g	keep	
+nife1h_WP_014267363	greening2016_tableS1	WP_014267363.1	1h	1	group1	Granulicella mallensis	Acidobacteria	Acidobacteriales	600	Greening 2016 'Group 1h/5' (Acidobacteriales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_011688202	greening2016_tableS1	WP_011688202.1	1h	1	group1	Solibacter usitatus	Acidobacteria	Solibacterales	598	Greening 2016 'Group 1h/5' (Solibacterales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_021597135	greening2016_tableS1	WP_021597135.1	1h	1	group1	Actinomadura madurae	Actinobacteria	Actinomycetales	602	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_026402909	greening2016_tableS1	WP_026402909.1	1h	1	group1	Actinomadura rifamycini	Actinobacteria	Actinomycetales	601	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_018330638	greening2016_tableS1	WP_018330638.1	1h	1	group1	Actinomycetospora chiangmaiensis	Actinobacteria	Actinomycetales	600	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_020516695	greening2016_tableS1	WP_020516695.1	1h	1	group1	Actinoplanes globisporus	Actinobacteria	Actinomycetales	586	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_026468830	greening2016_tableS1	WP_026468830.1	1h	1	group1	Amycolatopsis balhimycina	Actinobacteria	Actinomycetales	589	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_007034607	greening2016_tableS1	WP_007034607.1	1h	1	group1	Amycolatopsis decaplanina	Actinobacteria	Actinomycetales	590	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_013225646	greening2016_tableS1	WP_013225646.1	1h	1	group1	Amycolatopsis mediterranei	Actinobacteria	Actinomycetales	598	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_027944444	greening2016_tableS1	WP_027944444.1	1h	1	group1	Amycolatopsis taiwanensis	Actinobacteria	Actinomycetales	598	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_003894103	greening2016_tableS1	WP_003894103.1	1h	1	group1	Mycobacterium smegmatis	Actinobacteria	Actinomycetales	598	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_003935326	greening2016_tableS1	WP_003935326.1	1h	1	group1	Rhodococcus ruber	Actinobacteria	Actinomycetales	594	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_010988762	greening2016_tableS1	WP_010988762.1	1h	1	group1	Streptomyces avermitilis	Actinobacteria	Actinomycetales	594	Greening 2016 'Group 1h/5' (Actinomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_012934014	greening2016_tableS1	WP_012934014.1	1h	1	group1	Conexibacter woesei	Actinobacteria	Solirubrobacterales	593	Greening 2016 'Group 1h/5' (Solirubrobacterales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_028062027	greening2016_tableS1	WP_028062027.1	1h	1	group1	Solirubrobacter soli	Actinobacteria	Solirubrobacterales	595	Greening 2016 'Group 1h/5' (Solirubrobacterales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_028059415	greening2016_tableS1	WP_028059415.1	1h	1	group1	Solirubrobacter sp. URHD0082	Actinobacteria	Solirubrobacterales	589	Greening 2016 'Group 1h/5' (Solirubrobacterales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_016920676	greening2016_tableS1	WP_016920676.1	1h	1	group1	Methylocystis parvus	Alphaproteobacteria	Rhizobiales	600	Greening 2016 'Group 1h/5' (Rhizobiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_029651411	greening2016_tableS1	WP_029651411.1	1h	1	group1	Methylocystis sp. SB2	Alphaproteobacteria	Rhizobiales	606	Greening 2016 'Group 1h/5' (Rhizobiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_014892893	greening2016_tableS1	WP_014892893.1	1h	1	group1	Methylocystis sp. SC2	Alphaproteobacteria	Rhizobiales	606	Greening 2016 'Group 1h/5' (Rhizobiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_003612931	greening2016_tableS1	WP_003612931.1	1h	1	group1	Methylosinus trichosporium	Alphaproteobacteria	Rhizobiales	602	Greening 2016 'Group 1h/5' (Rhizobiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_011153987	greening2016_tableS1	WP_011153987.1	1h	1	group1	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	603	Greening 2016 'Group 1h/5' (Burkholderiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_007904650	greening2016_tableS1	WP_007904650.1	1h	1	group1	Ktedonobacter racemifer	Chloroflexi	Ktedonobacteriales	598	Greening 2016 'Group 1h/5' (Ktedonobacteriales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_008474746	greening2016_tableS1	WP_008474746.1	1h	1	group1	Nitrolancea hollandica	Chloroflexi	Sphaerobacterales	595	Greening 2016 'Group 1h/5' (Sphaerobacterales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_012872944	greening2016_tableS1	WP_012872944.1	1h	1	group1	Sphaerobacter thermophilus	Chloroflexi	Sphaerobacterales	595	Greening 2016 'Group 1h/5' (Sphaerobacterales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_015922819	greening2016_tableS1	WP_015922819.1	1h	1	group1	Thermomicrobium roseum	Chloroflexi	Thermomicrobiales	588	Greening 2016 'Group 1h/5' (Thermomicrobiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_020375837	greening2016_tableS1	WP_020375837.1	1h	1	group1	Sulfobacillus thermosulfidooxidans	Firmicutes	Bacillales	603	Greening 2016 'Group 1h/5' (Bacillales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_010587703	greening2016_tableS1	WP_010587703.1	1h	1	group1	Schlesneria paludicola	Planctomycetes	Planctomycetales	601	Greening 2016 'Group 1h/5' (Planctomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_015247797	greening2016_tableS1	WP_015247797.1	1h	1	group1	Singulisphaera acidiphila	Planctomycetes	Planctomycetales	600	Greening 2016 'Group 1h/5' (Planctomycetales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_009061231	greening2016_tableS1	WP_009061231.1	1h	1	group1	Methylacidiphilum fumariolicum	Verrucomicrobia	Methylacidiphiales	604	Greening 2016 'Group 1h/5' (Methylacidiphiales), HydDB 2016 subgroup 1h	keep	
+nife1h_WP_007412921	greening2016_tableS1	WP_007412921.1	1h	1	group1	Pedosphaera parvula	Verrucomicrobia	Verrucomicrobiales	604	Greening 2016 'Group 1h/5' (Verrucomicrobiales), HydDB 2016 subgroup 1h	keep	
+nife1i_WP_022740096	greening2016_tableS1	WP_022740096.1	1i	1	group1	Adlercreutzia equolifaciens	Actinobacteria	Coriobacteriales	557	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_009141216	greening2016_tableS1	WP_009141216.1	1i	1	group1	Collinsella tanakaei	Actinobacteria	Coriobacteriales	554	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_012803243	greening2016_tableS1	WP_012803243.1	1i	1	group1	Cryptobacterium curtum	Actinobacteria	Coriobacteriales	548	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_022379409	greening2016_tableS1	WP_022379409.1	1i	1	group1	Cryptobacterium sp. CAG:338	Actinobacteria	Coriobacteriales	562	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_009304598	greening2016_tableS1	WP_009304598.1	1i	1	group1	Eggerthella lenta	Actinobacteria	Coriobacteriales	554	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_021900186	greening2016_tableS1	WP_021900186.1	1i	1	group1	Eggerthella sp. CAG:1427	Actinobacteria	Coriobacteriales	562	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_022184401	greening2016_tableS1	WP_022184401.1	1i	1	group1	Eggerthella sp. CAG:209	Actinobacteria	Coriobacteriales	562	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1i_WP_022363273	greening2016_tableS1	WP_022363273.1	1i	1	group1	Eggerthella sp. CAG:298	Actinobacteria	Coriobacteriales	567	Greening 2016 'Group 1a' (Coriobacteriales), HydDB 2016 subgroup 1i	keep	
+nife1j_WP_010878877	greening2016_tableS1	WP_010878877.1	1j	1	group1	Archaeoglobus fulgidus	Euryarchaeota	Archaeoglobales	569	Greening 2016 'Group 1a' (Archaeoglobales), HydDB 2016 subgroup 1j	keep	
+nife1j_WP_012940402	greening2016_tableS1	WP_012940402.1	1j	1	group1	Archaeoglobus profundus	Euryarchaeota	Archaeoglobales	574	Greening 2016 'Group 1a' (Archaeoglobales), HydDB 2016 subgroup 1j	keep	
+nife1j_WP_015591799	greening2016_tableS1	WP_015591799.1	1j	1	group1	Archaeoglobus sulfaticallidus	Euryarchaeota	Archaeoglobales	568	Greening 2016 'Group 1a' (Archaeoglobales), HydDB 2016 subgroup 1j	keep	
+nife1j_WP_013682857	greening2016_tableS1	WP_013682857.1	1j	1	group1	Archaeoglobus veneficus	Euryarchaeota	Archaeoglobales	575	Greening 2016 'Group 1a' (Archaeoglobales), HydDB 2016 subgroup 1j	keep	
+nife1j_WP_012965344	greening2016_tableS1	WP_012965344.1	1j	1	group1	Ferroglobus placidus	Euryarchaeota	Archaeoglobales	568	Greening 2016 'Group 1a' (Archaeoglobales), HydDB 2016 subgroup 1j	keep	
+nife1k_WP_023846630	greening2016_tableS1	WP_023846630.1	1k	1	group1	Methanolobus tindarius	Euryarchaeota	Methanosarcinales	595	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_013898215	greening2016_tableS1	WP_013898215.1	1k	1	group1	Methanosalsum zhilinae	Euryarchaeota	Methanosarcinales	596	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_011021171	greening2016_tableS1	WP_011021171.1	1k	1	group1	Methanosarcina acetivorans	Euryarchaeota	Methanosarcinales	596	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_011021166	greening2016_tableS1	WP_011021166.1	1k	1	group1	Methanosarcina acetivorans	Euryarchaeota	Methanosarcinales	595	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_011306833	greening2016_tableS1	WP_011306833.1	1k	1	group1	Methanosarcina barkeri	Euryarchaeota	Methanosarcinales	591	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_011306827	greening2016_tableS1	WP_011306827.1	1k	1	group1	Methanosarcina barkeri	Euryarchaeota	Methanosarcinales	596	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_011034237	greening2016_tableS1	WP_011034237.1	1k	1	group1	Methanosarcina mazei	Euryarchaeota	Methanosarcinales	596	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife1k_WP_011034101	greening2016_tableS1	WP_011034101.1	1k	1	group1	Methanosarcina mazei	Euryarchaeota	Methanosarcinales	591	Greening 2016 'Group 1a' (Methanosarcinales), HydDB 2016 subgroup 1k	keep	
+nife2a_WP_011603008	greening2016_tableS1	WP_011603008.1	2a	2	outgroup	Frankia alni	Actinobacteria	Actinomycetales	537	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_003893634	greening2016_tableS1	WP_003893634.1	2a	2	outgroup	Mycobacterium smegmatis	Actinobacteria	Actinomycetales	535	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_013896580	greening2016_tableS1	WP_013896580.1	2a	2	outgroup	Mesorhizobium opportunistum	Alphaproteobacteria	Rhizobiales	532	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_012963102	greening2016_tableS1	WP_012963102.1	2a	2	outgroup	Hydrogenobacter thermophilus	Aquificae	Aquificales	544	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_009185102	greening2016_tableS1	WP_009185102.1	2a	2	outgroup	Cecembia lonarensis	Bacteroidetes	Cytophagales	530	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_012615778	greening2016_tableS1	WP_012615778.1	2a	2	outgroup	Chloroflexus aggregans	Chloroflexi	Chloroflexales	545	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_007308441	greening2016_tableS1	WP_007308441.1	2a	2	outgroup	Crocosphaera watsonii	Cyanobacteria	Chroococcales	531	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_014511332	greening2016_tableS1	WP_014511332.1	2a	2	outgroup	Thermus thermophilus	Deinococcus-Thermus	Thermales	542	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_029421095	greening2016_tableS1	WP_029421095.1	2a	2	outgroup	Alicyclobacillus macrosporangiidus	Firmicutes	Bacillales	542	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2a_WP_012536298	greening2016_tableS1	WP_012536298.1	2a	2	outgroup	Acidithiobacillus ferrooxidans	Gammaproteobacteria	Acidithiobacillales	532	Greening et al. 2016 ISME J Table S1, Group 2a	keep	
+nife2b_WP_011714112	greening2016_tableS1	WP_011714112.1	2b	2	outgroup	Magnetococcus marinus	Alphaproteobacteria	Magnetococcales	484	Greening et al. 2016 ISME J Table S1, Group 2b	keep	
+nife2b_WP_026436955	greening2016_tableS1	WP_026436955.1	2b	2	outgroup	Acidovorax sp. JHL-9	Betaproteobacteria	Burkholderiales	485	Greening et al. 2016 ISME J Table S1, Group 2b	keep	
+nife2b_WP_011153946	greening2016_tableS1	WP_011153946.1	2b	2	outgroup	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	485	Greening et al. 2016 ISME J Table S1, Group 2b	keep	
+nife2b_WP_020745474	greening2016_tableS1	WP_020745474.1	2b	2	outgroup	Alteromonas macleodii	Gammaproteobacteria	Alteromonadales	483	Greening et al. 2016 ISME J Table S1, Group 2b	keep	
+nife2c_WP_011383527	greening2016_tableS1	WP_011383527.1	2c	2	outgroup	Magnetospirillum magneticum	Alphaproteobacteria	Rhodospiralles	512	Greening et al. 2016 ISME J Table S1, Group 2c	keep	
+nife2c_WP_022980127	greening2016_tableS1	WP_022980127.1	2c	2	outgroup	Ideonella sp. B508-1	Betaproteobacteria	Burkholderiales	510	Greening et al. 2016 ISME J Table S1, Group 2c	keep	
+nife2c_WP_028315676	greening2016_tableS1	WP_028315676.1	2c	2	outgroup	Desulfatibacillum aliphaticivorans	Deltaproteobacteria	Desulfobacterales	507	Greening et al. 2016 ISME J Table S1, Group 2c	keep	
+nife2d_WP_010880487	greening2016_tableS1	WP_010880487.1	2d	2	outgroup	Aquifex aeolicus	Aquificae	Aquificales	416	Greening et al. 2016 ISME J Table S1, Group 2d	keep	
+nife2d_WP_008286852	greening2016_tableS1	WP_008286852.1	2d	2	outgroup	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	448	Greening et al. 2016 ISME J Table S1, Group 2d	keep	
+nife2d_WP_020848144	greening2016_tableS1	WP_020848144.1	2d	2	outgroup	Arcobacter butzleri	Epsilonproteobacteria	Campylobacterales	449	Greening et al. 2016 ISME J Table S1, Group 2d	keep	
+nife2d_WP_007473987	greening2016_tableS1	WP_007473987.1	2d	2	outgroup	Caminibacter mediatlanticus	Epsilonproteobacteria	Nautiliales	386	Greening et al. 2016 ISME J Table S1, Group 2d	keep	
+nife2e_WP_012020882	greening2016_tableS1	WP_012020882.1	2e	2	outgroup	Metallosphaera sedula	Crenarchaeota	Sulfolobales	513	Greening 2016 'Group 2a' (Sulfolobales), HydDB 2016 subgroup 2e	keep	
+nife2e_WP_009070398	greening2016_tableS1	WP_009070398.1	2e	2	outgroup	Metallosphaera yellowstonensis	Crenarchaeota	Sulfolobales	513	Greening 2016 'Group 2a' (Sulfolobales), HydDB 2016 subgroup 2e	keep	
+nife3b_WP_011719855	greening2016_tableS1	WP_011719855.1	3b	3	outgroup	Acidothermus cellulolyticus	Actinobacteria	Actinomycetales	431	Greening et al. 2016 ISME J Table S1, Group 3b	keep	
+nife3b_WP_011712560	greening2016_tableS1	WP_011712560.1	3b	3	outgroup	Magnetococcus marinus	Alphaproteobacteria	Magnetococcales	432	Greening et al. 2016 ISME J Table S1, Group 3b	keep	
+nife3b_WP_008286766	greening2016_tableS1	WP_008286766.1	3b	3	outgroup	Hydrogenivirga sp. 128-5-R1-1	Aquificae	Aquificales	419	Greening et al. 2016 ISME J Table S1, Group 3b	keep	
+nife3d_WP_011686721	greening2016_tableS1	WP_011686721.1	3d	3	outgroup	Solibacter usitatus	Acidobacteria	Solibacterales	474	Greening et al. 2016 ISME J Table S1, Group 3d	keep	
+nife3d_WP_014208491	greening2016_tableS1	WP_014208491.1	3d	3	outgroup	Mycobacterium rhodesiae	Actinobacteria	Actinomycetales	493	Greening et al. 2016 ISME J Table S1, Group 3d	keep	
+nife3d_WP_011154013	greening2016_tableS1	WP_011154013.1	3d	3	outgroup	Ralstonia eutropha	Betaproteobacteria	Burkholderiales	488	Greening et al. 2016 ISME J Table S1, Group 3d	keep	
+nife4a_WP_022739022	greening2016_tableS1	WP_022739022.1	4a	4	outgroup	Adlercreutzia equolifaciens	Actinobacteria	Coriobacterales	579	Greening et al. 2016 ISME J Table S1, Group 4a	keep	
+nife4a_WP_011474970	greening2016_tableS1	WP_011474970.1	4a	4	outgroup	Rhodopseudomonas palustris	Alphaproteobacteria	Rhizobiales	571	Greening et al. 2016 ISME J Table S1, Group 4a	keep	
+nife4a_WP_028536385	greening2016_tableS1	WP_028536385.1	4a	4	outgroup	Paludibacterium yongneupense	Betaproteobacteria	Neisseriales	571	Greening et al. 2016 ISME J Table S1, Group 4a	keep	
+nife4e_WP_022739883	greening2016_tableS1	WP_022739883.1	4e	4	outgroup	Adlercreutzia equolifaciens	Actinobacteria	Coriobacteriales	362	Greening et al. 2016 ISME J Table S1, Group 4e	keep	
+nife4e_WP_013537236	greening2016_tableS1	WP_013537236.1	4e	4	outgroup	Thermovibrio ammonificans	Aquificae	Desulfobacterales	361	Greening et al. 2016 ISME J Table S1, Group 4e	keep	
+nife4e_WP_010936594	greening2016_tableS1	WP_010936594.1	4e	4	outgroup	Dehalococcoides mccartyi	Chloroflexi	Dehalococcoidales	359	Greening et al. 2016 ISME J Table S1, Group 4e	keep	

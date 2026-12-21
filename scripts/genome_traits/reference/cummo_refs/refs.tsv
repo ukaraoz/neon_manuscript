@@ -1,0 +1,47 @@
+ref_id	source	query	max_genomes	max_candidates	group	clade	note
+Mcapsulatus_Bath	ncbi_taxon	Methylococcus capsulatus str. Bath	1		PMO	gamma_typeI	type I methanotroph (Methylococcales); pMMO reference structure
+Mmethanica	ncbi_taxon	Methylomonas methanica	1		PMO	gamma_typeI	type I methanotroph; also carries pxmABC
+Mtundripaludum	ncbi_taxon	Methylobacter tundripaludum	1		PMO	gamma_typeI	type I methanotroph
+Malcaliphilum	ncbi_taxon	Methylotuvimicrobium alcaliphilum	1		PMO	gamma_typeI	type I methanotroph (formerly Methylomicrobium alcaliphilum 20Z)
+Mfibrata	ncbi_taxon	Methylosarcina fibrata	1		PMO	gamma_typeI	type I methanotroph
+Mszegediense	ncbi_taxon	Methylocaldum szegediense	1		PMO	gamma_typeI	type I methanotroph
+Mtrichosporium_OB3b	ncbi_taxon	Methylosinus trichosporium OB3b	1		PMO	alpha_typeII	type II methanotroph (Methylocystaceae)
+Methylocystis_SC2	ncbi_taxon	Methylocystis sp. SC2	1		PMO	alpha_typeII	type II; pmoA1 and high-affinity pmoA2
+Mparvus	ncbi_taxon	Methylocystis parvus	1		PMO	alpha_typeII	type II methanotroph
+Mcapsa_acidiphila	ncbi_taxon	Methylocapsa acidiphila	1		PMO	alpha_Methylocapsa	Beijerinckiaceae methanotroph with pMMO
+Mcapsa_aurea	ncbi_taxon	Methylocapsa aurea	1		PMO	alpha_Methylocapsa	Beijerinckiaceae methanotroph with pMMO
+Methylocapsa_D3K7	assembly	GCF_029855125.1	1		PMO	USCalpha	USCalpha-type pmoA isolate (with M. gorgona MG08, which is not in NCBI under that name); Danish methane-sink baseline study 2026; Tveit et al. 2019 PNAS
+USCgamma_JACCXJ01	gtdb_taxon	g__JACCXJ01	6		PMO	USCgamma	atmospheric methane oxidizers (Wang et al. 2026 ISME Commun; Bay et al. 2025 Nat Commun)
+Minfernorum_V4	ncbi_taxon	Methylacidiphilum infernorum	1		PMO	verrucomicrobia	Verrucomicrobia methanotroph
+Mfumariolicum_SolV	ncbi_taxon	Methylacidiphilum fumariolicum	1		PMO	verrucomicrobia	Verrucomicrobia methanotroph
+Methylomirabilis_NC10	ncbi_taxon	Candidatus Methylomirabilis	2		PMO	NC10	NC10 nitrite-dependent methanotroph (Ettwig et al. 2010)
+Neuropaea	ncbi_taxon	Nitrosomonas europaea	1		AMO	beta_AOB	betaproteobacterial ammonia oxidizer
+Nmultiformis	ncbi_taxon	Nitrosospira multiformis	1		AMO	beta_AOB	betaproteobacterial ammonia oxidizer
+Noceani	ncbi_taxon	Nitrosococcus oceani	1		AMO	gamma_AOB	gammaproteobacterial ammonia oxidizer
+Nitrosoglobus_terrae	ncbi_taxon	Candidatus Nitrosoglobus terrae	1		AMO	gamma_AOB	acidophilic soil ammonia oxidizer (Hayatsu et al. 2017)
+Ninopinata	ncbi_taxon	Candidatus Nitrospira inopinata	1		AMO	comammox	comammox Nitrospira clade A (Daims et al. 2015)
+Nnitrosa	ncbi_taxon	Candidatus Nitrospira nitrosa	1		AMO	comammox	comammox Nitrospira clade A (van Kessel et al. 2015)
+comammoxB_DK	assembly	GCA_963801725.1	1		AMO	comammox_cladeB	comammox clade B (no isolate): GTDB r232 g__Palsa-1315 (Nitrospiraceae), identified by amoA: 96-99 pct identical to clade B amoA (GenBank QBF76398-400), about 60 pct to clade A (N. inopinata, nitrosa, nitrificans, kreftii); MAG from soil, Denmark (2 contigs)
+comammoxB_AU	assembly	GCA_035275205.1	1		AMO	comammox_cladeB	comammox clade B (no isolate): GTDB r232 g__Palsa-1315 (Nitrospiraceae), identified by amoA: 96-99 pct identical to clade B amoA (GenBank QBF76398-400), about 60 pct to clade A (N. inopinata, nitrosa, nitrificans, kreftii); MAG from soil, Australia
+comammoxB_CN	assembly	GCA_036380815.1	1		AMO	comammox_cladeB	comammox clade B (no isolate): GTDB r232 g__Palsa-1315 (Nitrospiraceae), identified by amoA: 96-99 pct identical to clade B amoA (GenBank QBF76398-400), about 60 pct to clade A (N. inopinata, nitrosa, nitrificans, kreftii); MAG from soil, China
+Nocardioides_CF8	ncbi_taxon	Nocardioides sp. CF8	1		HMO	actino_bmo	butane monooxygenase; oxidizes C2-C4 alkanes, not methane (Murphy et al. 2021)
+Mchubuense_NBB4	ncbi_taxon	Mycolicibacterium chubuense NBB4	1		HMO	actino_hmo	hydrocarbon monooxygenase hmoCAB (Coleman et al.)
+Mrhodesiae_NBB3	ncbi_taxon	Mycolicibacterium rhodesiae NBB3	1		HMO	actino_hmo	hydrocarbon monooxygenase
+SAR324	gtdb_taxon	p__SAR324	6	100	HMO	SAR324	CuMMO groups with actinobacterial bmo (Murphy et al. 2021); all GTDB SAR324 genomes scanned
+Rokubacteria_AR15	assembly	GCA_003220675	1		OTHER	rokubacteria_xmo	xmoCAB; groups with actinobacterial alkane MOs (Ivanova et al. 2022)
+Rokubacteriales	gtdb_taxon	o__Rokubacteriales	6	100	OTHER	rokubacteria_xmo	xmo in few genomes; no pmo in 60 MAGs (Ivanova et al. 2022); all GTDB genomes scanned
+xmo_CALGFH01	gtdb_taxon	c__CALGFH01	4	120	OTHER	actinomycetota_xmo	uncharacterized xmo clade shared with Rokubacteria xmo (NEON step 7 trees, Dec 2026): NEON Actinomycetota CALGFH01 CuMMOs placed only diffusely without references from their lineage; GTDB genomes (not NEON) that carry a CuMMO; substrate unknown, not AMO/PMO-like (far from pMMO and AMO clades)
+xmo_BP-133	gtdb_taxon	f__BP-133	2	60	OTHER	actinomycetota_xmo	uncharacterized xmo clade shared with Rokubacteria xmo (NEON step 7 trees, Dec 2026): NEON Actinomycetota IMCC26256/BP-133 CuMMOs placed only diffusely without references from their lineage; GTDB genomes (not NEON) that carry a CuMMO; substrate unknown, not AMO/PMO-like (far from pMMO and AMO clades)
+xmo_UBA4738	gtdb_taxon	c__UBA4738	2	60	OTHER	actinomycetota_xmo	uncharacterized xmo clade shared with Rokubacteria xmo (NEON step 7 trees, Dec 2026): NEON Actinomycetota UBA4738 CuMMOs placed only diffusely without references from their lineage; GTDB genomes (not NEON) that carry a CuMMO; substrate unknown, not AMO/PMO-like (far from pMMO and AMO clades)
+xmo_CF-72	gtdb_taxon	f__CF-72	3	80	OTHER	chloroflexota_xmo	uncharacterized xmo clade shared with Rokubacteria xmo (NEON step 7 trees, Dec 2026): NEON Chloroflexota UBA6077/CF-72 CuMMOs placed only diffusely without references from their lineage; GTDB genomes (not NEON) that carry a CuMMO; substrate unknown, not AMO/PMO-like (far from pMMO and AMO clades)
+xmo_UBA8260	gtdb_taxon	o__UBA8260	2	60	OTHER	chloroflexota_xmo	uncharacterized xmo clade shared with Rokubacteria xmo (NEON step 7 trees, Dec 2026): NEON Chloroflexota Dormibacteria UBA8260 CuMMOs placed only diffusely without references from their lineage; GTDB genomes (not NEON) that carry a CuMMO; substrate unknown, not AMO/PMO-like (far from pMMO and AMO clades)
+xmo_Dormibacteraceae	gtdb_taxon	f__Dormibacteraceae	2	60	OTHER	chloroflexota_xmo	uncharacterized xmo clade shared with Rokubacteria xmo (NEON step 7 trees, Dec 2026): NEON Chloroflexota Dormibacteraceae CuMMOs placed only diffusely without references from their lineage; GTDB genomes (not NEON) that carry a CuMMO; substrate unknown, not AMO/PMO-like (far from pMMO and AMO clades)
+Saquatica	ncbi_taxon	Solimonas aquatica	1		HMO	proteo_alkane_xmo	closest isolate to the oilsands n-alkane xmoCABD; Rhodoferax/Polaromonas xmo grow on ethane/propane, not methane or ammonia (Rochman et al. 2020 ISME J)
+Hydrogenophaga_T4	ncbi_taxon	Hydrogenophaga sp. T4	1		UNKNOWN	proteo_xmo_unknown	CuMMO of unknown function (Rochman et al. 2020)
+Haliea	genbank	LC064121.1,AB691747.1	2		UNKNOWN	haliea_ethylene	ethylene monooxygenase emoCAB (CuMMO, pMMO-like) of the ethylene-assimilating marine Haliea sp. ETY-M (LC064121.1, contig with the operon; same emoC/emoA as AB691746, longer emoB) and ETY-NAG (AB691747.1, emo operon); no genomes in NCBI; grow on ethylene, also degrade ethane/propylene/propane, not methane (Suzuki et al. 2012, Microbes Environ 27:54); substrate of the enzyme inferred from growth
+Angelarchaeales	gtdb_taxon	o__RBG-16-68-12	8	100	UNKNOWN	thermoplasmata_angelarchaeales	Ca. Angelarchaeales (Thermoplasmata): third major CuMMO lineage; substrate unknown, ammonia possible (Diamond et al. 2022 ISME J)
+Binatales	gtdb_taxon	o__Binatales	10		CONTEXT	binatota	CuMMO in some genomes: mostly actino/SAR324 bmo-type, 2 TUSC-type (Murphy et al. 2021); unlabelled
+Bin18	gtdb_taxon	o__Bin18	4		CONTEXT	binatota	CuMMO in all Bin18 genomes (Murphy et al. 2021); unlabelled
+Nmaritimus_SCM1	ncbi_taxon	Nitrosopumilus maritimus SCM1	1		OUTGROUP	archaea_AOA	archaeal AmoA; root
+Nviennensis_EN76	ncbi_taxon	Nitrososphaera viennensis EN76	1		OUTGROUP	archaea_AOA	archaeal AmoA; root
+Ndevanaterra	ncbi_taxon	Candidatus Nitrosotalea devanaterra	1		OUTGROUP	archaea_AOA	archaeal AmoA; root

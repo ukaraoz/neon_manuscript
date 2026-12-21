@@ -107,6 +107,22 @@ and pass/fail flags for comp50/cont25 and comp50/cont10.
 
 ## Annotation (microTrait and additional HMMs)
 
+> **Archived 2026-12-21; the microTrait annotation is being redone from scratch.** Everything built on the current
+> annotation was moved, unchanged, into dated archive folders, so the paths below that point at these files are now
+> under the archive:
+> - scripts: `scripts/archive/microtrait_2026-12-21/` (microTrait and additional-HMM runs, `genome_traits/`,
+>   `prepare_analysis_inputs_traits.R`, `make_er_drep_genome_traits.R`, `make_fastq2traits.R`,
+>   `make_er_community_traits.R`, the guild and weight-by-coverage scripts and their plots);
+> - data: `data/archive/microtrait_2026-12-21/` (microTrait outputs, additional HMMs, `bins2traits_final*`,
+>   `bins2traitshmm_megamatrix*`, amo/pmo curation, `fastq2traits*`, `sample2traits*`;
+>   `bins2additionaltraits_from-repo-root.txt` is a later, different copy that sat in the repository root);
+> - results: `results/archive/microtrait_2026-12-21/` (`er_genome_traits`, `er_community_traits`, `ecosys_guilds`,
+>   `guilds_wcoverage`).
+>
+> The AlphaSubsurface repository pulls `results/er_community_traits/ER_community_microbial_traits*.csv`; that pull
+> fails until the community tables are rebuilt. `scripts/neon_microtrait_utils.R` stays in place because
+> `scripts/nitrogen_focused_deepthi.R` still sources it.
+
 **microTrait paper and supplement:** Karaoz, U., & Brodie, E. L. (2022). microTrait: A toolset for a trait-based
 representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://doi.org/10.3389/fbinf.2022.918853
 - Supplementary material: https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2022.918853/full#supplementary-material

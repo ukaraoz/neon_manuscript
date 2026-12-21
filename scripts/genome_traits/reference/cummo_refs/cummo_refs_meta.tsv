@@ -1,0 +1,320 @@
+label	subunit	ref_id	accession	organism	group	clade	taxopath	gene_order	model	evalue	score	hmm_cov	length
+REF__Angelarchaeales__GCA_005878385.1__VBMN01000050.1_8	C	Angelarchaeales	GCA_005878385.1	s__RBG-16-68-12 sp005878385	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales		pmoC-amoC	2.6e-15	63.0	0.576	196
+REF__Angelarchaeales__GCA_005878485.1__VBMG01000115.1_8	A	Angelarchaeales	GCA_005878485.1	s__RBG-16-68-12 sp005878485	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoA-amoA	2.7e-12	53.2	0.62	269
+REF__Angelarchaeales__GCA_005878485.1__VBMG01000115.1_9	C	Angelarchaeales	GCA_005878485.1	s__RBG-16-68-12 sp005878485	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoC-amoC	2.9e-15	62.8	0.572	196
+REF__Angelarchaeales__GCA_005879015.1__VBMC01000006.1_4	C	Angelarchaeales	GCA_005879015.1	s__RBG-16-68-12 sp005879015	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoC-amoC	2.9e-15	62.8	0.572	196
+REF__Angelarchaeales__GCA_005879015.1__VBMC01000006.1_5	A	Angelarchaeales	GCA_005879015.1	s__RBG-16-68-12 sp005879015	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoA-amoA	3.6e-11	49.5	0.62	269
+REF__Angelarchaeales__GCA_005879045.1__VBLV01000125.1_3	C	Angelarchaeales	GCA_005879045.1	s__RBG-16-68-12 sp005879045	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoC-amoC	1.5e-15	63.8	0.58	195
+REF__Angelarchaeales__GCA_005879045.1__VBLV01000125.1_4	A	Angelarchaeales	GCA_005879045.1	s__RBG-16-68-12 sp005879045	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoA-amoA	3.8e-13	56.0	0.82	268
+REF__Angelarchaeales__GCA_005879065.1__VBLU01000061.1_17	C	Angelarchaeales	GCA_005879065.1	s__RBG-16-68-12 sp005879065	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoC-amoC	1.4e-15	63.9	0.58	196
+REF__Angelarchaeales__GCA_005879065.1__VBLU01000061.1_18	A	Angelarchaeales	GCA_005879065.1	s__RBG-16-68-12 sp005879065	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoA-amoA	1.3e-11	51.0	0.732	269
+REF__Angelarchaeales__GCA_035283985.1__DATESQ010000038.1_1	C	Angelarchaeales	GCA_035283985.1	s__EA-19 sp035283985	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoC-amoC	5.1e-15	62.0	0.58	214
+REF__Angelarchaeales__GCA_035283985.1__DATESQ010000038.1_2	A	Angelarchaeales	GCA_035283985.1	s__EA-19 sp035283985	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoA-amoA	4.4e-11	49.2	0.832	267
+REF__Angelarchaeales__GCA_035557795.1__DATMDM010000032.1_1	A	Angelarchaeales	GCA_035557795.1	s__RBG-16-68-12 sp035557795	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoA-amoA	3e-14	59.6	0.612	182
+REF__Angelarchaeales__GCA_035557795.1__DATMDM010000032.1_2	C	Angelarchaeales	GCA_035557795.1	s__RBG-16-68-12 sp035557795	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales	xmoCAB	pmoC-amoC	1.3e-15	63.9	0.58	195
+REF__Angelarchaeales__GCA_036393695.1__DASWGO010000156.1_2	A	Angelarchaeales	GCA_036393695.1	s__RBG-16-68-12 sp036393695	UNKNOWN	thermoplasmata_angelarchaeales	CuMMO;UNKNOWN;thermoplasmata_angelarchaeales		pmoA-amoA	3.7e-13	56.0	0.828	268
+REF__Bin18__GCA_005804965.1__SYOC01000227.1_4	C	Bin18	GCA_005804965.1	s__SYOC01 sp005804965	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	1.3e-60	211.5	0.949	283
+REF__Bin18__GCA_005804965.1__SYOC01000227.1_5	A	Bin18	GCA_005804965.1	s__SYOC01 sp005804965	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	3.8e-78	269.0	0.932	268
+REF__Bin18__GCA_005804965.1__SYOC01000227.1_7	B	Bin18	GCA_005804965.1	s__SYOC01 sp005804965	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	1.2e-97	333.8	0.973	416
+REF__Bin18__GCA_011523315.1__WTHE01000122.1_4	C	Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	7.5e-60	208.9	0.922	278
+REF__Bin18__GCA_011523315.1__WTHE01000122.1_5	A	Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	5.5e-78	268.5	0.932	268
+REF__Bin18__GCA_011523315.1__WTHE01000122.1_7	B	Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	7.8e-97	331.1	0.971	419
+REF__Bin18__GCA_011523315.1__WTHE01000128.1_7	C	Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	amoC	2.8e-45	161.2	0.741	354
+REF__Bin18__GCA_011523315.1__WTHE01000128.1_8	A	Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	8.1e-74	254.7	0.884	248
+REF__Bin18__GCA_011523315.1__WTHE01000128.1_9	B	Bin18	GCA_011523315.1	s__JAAXHF01 sp011523315	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	1.1e-108	370.1	0.935	431
+REF__Bin18__GCA_013140885.1__JABFSC010000012.1_2	B	Bin18	GCA_013140885.1	s__JABFSC01 sp013140885	CONTEXT	binatota	CuMMO;CONTEXT;binatota		pmoB-amoB	4.1e-98	335.4	0.978	416
+REF__Bin18__GCA_016197285.1__JACPWD010000034.1_45	C	Bin18	GCA_016197285.1	s__SYOC01 sp016197285	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	1.7e-60	211.1	0.953	283
+REF__Bin18__GCA_016197285.1__JACPWD010000034.1_46	A	Bin18	GCA_016197285.1	s__SYOC01 sp016197285	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	4.4e-78	268.8	0.932	268
+REF__Bin18__GCA_016197285.1__JACPWD010000034.1_48	B	Bin18	GCA_016197285.1	s__SYOC01 sp016197285	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	7.3e-99	337.8	0.966	416
+REF__Binatales__GCA_003135855.1__PNBD01000104.1_10	C	Binatales	GCA_003135855.1	s__Binatus sp003135855	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	2.4e-61	213.9	0.914	282
+REF__Binatales__GCA_003135855.1__PNBD01000104.1_11	A	Binatales	GCA_003135855.1	s__Binatus sp003135855	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	6.2e-80	274.9	0.932	262
+REF__Binatales__GCA_003135855.1__PNBD01000104.1_12	B	Binatales	GCA_003135855.1	s__Binatus sp003135855	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	2.4e-103	352.6	0.971	420
+REF__Binatales__GCA_015478645.1__JADMIL010000001.1_158	B	Binatales	GCA_015478645.1	s__JADMIL01 sp015478645	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	3.2e-103	352.2	0.966	416
+REF__Binatales__GCA_015478645.1__JADMIL010000001.1_159	A	Binatales	GCA_015478645.1	s__JADMIL01 sp015478645	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	1.5e-79	273.6	0.936	266
+REF__Binatales__GCA_015478645.1__JADMIL010000001.1_160	C	Binatales	GCA_015478645.1	s__JADMIL01 sp015478645	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	1.4e-62	217.9	0.911	269
+REF__Binatales__GCA_019237115.1__JAFAHS010000308.1_6	C	Binatales	GCA_019237115.1	s__JAFAHS01 sp019237115	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	7.8e-61	212.2	0.934	279
+REF__Binatales__GCA_019237115.1__JAFAHS010000308.1_7	A	Binatales	GCA_019237115.1	s__JAFAHS01 sp019237115	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	2.6e-78	269.4	0.924	262
+REF__Binatales__GCA_021323675.1__JAJPKP010000006.1_38	B	Binatales	GCA_021323675.1	s__JAFAHS01 sp021323675	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	1.3e-103	353.4	0.971	419
+REF__Binatales__GCA_021323675.1__JAJPKP010000006.1_39	A	Binatales	GCA_021323675.1	s__JAFAHS01 sp021323675	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	3.9e-79	272.1	0.928	262
+REF__Binatales__GCA_021323675.1__JAJPKP010000006.1_40	C	Binatales	GCA_021323675.1	s__JAFAHS01 sp021323675	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	3.9e-62	216.4	0.93	282
+REF__Binatales__GCA_021323945.1__JAJPKA010000003.1_6	C	Binatales	GCA_021323945.1	s__JAMXLL01 sp021323945	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	4.7e-59	206.3	0.899	271
+REF__Binatales__GCA_021323945.1__JAJPKA010000003.1_7	A	Binatales	GCA_021323945.1	s__JAMXLL01 sp021323945	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	2.2e-80	276.2	0.924	264
+REF__Binatales__GCA_021323945.1__JAJPKA010000003.1_9	B	Binatales	GCA_021323945.1	s__JAMXLL01 sp021323945	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	1.2e-103	353.6	0.973	419
+REF__Binatales__GCA_021324755.1__JAJPIL010000021.1_167	B	Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	4.6e-112	381.3	0.971	428
+REF__Binatales__GCA_021324755.1__JAJPIL010000021.1_170	A	Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	7.2e-80	274.5	0.932	263
+REF__Binatales__GCA_021324755.1__JAJPIL010000021.1_171	C	Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	1.6e-58	204.6	0.914	277
+REF__Binatales__GCA_021324755.1__JAJPIL010000029.1_2	C	Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	amoC	3.4e-92	315.0	0.89	286
+REF__Binatales__GCA_021324755.1__JAJPIL010000029.1_3	A	Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	1.7e-91	312.8	0.944	257
+REF__Binatales__GCA_021324755.1__JAJPIL010000029.1_4	B	Binatales	GCA_021324755.1	s__JAJPIL01 sp021324755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	2e-148	501.1	0.973	425
+REF__Binatales__GCA_021325355.1__JAJPHI010000034.1_32	C	Binatales	GCA_021325355.1	s__JAJPHI01 sp021325355	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	3.7e-61	213.2	0.926	268
+REF__Binatales__GCA_021325355.1__JAJPHI010000034.1_33	A	Binatales	GCA_021325355.1	s__JAJPHI01 sp021325355	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	1.1e-78	270.7	0.936	265
+REF__Binatales__GCA_021325355.1__JAJPHI010000034.1_35	B	Binatales	GCA_021325355.1	s__JAJPHI01 sp021325355	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	1.1e-107	366.9	0.964	417
+REF__Binatales__GCA_021780755.1__JAJXYF010000005.1_23	B	Binatales	GCA_021780755.1	s__JADMIL01 sp021780755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	1.9e-107	366.1	0.969	415
+REF__Binatales__GCA_021780755.1__JAJXYF010000005.1_25	A	Binatales	GCA_021780755.1	s__JADMIL01 sp021780755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoA-amoA	8.6e-80	274.3	0.924	264
+REF__Binatales__GCA_021780755.1__JAJXYF010000005.1_26	C	Binatales	GCA_021780755.1	s__JADMIL01 sp021780755	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	9.3e-59	205.4	0.926	274
+REF__Binatales__GCA_021801125.1__JAJYYI010000052.1_18	C	Binatales	GCA_021801125.1	s__JAJYYI01 sp021801125	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	1.3e-58	204.9	0.918	286
+REF__Binatales__GCA_021801125.1__JAJYYI010000052.1_19	A	Binatales	GCA_021801125.1	s__JAJYYI01 sp021801125	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	4.5e-79	272.0	0.936	262
+REF__Binatales__GCA_021801125.1__JAJYYI010000052.1_22	B	Binatales	GCA_021801125.1	s__JAJYYI01 sp021801125	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	8.1e-100	341.0	0.961	422
+REF__Binatales__GCA_024281015.1__JAMXLL010000313.1_6	B	Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	5.7e-103	351.4	0.973	419
+REF__Binatales__GCA_024281015.1__JAMXLL010000313.1_7	A	Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	1.2e-79	273.9	0.936	264
+REF__Binatales__GCA_024281015.1__JAMXLL010000313.1_8	C	Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoC-amoC	2.6e-59	207.2	0.895	271
+REF__Binatales__GCA_024281015.1__JAMXLL010000344.1_14	C	Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10946	1.1e-93	319.9	0.891	283
+REF__Binatales__GCA_024281015.1__JAMXLL010000344.1_15	A	Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	K10944_pmoA	1.3e-91	313.1	0.956	255
+REF__Binatales__GCA_024281015.1__JAMXLL010000344.1_16	B	Binatales	GCA_024281015.1	s__JAMXLL01 sp024281015	CONTEXT	binatota	CuMMO;CONTEXT;binatota	xmoCAB	pmoB-amoB	4.5e-150	506.5	0.961	446
+REF__Haliea__LC064121.1__lcl_LC064121.1_prot_BBD50148.1_70	C	Haliea	LC064121.1	Haliea sp. ETY-M DNA, novel operon containing particulate methane monooxygenase-type genes and epoxy	UNKNOWN	haliea_ethylene	CuMMO;UNKNOWN;haliea_ethylene		K10946	2.8e-103	351.4	0.846	279
+REF__Haliea__LC064121.1__lcl_LC064121.1_prot_BBD50149.1_71	A	Haliea	LC064121.1	Haliea sp. ETY-M DNA, novel operon containing particulate methane monooxygenase-type genes and epoxy	UNKNOWN	haliea_ethylene	CuMMO;UNKNOWN;haliea_ethylene		pmoA-amoA	6.5e-99	336.9	0.936	284
+REF__Haliea__LC064121.1__lcl_LC064121.1_prot_BBD50150.1_72	B	Haliea	LC064121.1	Haliea sp. ETY-M DNA, novel operon containing particulate methane monooxygenase-type genes and epoxy	UNKNOWN	haliea_ethylene	CuMMO;UNKNOWN;haliea_ethylene		pmoB-amoB	2.9e-148	500.5	0.971	431
+REF__Haliea__AB691747.1__lcl_AB691747.1_prot_BAM38058.1_2	C	Haliea	AB691747.1	Haliea sp. ETY-NAG DNA, emo operon, complete sequence	UNKNOWN	haliea_ethylene	CuMMO;UNKNOWN;haliea_ethylene		K10946	1.1e-101	346.1	0.838	279
+REF__Haliea__AB691747.1__lcl_AB691747.1_prot_BAM38059.1_3	A	Haliea	AB691747.1	Haliea sp. ETY-NAG DNA, emo operon, complete sequence	UNKNOWN	haliea_ethylene	CuMMO;UNKNOWN;haliea_ethylene		pmoA-amoA	2.5e-99	338.3	0.932	285
+REF__Haliea__AB691747.1__lcl_AB691747.1_prot_BAM38060.1_4	B	Haliea	AB691747.1	Haliea sp. ETY-NAG DNA, emo operon, complete sequence	UNKNOWN	haliea_ethylene	CuMMO;UNKNOWN;haliea_ethylene		pmoB-amoB	1.7e-133	451.9	0.896	392
+REF__Hydrogenophaga_T4__GCA_000576245.1__AZSO01000022.1_5	B	Hydrogenophaga_T4	GCA_000576245.1	Hydrogenophaga sp. T4	UNKNOWN	proteo_xmo_unknown	CuMMO;UNKNOWN;proteo_xmo_unknown	xmoCAB	pmoB-amoB	2.2e-144	487.8	0.983	414
+REF__Hydrogenophaga_T4__GCA_000576245.1__AZSO01000022.1_6	A	Hydrogenophaga_T4	GCA_000576245.1	Hydrogenophaga sp. T4	UNKNOWN	proteo_xmo_unknown	CuMMO;UNKNOWN;proteo_xmo_unknown	xmoCAB	K10944_pmoA	6.6e-89	304.2	0.948	251
+REF__Hydrogenophaga_T4__GCA_000576245.1__AZSO01000022.1_7	C	Hydrogenophaga_T4	GCA_000576245.1	Hydrogenophaga sp. T4	UNKNOWN	proteo_xmo_unknown	CuMMO;UNKNOWN;proteo_xmo_unknown	xmoCAB	K10946	3.9e-87	298.4	0.846	236
+REF__Malcaliphilum__GCF_000968535.2__NC_016112.1_508	C	Malcaliphilum	GCF_000968535.2	Methylotuvimicrobium alcaliphilum 20Z	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoC-amoC	8.2e-121	408.7	0.965	251
+REF__Malcaliphilum__GCF_000968535.2__NC_016112.1_509	A	Malcaliphilum	GCF_000968535.2	Methylotuvimicrobium alcaliphilum 20Z	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	1.2e-122	414.8	0.976	248
+REF__Malcaliphilum__GCF_000968535.2__NC_016112.1_510	B	Malcaliphilum	GCF_000968535.2	Methylotuvimicrobium alcaliphilum 20Z	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoB-amoB	1.5e-187	630.0	0.988	415
+REF__Mcapsa_acidiphila__GCF_000427445.1__NZ_KE386496.1_1893	C	Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa		pmoC-amoC	9.5e-113	382.3	0.922	266
+REF__Mcapsa_acidiphila__GCF_000427445.1__NZ_KE386496.1_1987	C	Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa		pmoC-amoC	2e-100	341.9	0.93	275
+REF__Mcapsa_acidiphila__GCF_000427445.1__NZ_KE386496.1_2164	C	Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa		pmoC-amoC	7.1e-111	376.2	0.872	238
+REF__Mcapsa_acidiphila__GCF_000427445.1__NZ_KE386496.1_3418	C	Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa	xmoCAB	pmoC-amoC	3e-113	383.9	0.922	266
+REF__Mcapsa_acidiphila__GCF_000427445.1__NZ_KE386496.1_3419	A	Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa	xmoCAB	K10944_pmoA	1.8e-120	407.6	0.976	294
+REF__Mcapsa_acidiphila__GCF_000427445.1__NZ_KE386496.1_3420	B	Mcapsa_acidiphila	GCF_000427445.1	Methylocapsa acidiphila B2	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa	xmoCAB	pmoB-amoB	2.7e-170	573.1	0.985	426
+REF__Mcapsa_aurea__GCF_000746085.1__NZ_JQKO01000014.1_26	C	Mcapsa_aurea	GCF_000746085.1	Methylocapsa aurea KYG	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa		pmoC-amoC	6.7e-115	389.3	0.938	266
+REF__Mcapsa_aurea__GCF_000746085.1__NZ_JQKO01000018.1_61	C	Mcapsa_aurea	GCF_000746085.1	Methylocapsa aurea KYG	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa		pmoC-amoC	4.4e-71	245.7	0.626	173
+REF__Mcapsa_aurea__GCF_000746085.1__NZ_JQKO01000020.1_1	C	Mcapsa_aurea	GCF_000746085.1	Methylocapsa aurea KYG	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa	xmoCAB	pmoC-amoC	9.5e-100	339.7	0.763	209
+REF__Mcapsa_aurea__GCF_000746085.1__NZ_JQKO01000020.1_2	A	Mcapsa_aurea	GCF_000746085.1	Methylocapsa aurea KYG	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa	xmoCAB	K10944_pmoA	1.6e-120	407.8	0.976	295
+REF__Mcapsa_aurea__GCF_000746085.1__NZ_JQKO01000020.1_3	B	Mcapsa_aurea	GCF_000746085.1	Methylocapsa aurea KYG	PMO	alpha_Methylocapsa	CuMMO;PMO;alpha_Methylocapsa	xmoCAB	pmoB-amoB	1.6e-172	580.5	0.959	405
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_1764	B	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10945	1.9e-190	639.8	0.995	415
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_1765	A	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	1.2e-123	418.1	0.976	248
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_1766	C	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10946	1e-121	411.8	0.887	261
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_2791	B	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10945	1.9e-190	639.8	0.995	415
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_2792	A	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	1.2e-123	418.1	0.976	248
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_2793	C	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10946	1e-121	411.8	0.887	261
+REF__Mcapsulatus_Bath__GCF_000008325.1__NC_002977.6_296	C	Mcapsulatus_Bath	GCF_000008325.1	Methylococcus capsulatus str. Bath	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI		K10946	1.8e-121	411.0	0.898	254
+REF__Mchubuense_NBB4__GCF_000266905.1__NC_018022.1_586	B	Mchubuense_NBB4	GCF_000266905.1	Mycolicibacterium chubuense NBB4	HMO	actino_hmo	CuMMO;HMO;actino_hmo	xmoCAB	pmoB-amoB	1.5e-118	402.7	0.985	426
+REF__Mchubuense_NBB4__GCF_000266905.1__NC_018022.1_587	A	Mchubuense_NBB4	GCF_000266905.1	Mycolicibacterium chubuense NBB4	HMO	actino_hmo	CuMMO;HMO;actino_hmo	xmoCAB	K10944_pmoA	1.2e-100	342.8	0.968	277
+REF__Mchubuense_NBB4__GCF_000266905.1__NC_018022.1_588	C	Mchubuense_NBB4	GCF_000266905.1	Mycolicibacterium chubuense NBB4	HMO	actino_hmo	CuMMO;HMO;actino_hmo	xmoCAB	amoC	3.3e-87	298.7	0.932	296
+REF__Methylocapsa_D3K7__GCF_029855125.1__NZ_CP123229.1_1187	C	Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	CuMMO;PMO;USCalpha		K10946	8.3e-116	392.5	0.914	264
+REF__Methylocapsa_D3K7__GCF_029855125.1__NZ_CP123229.1_1966	B	Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	CuMMO;PMO;USCalpha	xmoCAB	K10945	1.2e-159	538.3	0.986	429
+REF__Methylocapsa_D3K7__GCF_029855125.1__NZ_CP123229.1_1967	A	Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	CuMMO;PMO;USCalpha	xmoCAB	K10944_pmoA	1e-115	392.1	0.968	290
+REF__Methylocapsa_D3K7__GCF_029855125.1__NZ_CP123229.1_1968	C	Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	CuMMO;PMO;USCalpha	xmoCAB	K10946	2.3e-113	384.4	0.914	264
+REF__Methylocapsa_D3K7__GCF_029855125.1__NZ_CP123229.1_332	C	Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	CuMMO;PMO;USCalpha		K10946	5.1e-116	393.2	0.914	264
+REF__Methylocapsa_D3K7__GCF_029855125.1__NZ_CP123229.1_637	C	Methylocapsa_D3K7	GCF_029855125.1	Methylocapsa_D3K7	PMO	USCalpha	CuMMO;PMO;USCalpha		K10946	5.7e-116	393.0	0.917	264
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_203	C	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	1.8e-121	410.9	0.981	259
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_204	A	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	9.8e-116	392.1	0.964	257
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_205	B	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10945	1.8e-171	577.2	0.995	430
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_2782	C	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	1.2e-118	401.6	0.973	257
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_2783	A	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	1.2e-117	398.4	0.964	253
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_2784	B	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoB-amoB	7.5e-170	571.7	0.99	421
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_3482	C	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	1.2e-118	401.6	0.973	257
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_3483	A	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	1.2e-117	398.4	0.964	253
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_3484	B	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoB-amoB	7.5e-170	571.7	0.99	421
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_720	C	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	1.7e-103	352.0	0.988	258
+REF__Methylocystis_SC2__GCF_000304315.1__NC_018485.1_848	C	Methylocystis_SC2	GCF_000304315.1	Methylocystis hydrogenophila SC2	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	1.2e-118	401.6	0.973	257
+REF__Methylomirabilis_NC10__GCF_003044035.1__NZ_NVQC01000003.1_2	C	Methylomirabilis_NC10	GCF_003044035.1	Candidatus Methylomirabilis limnetica Zug	PMO	NC10	CuMMO;PMO;NC10	xmoCAB	amoC	2.7e-107	364.5	0.939	259
+REF__Methylomirabilis_NC10__GCF_003044035.1__NZ_NVQC01000003.1_3	A	Methylomirabilis_NC10	GCF_003044035.1	Candidatus Methylomirabilis limnetica Zug	PMO	NC10	CuMMO;PMO;NC10	xmoCAB	K10944_pmoA	2.7e-105	358.0	0.94	244
+REF__Methylomirabilis_NC10__GCF_003044035.1__NZ_NVQC01000003.1_4	B	Methylomirabilis_NC10	GCF_003044035.1	Candidatus Methylomirabilis limnetica Zug	PMO	NC10	CuMMO;PMO;NC10	xmoCAB	K10945	2.4e-149	504.4	0.957	423
+REF__Methylomirabilis_NC10__GCF_000091165.1__NC_013260.1_2005	C	Methylomirabilis_NC10	GCF_000091165.1	Methylomirabilis oxygeniifera (SeqCode)	PMO	NC10	CuMMO;PMO;NC10		amoC	4.1e-106	360.7	0.935	259
+REF__Methylomirabilis_NC10__GCF_000091165.1__NC_013260.1_2092	B	Methylomirabilis_NC10	GCF_000091165.1	Methylomirabilis oxygeniifera (SeqCode)	PMO	NC10	CuMMO;PMO;NC10	xmoCAB	K10945	1.2e-151	512.0	0.959	423
+REF__Methylomirabilis_NC10__GCF_000091165.1__NC_013260.1_2093	A	Methylomirabilis_NC10	GCF_000091165.1	Methylomirabilis oxygeniifera (SeqCode)	PMO	NC10	CuMMO;PMO;NC10	xmoCAB	K10944_pmoA	9e-105	356.2	0.94	244
+REF__Methylomirabilis_NC10__GCF_000091165.1__NC_013260.1_2094	C	Methylomirabilis_NC10	GCF_000091165.1	Methylomirabilis oxygeniifera (SeqCode)	PMO	NC10	CuMMO;PMO;NC10	xmoCAB	amoC	4.1e-106	360.7	0.935	259
+REF__Mfibrata__GCF_000372865.1__NZ_KB889965.1_1874	C	Mfibrata	GCF_000372865.1	Methylosarcina fibrata AML-C10	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoC-amoC	1e-113	385.4	0.973	258
+REF__Mfibrata__GCF_000372865.1__NZ_KB889965.1_1875	B	Mfibrata	GCF_000372865.1	Methylosarcina fibrata AML-C10	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoB-amoB	9.3e-133	449.5	0.801	333
+REF__Mfibrata__GCF_000372865.1__NZ_KB889965.1_3343	C	Mfibrata	GCF_000372865.1	Methylosarcina fibrata AML-C10	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoC-amoC	1.2e-120	408.2	0.965	251
+REF__Mfibrata__GCF_000372865.1__NZ_KB889965.1_3344	A	Mfibrata	GCF_000372865.1	Methylosarcina fibrata AML-C10	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	2.3e-121	410.6	0.976	248
+REF__Mfibrata__GCF_000372865.1__NZ_KB889965.1_3345	B	Mfibrata	GCF_000372865.1	Methylosarcina fibrata AML-C10	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoB-amoB	1.3e-187	630.1	0.988	415
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1427	B	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10945	4.6e-149	503.4	0.978	414
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1428	A	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10944_pmoA	8.4e-93	317.0	0.976	250
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1429	C	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10946	5.3e-89	304.6	0.94	288
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1580	C	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	amoC	1.5e-114	388.3	0.973	277
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1582	B	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10945	1.3e-156	528.3	0.978	430
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1583	A	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10944_pmoA	4.7e-117	396.5	0.96	246
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1584	C	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	amoC	5.5e-115	389.7	0.973	277
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1585	B	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10945	2.7e-158	533.9	0.988	430
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1586	A	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10944_pmoA	1.5e-119	404.6	0.968	267
+REF__Mfumariolicum_SolV__GCF_949774925.1__NZ_OX458932.1_1587	C	Mfumariolicum_SolV	GCF_949774925.1	Candidatus Methylacidiphilum fumarolicum	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	amoC	2.1e-115	391.1	0.97	276
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1292	C	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia		amoC	6.7e-114	386.2	0.973	277
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1297	B	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10945	1.6e-156	528.0	0.971	421
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1298	A	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10944_pmoA	2.5e-117	397.3	0.96	246
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1299	C	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	amoC	3.9e-114	386.9	0.973	277
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1300	B	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10945	9.2e-159	535.4	0.983	426
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1301	A	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10944_pmoA	7.1e-118	399.2	0.968	250
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1302	C	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	amoC	3.2e-115	390.5	0.992	276
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1374	B	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10945	8.1e-145	489.5	0.966	416
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1375	A	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10944_pmoA	4e-93	318.1	0.976	250
+REF__Minfernorum_V4__GCF_000019665.1__NC_010794.1_1376	C	Minfernorum_V4	GCF_000019665.1	Methylacidiphilum infernorum V4	PMO	verrucomicrobia	CuMMO;PMO;verrucomicrobia	xmoCAB	K10946	1.6e-88	303.0	0.94	288
+REF__Mmethanica__GCF_001644045.1__NZ_LUUF01000085.1_10	C	Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoC-amoC	2.1e-114	387.7	0.973	258
+REF__Mmethanica__GCF_001644045.1__NZ_LUUF01000085.1_8	A	Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	K10944_pmoA	8.6e-111	375.9	0.964	251
+REF__Mmethanica__GCF_001644045.1__NZ_LUUF01000085.1_9	B	Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoB-amoB	4.7e-178	598.7	0.99	413
+REF__Mmethanica__GCF_001644045.1__NZ_LUUF01000091.1_1	C	Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoC-amoC	1e-121	411.7	0.965	251
+REF__Mmethanica__GCF_001644045.1__NZ_LUUF01000091.1_2	A	Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	8.3e-123	415.3	0.972	250
+REF__Mmethanica__GCF_001644045.1__NZ_LUUF01000091.1_3	B	Mmethanica	GCF_001644045.1	Methylomonas methanica NCIMB 11130	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoB-amoB	2.5e-187	629.2	0.988	415
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_1564	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	2.2e-118	400.8	0.973	258
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_1565	A	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	2.4e-116	394.2	0.976	257
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_1566	B	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10945	7.6e-170	571.9	0.983	422
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_2891	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	1e-116	395.3	0.973	257
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_3014	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	8.3e-104	353.0	0.973	258
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_3274	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	2.8e-123	416.8	0.973	257
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_3275	A	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	5.9e-117	396.1	0.964	253
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_3276	B	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoB-amoB	7.4e-168	565.1	0.99	420
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_335	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	1.3e-122	414.6	0.969	261
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_363	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	2.5e-116	394.0	0.973	258
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_557	C	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	2.8e-123	416.8	0.973	257
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_558	A	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	5.9e-117	396.1	0.964	253
+REF__Mparvus__GCF_027571405.1__NZ_CP092968.1_559	B	Mparvus	GCF_027571405.1	Methylocystis parvus OBBP	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoB-amoB	7.4e-168	565.1	0.99	420
+REF__Mrhodesiae_NBB3__GCF_000230895.2__NC_016604.1_2969	C	Mrhodesiae_NBB3	GCF_000230895.2	Mycolicibacterium rhodesiae NBB3	HMO	actino_hmo	CuMMO;HMO;actino_hmo	xmoCAB	amoC	8.8e-84	287.4	0.947	294
+REF__Mrhodesiae_NBB3__GCF_000230895.2__NC_016604.1_2970	A	Mrhodesiae_NBB3	GCF_000230895.2	Mycolicibacterium rhodesiae NBB3	HMO	actino_hmo	CuMMO;HMO;actino_hmo	xmoCAB	K10944_pmoA	5.5e-101	343.8	0.944	260
+REF__Mrhodesiae_NBB3__GCF_000230895.2__NC_016604.1_2971	B	Mrhodesiae_NBB3	GCF_000230895.2	Mycolicibacterium rhodesiae NBB3	HMO	actino_hmo	CuMMO;HMO;actino_hmo	xmoCAB	amoB	4e-124	421.2	0.983	423
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_2206	C	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI		K10946	1.1e-119	405.1	0.895	256
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_2208	C	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI		K10946	4.6e-118	399.8	0.936	256
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_2393	C	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI		K10946	1.5e-120	408.0	0.974	304
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_2770	C	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10946	3.9e-121	409.9	0.944	263
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_2771	A	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	2.2e-120	407.4	0.976	248
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_2772	B	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10945	1.8e-193	649.7	0.99	415
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_3844	C	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10946	3.9e-121	409.9	0.944	263
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_3845	A	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	2.2e-120	407.4	0.976	248
+REF__Mszegediense__GCF_949769195.1__NZ_OX458333.1_3846	B	Mszegediense	GCF_949769195.1	Methylocaldum szegediense	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10945	1.8e-193	649.7	0.99	415
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_1022	C	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII		pmoC-amoC	3.2e-118	400.2	0.981	259
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_2783	C	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	3.8e-121	409.8	0.977	257
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_2784	A	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	6.5e-118	399.3	0.964	253
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_2785	B	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoB-amoB	4.4e-170	572.4	0.985	432
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_378	B	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoB-amoB	4.4e-170	572.4	0.985	432
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_379	A	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	K10944_pmoA	6.5e-118	399.3	0.964	253
+REF__Mtrichosporium_OB3b__GCF_000178815.2__NZ_ADVE02000001.1_380	C	Mtrichosporium_OB3b	GCF_000178815.2	Methylosinus trichosporium OB3b	PMO	alpha_typeII	CuMMO;PMO;alpha_typeII	xmoCAB	pmoC-amoC	3.8e-121	409.8	0.977	257
+REF__Mtundripaludum__GCF_000190755.2__NZ_JH109152.1_1024	A	Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoA-amoA	9.9e-110	372.3	0.956	251
+REF__Mtundripaludum__GCF_000190755.2__NZ_JH109152.1_1025	B	Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoB-amoB	1.7e-173	583.7	0.988	414
+REF__Mtundripaludum__GCF_000190755.2__NZ_JH109152.1_1026	C	Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PXMO	pXMO	CuMMO;PXMO;pXMO	pxmABC	pmoC-amoC	2.3e-112	381.0	0.969	258
+REF__Mtundripaludum__GCF_000190755.2__NZ_JH109152.1_2360	C	Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoC-amoC	6.1e-120	405.9	0.965	251
+REF__Mtundripaludum__GCF_000190755.2__NZ_JH109152.1_2361	A	Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	K10944_pmoA	1.8e-122	414.3	0.972	248
+REF__Mtundripaludum__GCF_000190755.2__NZ_JH109152.1_2362	B	Mtundripaludum	GCF_000190755.2	Methylobacter tundripaludum SV96	PMO	gamma_typeI	CuMMO;PMO;gamma_typeI	xmoCAB	pmoB-amoB	3.1e-188	632.2	0.988	415
+REF__Ndevanaterra__GCF_900065925.1__NZ_LN890280.1_1676	A	Ndevanaterra	GCF_900065925.1	Nitrosotalea devaniterrae	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA	xmoCAB	K28504	6.5e-76	261.7	0.811	217
+REF__Ndevanaterra__GCF_900065925.1__NZ_LN890280.1_1678	C	Ndevanaterra	GCF_900065925.1	Nitrosotalea devaniterrae	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA	xmoCAB	pmoC-amoC	5.1e-56	196.4	0.65	188
+REF__Ndevanaterra__GCF_900065925.1__NZ_LN890280.1_1679	B	Ndevanaterra	GCF_900065925.1	Nitrosotalea devaniterrae	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA	xmoCAB	amoB	2.2e-50	178.3	0.488	189
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_1422	C	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB		amoC	1.5e-113	385.0	0.924	275
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_2077	B	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	pmoB-amoB	7.8e-184	617.7	0.973	421
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_2078	A	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	K28504	5.3e-143	481.7	0.996	277
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_2079	C	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	amoC	1.1e-116	395.3	0.932	272
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_946	B	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	pmoB-amoB	7.8e-184	617.7	0.973	421
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_947	A	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	K28504	5.3e-143	481.7	0.996	277
+REF__Neuropaea__GCF_054182965.1__NZ_CM135170.1_948	C	Neuropaea	GCF_054182965.1	Nitrosomonas europaea DSM 28437	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	amoC	1.1e-116	395.3	0.932	272
+REF__Ninopinata__GCF_001458695.1__NZ_LN885086.1_1186	C	Ninopinata	GCF_001458695.1	Candidatus Nitrospira inopinata	AMO	comammox	CuMMO;AMO;comammox		K10946	1.1e-105	359.3	0.898	270
+REF__Ninopinata__GCF_001458695.1__NZ_LN885086.1_1737	C	Ninopinata	GCF_001458695.1	Candidatus Nitrospira inopinata	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	K10946	1.1e-105	359.3	0.898	270
+REF__Ninopinata__GCF_001458695.1__NZ_LN885086.1_1738	A	Ninopinata	GCF_001458695.1	Candidatus Nitrospira inopinata	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	K28504	1.3e-127	431.3	0.996	282
+REF__Ninopinata__GCF_001458695.1__NZ_LN885086.1_1739	B	Ninopinata	GCF_001458695.1	Candidatus Nitrospira inopinata	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	pmoB-amoB	1.2e-166	561.1	0.995	420
+REF__Ninopinata__GCF_001458695.1__NZ_LN885086.1_711	C	Ninopinata	GCF_001458695.1	Candidatus Nitrospira inopinata	AMO	comammox	CuMMO;AMO;comammox		K10946	1.2e-105	359.2	0.898	270
+REF__Nitrosoglobus_terrae__GCF_002356115.1__NZ_AP014836.1_1557	B	Nitrosoglobus_terrae	GCF_002356115.1	Candidatus Nitrosoglobus terrae TAO100	AMO	gamma_AOB	CuMMO;AMO;gamma_AOB	xmoCAB	pmoB-amoB	4.6e-169	569.1	0.99	420
+REF__Nitrosoglobus_terrae__GCF_002356115.1__NZ_AP014836.1_1558	A	Nitrosoglobus_terrae	GCF_002356115.1	Candidatus Nitrosoglobus terrae TAO100	AMO	gamma_AOB	CuMMO;AMO;gamma_AOB	xmoCAB	K10944_pmoA	7.9e-112	379.4	0.952	248
+REF__Nitrosoglobus_terrae__GCF_002356115.1__NZ_AP014836.1_1559	C	Nitrosoglobus_terrae	GCF_002356115.1	Candidatus Nitrosoglobus terrae TAO100	AMO	gamma_AOB	CuMMO;AMO;gamma_AOB	xmoCAB	pmoC-amoC	3.6e-116	393.5	0.984	261
+REF__Nmaritimus_SCM1__GCF_000018465.1__NC_010085.1_1605	A	Nmaritimus_SCM1	GCF_000018465.1	Nitrosopumilus maritimus SCM1	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA	xmoCAB	K28504	1.5e-81	280.2	0.811	217
+REF__Nmaritimus_SCM1__GCF_000018465.1__NC_010085.1_1607	C	Nmaritimus_SCM1	GCF_000018465.1	Nitrosopumilus maritimus SCM1	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA	xmoCAB	pmoC-amoC	2.6e-56	197.3	0.65	191
+REF__Nmaritimus_SCM1__GCF_000018465.1__NC_010085.1_1608	B	Nmaritimus_SCM1	GCF_000018465.1	Nitrosopumilus maritimus SCM1	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA	xmoCAB	amoB	1.3e-56	198.9	0.495	190
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_181	C	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB		amoC	6e-119	402.7	0.962	277
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2428	B	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	pmoB-amoB	3.5e-189	635.3	0.99	415
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2429	A	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	K28504	4.3e-143	482.0	1.0	275
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2430	C	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	amoC	6e-119	402.7	0.962	277
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2580	C	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB		amoC	2.1e-113	384.5	0.928	276
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2882	B	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	pmoB-amoB	3.5e-189	635.3	0.99	415
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2883	A	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	K28504	4.3e-143	482.0	1.0	275
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_2884	C	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	amoC	6e-119	402.7	0.962	277
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_833	C	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	amoC	6e-119	402.7	0.962	277
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_834	A	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	K28504	4.3e-143	482.0	1.0	275
+REF__Nmultiformis__GCF_000196355.1__NC_007614.1_835	B	Nmultiformis	GCF_000196355.1	Nitrosospira multiformis ATCC 25196	AMO	beta_AOB	CuMMO;AMO;beta_AOB	xmoCAB	pmoB-amoB	3.5e-189	635.3	0.99	415
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000001.1_1394	C	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox		K10946	4.6e-106	360.5	0.898	273
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000001.1_66	B	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	pmoB-amoB	4.1e-165	556.1	0.995	420
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000001.1_67	A	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	K28504	2.2e-126	427.2	0.996	281
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000001.1_68	C	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	K10946	3.3e-106	361.0	0.895	274
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000001.1_972	C	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox		K10946	3.6e-106	360.9	0.898	273
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000011.1_94	C	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	K10946	4.6e-106	360.5	0.898	273
+REF__Nnitrosa__GCF_001458735.1__NZ_CZQA01000011.1_95	A	Nnitrosa	GCF_001458735.1	Candidatus Nitrospira nitrosa	AMO	comammox	CuMMO;AMO;comammox	xmoCAB	K28504	2.2e-126	427.2	0.996	281
+REF__Nocardioides_CF8__GCF_000389985.1__NZ_CM001852.1_4023	C	Nocardioides_CF8	GCF_000389985.1	Nocardioides sp. CF8	HMO	actino_bmo	CuMMO;HMO;actino_bmo	xmoCAB	amoC	1.8e-77	266.8	0.913	291
+REF__Nocardioides_CF8__GCF_000389985.1__NZ_CM001852.1_4024	A	Nocardioides_CF8	GCF_000389985.1	Nocardioides sp. CF8	HMO	actino_bmo	CuMMO;HMO;actino_bmo	xmoCAB	K10944_pmoA	4.6e-99	337.5	0.92	256
+REF__Nocardioides_CF8__GCF_000389985.1__NZ_CM001852.1_4025	B	Nocardioides_CF8	GCF_000389985.1	Nocardioides sp. CF8	HMO	actino_bmo	CuMMO;HMO;actino_bmo	xmoCAB	pmoB-amoB	3.2e-126	428.0	0.971	412
+REF__Noceani__GCF_000012805.1__NC_007484.1_2586	B	Noceani	GCF_000012805.1	Nitrosococcus oceani ATCC 19707 ATCC 19707; JCM30415 (Type strain)	AMO	gamma_AOB	CuMMO;AMO;gamma_AOB	xmoCAB	pmoB-amoB	6.7e-169	568.5	0.985	417
+REF__Noceani__GCF_000012805.1__NC_007484.1_2587	A	Noceani	GCF_000012805.1	Nitrosococcus oceani ATCC 19707 ATCC 19707; JCM30415 (Type strain)	AMO	gamma_AOB	CuMMO;AMO;gamma_AOB	xmoCAB	K10944_pmoA	2.4e-113	384.3	0.972	248
+REF__Noceani__GCF_000012805.1__NC_007484.1_2588	C	Noceani	GCF_000012805.1	Nitrosococcus oceani ATCC 19707 ATCC 19707; JCM30415 (Type strain)	AMO	gamma_AOB	CuMMO;AMO;gamma_AOB	xmoCAB	pmoC-amoC	1.5e-119	404.6	0.988	262
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_1090	C	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		pmoC-amoC	5.2e-56	196.3	0.646	185
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_1808	C	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		pmoC-amoC	2e-57	201.0	0.65	188
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_216	C	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		pmoC-amoC	1.7e-49	175.0	0.572	166
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_2271	C	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		pmoC-amoC	8.9e-50	175.9	0.65	188
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_2572	A	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		K28504	1.9e-75	260.2	0.811	217
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_2682	B	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		amoB	2.9e-60	210.9	0.498	186
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_2692	C	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		pmoC-amoC	2.8e-57	200.5	0.65	188
+REF__Nviennensis_EN76__GCF_000698785.1__NZ_CP007536.1_53	C	Nviennensis_EN76	GCF_000698785.1	Nitrososphaera viennensis EN76	OUTGROUP	archaea_AOA	CuMMO;OUTGROUP;archaea_AOA		pmoC-amoC	1.9e-55	194.5	0.646	202
+REF__Rokubacteria_AR15__GCA_003220675__QHTD01000303.1_4	C	Rokubacteria_AR15	GCA_003220675	Rokubacteria_AR15	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo	xmoCAB	pmoC-amoC	8.2e-67	231.8	0.911	269
+REF__Rokubacteria_AR15__GCA_003220675__QHTD01000303.1_5	A	Rokubacteria_AR15	GCA_003220675	Rokubacteria_AR15	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo	xmoCAB	K10944_pmoA	3.7e-80	275.6	0.96	256
+REF__Rokubacteria_AR15__GCA_003220675__QHTD01000303.1_7	B	Rokubacteria_AR15	GCA_003220675	Rokubacteria_AR15	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo	xmoCAB	pmoB-amoB	3.2e-97	332.4	0.961	399
+REF__Rokubacteriales__GCA_003220675.1__QHTD01000303.1_4	C	Rokubacteriales	GCA_003220675.1	s__20CM-2-70-11 sp003220675	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo	xmoCAB	pmoC-amoC	8.2e-67	231.8	0.911	269
+REF__Rokubacteriales__GCA_003220675.1__QHTD01000303.1_5	A	Rokubacteriales	GCA_003220675.1	s__20CM-2-70-11 sp003220675	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo	xmoCAB	K10944_pmoA	3.7e-80	275.6	0.96	256
+REF__Rokubacteriales__GCA_003220675.1__QHTD01000303.1_7	B	Rokubacteriales	GCA_003220675.1	s__20CM-2-70-11 sp003220675	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo	xmoCAB	pmoB-amoB	3.2e-97	332.4	0.961	399
+REF__Rokubacteriales__GCA_016201575.1__JACQCN010000111.1_1	B	Rokubacteriales	GCA_016201575.1	s__AR9 sp016201575	OTHER	rokubacteria_xmo	CuMMO;OTHER;rokubacteria_xmo		pmoB-amoB	1.4e-55	195.2	0.574	233
+REF__SAR324__GCA_022574555.1__JACZRV010000058.1_2	C	SAR324	GCA_022574555.1	s__JACZRV01 sp022574555	HMO	SAR324	CuMMO;HMO;SAR324	pxmABC	K10946	2.1e-85	292.8	0.707	196
+REF__SAR324__GCA_022574555.1__JACZRV010000058.1_3	B	SAR324	GCA_022574555.1	s__JACZRV01 sp022574555	HMO	SAR324	CuMMO;HMO;SAR324	pxmABC	pmoB-amoB	1.1e-119	406.5	0.734	311
+REF__SAR324__GCA_964582835.1__CAZOTX010000233.1_4	B	SAR324	GCA_964582835.1	s__Arctic96AD-7 sp964582835	HMO	SAR324	CuMMO;HMO;SAR324		pmoB-amoB	3.1e-31	115.1	0.465	203
+REF__Saquatica__GCF_900111015.1__NZ_FOFS01000004.1_140	C	Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	CuMMO;HMO;proteo_alkane_xmo	xmoCAB	pmoC-amoC	6.1e-98	333.8	0.965	263
+REF__Saquatica__GCF_900111015.1__NZ_FOFS01000004.1_141	A	Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	CuMMO;HMO;proteo_alkane_xmo	xmoCAB	pmoA-amoA	1.3e-92	316.3	0.968	252
+REF__Saquatica__GCF_900111015.1__NZ_FOFS01000004.1_142	B	Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	CuMMO;HMO;proteo_alkane_xmo	xmoCAB	pmoB-amoB	2.6e-148	500.7	0.973	410
+REF__Saquatica__GCF_900111015.1__NZ_FOFS01000011.1_103	C	Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	CuMMO;HMO;proteo_alkane_xmo	xmoCAB	pmoC-amoC	4.5e-99	337.5	0.973	260
+REF__Saquatica__GCF_900111015.1__NZ_FOFS01000011.1_104	A	Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	CuMMO;HMO;proteo_alkane_xmo	xmoCAB	pmoA-amoA	7.5e-91	310.5	0.968	268
+REF__Saquatica__GCF_900111015.1__NZ_FOFS01000011.1_105	B	Saquatica	GCF_900111015.1	Solimonas aquatica DSM 25927	HMO	proteo_alkane_xmo	CuMMO;HMO;proteo_alkane_xmo	xmoCAB	pmoB-amoB	8.3e-148	499.0	0.988	427
+REF__USCgamma_JACCXJ01__GCA_013697045.1__JACCXJ010000108.1_1	A	USCgamma_JACCXJ01	GCA_013697045.1	s__JACCXJ01 sp013697045	PMO	USCgamma	CuMMO;PMO;USCgamma		K10944_pmoA	3.4e-114	387.1	0.96	248
+REF__USCgamma_JACCXJ01__GCA_013697045.1__JACCXJ010000108.1_2	B	USCgamma_JACCXJ01	GCA_013697045.1	s__JACCXJ01 sp013697045	PMO	USCgamma	CuMMO;PMO;USCgamma		pmoB-amoB	4.5e-161	542.7	0.99	420
+REF__USCgamma_JACCXJ01__GCA_030860485.1__JALZID010000098.1_2	A	USCgamma_JACCXJ01	GCA_030860485.1	s__JACCXJ01 sp030860485	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10944_pmoA	1.3e-114	388.5	0.956	248
+REF__USCgamma_JACCXJ01__GCA_030860485.1__JALZID010000098.1_3	C	USCgamma_JACCXJ01	GCA_030860485.1	s__JACCXJ01 sp030860485	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10946	9.7e-108	366.0	0.929	256
+REF__USCgamma_JACCXJ01__GCA_030860485.1__JALZID010000238.1_21	B	USCgamma_JACCXJ01	GCA_030860485.1	s__JACCXJ01 sp030860485	PMO	USCgamma	CuMMO;PMO;USCgamma		pmoB-amoB	5.5e-162	545.7	0.978	411
+REF__USCgamma_JACCXJ01__GCA_050740695.1__JBOIDR010000001.1_68	B	USCgamma_JACCXJ01	GCA_050740695.1	s__JACCXJ01 sp050740695	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	pmoB-amoB	1.5e-161	544.3	0.99	420
+REF__USCgamma_JACCXJ01__GCA_050740695.1__JBOIDR010000001.1_69	A	USCgamma_JACCXJ01	GCA_050740695.1	s__JACCXJ01 sp050740695	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10944_pmoA	1.2e-115	391.8	0.96	248
+REF__USCgamma_JACCXJ01__GCA_050740695.1__JBOIDR010000001.1_70	C	USCgamma_JACCXJ01	GCA_050740695.1	s__JACCXJ01 sp050740695	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10946	2.3e-106	361.5	0.925	256
+REF__USCgamma_JACCXJ01__GCA_050740755.1__JBOIDT010000001.1_23	C	USCgamma_JACCXJ01	GCA_050740755.1	s__JACCXJ01 sp050740755	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10946	7.1e-107	363.2	0.914	256
+REF__USCgamma_JACCXJ01__GCA_050740755.1__JBOIDT010000001.1_24	A	USCgamma_JACCXJ01	GCA_050740755.1	s__JACCXJ01 sp050740755	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10944_pmoA	2.1e-115	391.0	0.964	248
+REF__USCgamma_JACCXJ01__GCA_050740755.1__JBOIDT010000001.1_25	B	USCgamma_JACCXJ01	GCA_050740755.1	s__JACCXJ01 sp050740755	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	pmoB-amoB	1.5e-160	541.0	0.99	420
+REF__USCgamma_JACCXJ01__GCA_052387115.1__JBQTJM010000337.1_1	C	USCgamma_JACCXJ01	GCA_052387115.1	s__JACCXJ01 sp052387115	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10946	1.1e-108	369.1	0.929	256
+REF__USCgamma_JACCXJ01__GCA_052387115.1__JBQTJM010000337.1_2	A	USCgamma_JACCXJ01	GCA_052387115.1	s__JACCXJ01 sp052387115	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	K10944_pmoA	7.3e-115	389.3	0.96	248
+REF__USCgamma_JACCXJ01__GCA_052387115.1__JBQTJM010000337.1_3	B	USCgamma_JACCXJ01	GCA_052387115.1	s__JACCXJ01 sp052387115	PMO	USCgamma	CuMMO;PMO;USCgamma	xmoCAB	pmoB-amoB	5.4e-162	545.8	0.99	420
+REF__comammoxB_AU__GCA_035275205.1__DATENE010000151.1_10	C	comammoxB_AU	GCA_035275205.1	comammoxB_AU	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB	xmoCAB	K10946	5.1e-50	176.8	0.421	124
+REF__comammoxB_AU__GCA_035275205.1__DATENE010000151.1_8	B	comammoxB_AU	GCA_035275205.1	comammoxB_AU	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB	xmoCAB	pmoB-amoB	8e-158	532.0	0.995	422
+REF__comammoxB_AU__GCA_035275205.1__DATENE010000151.1_9	A	comammoxB_AU	GCA_035275205.1	comammoxB_AU	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB	xmoCAB	K28504	1.9e-106	361.8	0.989	303
+REF__comammoxB_AU__GCA_035275205.1__DATENE010000190.1_4	C	comammoxB_AU	GCA_035275205.1	comammoxB_AU	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		K10946	8.6e-107	362.9	0.955	267
+REF__comammoxB_AU__GCA_035275205.1__DATENE010000190.1_8	C	comammoxB_AU	GCA_035275205.1	comammoxB_AU	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		K10946	5.6e-50	176.6	0.421	124
+REF__comammoxB_CN__GCA_036380815.1__DASVEA010000138.1_1	B	comammoxB_CN	GCA_036380815.1	comammoxB_CN	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		pmoB-amoB	8.5e-160	538.5	0.995	422
+REF__comammoxB_CN__GCA_036380815.1__DASVEA010000138.1_2	A	comammoxB_CN	GCA_036380815.1	comammoxB_CN	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		K28504	3.7e-108	367.5	0.996	304
+REF__comammoxB_DK__GCA_963801725.1__CAWDFX010000001.1_485	C	comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		K10946	7.3e-107	363.1	0.955	267
+REF__comammoxB_DK__GCA_963801725.1__CAWDFX010000001.1_487	C	comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		K10946	1.7e-106	362.0	0.932	267
+REF__comammoxB_DK__GCA_963801725.1__CAWDFX010000002.1_1486	C	comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB		K10946	6.6e-106	360.0	0.951	267
+REF__comammoxB_DK__GCA_963801725.1__CAWDFX010000002.1_1661	B	comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB	xmoCAB	pmoB-amoB	3.9e-159	536.4	0.995	422
+REF__comammoxB_DK__GCA_963801725.1__CAWDFX010000002.1_1662	A	comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB	xmoCAB	K28504	1.1e-106	362.7	0.996	303
+REF__comammoxB_DK__GCA_963801725.1__CAWDFX010000002.1_1663	C	comammoxB_DK	GCA_963801725.1	comammoxB_DK	AMO	comammox_cladeB	CuMMO;AMO;comammox_cladeB	xmoCAB	K10946	1.7e-106	362.0	0.932	267
+REF__xmo_BP-133__GCA_025923175.1__JAICGL010000017.1_10	A	xmo_BP-133	GCA_025923175.1	s__BP-133 sp025923175	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	2.5e-72	249.9	0.928	262
+REF__xmo_BP-133__GCA_025923175.1__JAICGL010000017.1_11	C	xmo_BP-133	GCA_025923175.1	s__BP-133 sp025923175	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoC-amoC	2.7e-56	197.3	0.887	273
+REF__xmo_BP-133__GCA_025923175.1__JAICGL010000017.1_9	B	xmo_BP-133	GCA_025923175.1	s__BP-133 sp025923175	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	1.1e-97	333.9	0.976	435
+REF__xmo_BP-133__GCA_040756995.1__JBFLYK010000030.1_28	B	xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	2.9e-105	358.9	0.976	400
+REF__xmo_BP-133__GCA_040756995.1__JBFLYK010000030.1_29	A	xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	1.4e-84	290.1	0.936	276
+REF__xmo_BP-133__GCA_040756995.1__JBFLYK010000030.1_30	C	xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	amoC	2.2e-74	256.6	0.913	296
+REF__xmo_BP-133__GCA_040756995.1__JBFLYK010000082.1_7	B	xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	7.3e-97	331.2	0.983	437
+REF__xmo_BP-133__GCA_040756995.1__JBFLYK010000082.1_8	A	xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	1.9e-73	253.6	0.92	261
+REF__xmo_BP-133__GCA_040756995.1__JBFLYK010000082.1_9	C	xmo_BP-133	GCA_040756995.1	s__BP-133 sp040756995	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoC-amoC	5.6e-57	199.5	0.883	273
+REF__xmo_CALGFH01__GCA_035263405.1__DATFRI010000105.1_22	C	xmo_CALGFH01	GCA_035263405.1	s__DATFRI01 sp035263405	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoC-amoC	6.4e-61	212.4	0.911	272
+REF__xmo_CALGFH01__GCA_035263405.1__DATFRI010000105.1_23	A	xmo_CALGFH01	GCA_035263405.1	s__DATFRI01 sp035263405	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	4.2e-74	255.8	0.912	262
+REF__xmo_CALGFH01__GCA_035263405.1__DATFRI010000105.1_24	B	xmo_CALGFH01	GCA_035263405.1	s__DATFRI01 sp035263405	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	2.6e-109	372.3	0.985	412
+REF__xmo_CALGFH01__GCA_035275125.1__DATENJ010000581.1_3	C	xmo_CALGFH01	GCA_035275125.1	s__CALGFH01 sp035275125	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoC-amoC	1.2e-63	221.4	0.903	294
+REF__xmo_CALGFH01__GCA_035275125.1__DATENJ010000581.1_4	A	xmo_CALGFH01	GCA_035275125.1	s__CALGFH01 sp035275125	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	1.3e-70	244.3	0.904	256
+REF__xmo_CALGFH01__GCA_035275125.1__DATENJ010000581.1_5	B	xmo_CALGFH01	GCA_035275125.1	s__CALGFH01 sp035275125	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	5.5e-108	367.9	0.973	418
+REF__xmo_CALGFH01__GCA_035640005.1__DASQWY010000665.1_10	B	xmo_CALGFH01	GCA_035640005.1	s__DASQWY01 sp035640005	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	2.2e-103	352.8	0.976	413
+REF__xmo_CALGFH01__GCA_035640005.1__DASQWY010000665.1_11	A	xmo_CALGFH01	GCA_035640005.1	s__DASQWY01 sp035640005	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	1e-80	277.4	0.912	262
+REF__xmo_CALGFH01__GCA_035640005.1__DASQWY010000665.1_12	C	xmo_CALGFH01	GCA_035640005.1	s__DASQWY01 sp035640005	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoC-amoC	1.1e-65	228.0	0.903	291
+REF__xmo_CALGFH01__GCA_036000965.1__DASYUT010000253.1_30	C	xmo_CALGFH01	GCA_036000965.1	s__DASYUT01 sp036000965	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoC-amoC	2.5e-64	223.6	0.918	274
+REF__xmo_CALGFH01__GCA_036000965.1__DASYUT010000253.1_31	A	xmo_CALGFH01	GCA_036000965.1	s__DASYUT01 sp036000965	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	K10944_pmoA	3.3e-78	269.2	0.928	255
+REF__xmo_CALGFH01__GCA_036000965.1__DASYUT010000253.1_32	B	xmo_CALGFH01	GCA_036000965.1	s__DASYUT01 sp036000965	OTHER	actinomycetota_xmo	CuMMO;OTHER;actinomycetota_xmo	xmoCAB	pmoB-amoB	2.6e-108	368.9	0.978	410
+REF__xmo_CF-72__GCA_005883405.1__VBGG01000425.1_3	B	xmo_CF-72	GCA_005883405.1	s__CF-72 sp005883405	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoB-amoB	6.1e-93	318.3	0.855	382
+REF__xmo_CF-72__GCA_005883405.1__VBGG01000425.1_4	A	xmo_CF-72	GCA_005883405.1	s__CF-72 sp005883405	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	K10944_pmoA	4.2e-83	285.3	0.92	263
+REF__xmo_CF-72__GCA_005883405.1__VBGG01000425.1_5	C	xmo_CF-72	GCA_005883405.1	s__CF-72 sp005883405	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoC-amoC	1.4e-68	237.6	0.93	271
+REF__xmo_CF-72__GCA_035309865.1__DATGER010000022.1_14	C	xmo_CF-72	GCA_035309865.1	s__CF-72 sp035309865	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoC-amoC	2.4e-71	246.6	0.926	272
+REF__xmo_CF-72__GCA_035309865.1__DATGER010000022.1_15	A	xmo_CF-72	GCA_035309865.1	s__CF-72 sp035309865	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	K10944_pmoA	2.7e-82	282.6	0.916	263
+REF__xmo_CF-72__GCA_035309865.1__DATGER010000022.1_16	B	xmo_CF-72	GCA_035309865.1	s__CF-72 sp035309865	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoB-amoB	2.7e-108	368.9	0.971	409
+REF__xmo_CF-72__GCA_035995405.1__DASYKL010000488.1_5	B	xmo_CF-72	GCA_035995405.1	s__CF-72 sp035995405	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoB-amoB	8.6e-107	363.9	0.969	403
+REF__xmo_CF-72__GCA_035995405.1__DASYKL010000488.1_6	A	xmo_CF-72	GCA_035995405.1	s__CF-72 sp035995405	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	K10944_pmoA	3.6e-78	269.1	0.888	237
+REF__xmo_CF-72__GCA_035995405.1__DASYKL010000488.1_7	C	xmo_CF-72	GCA_035995405.1	s__CF-72 sp035995405	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoC-amoC	8.6e-58	202.2	0.794	219
+REF__xmo_Dormibacteraceae__GCA_035259145.1__DATFWQ010000285.1_1	A	xmo_Dormibacteraceae	GCA_035259145.1	s__CF-161 sp035259145	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo		K10944_pmoA	8.4e-56	195.8	0.665	177
+REF__xmo_Dormibacteraceae__GCA_035259145.1__DATFWQ010000285.1_2	B	xmo_Dormibacteraceae	GCA_035259145.1	s__CF-161 sp035259145	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo		pmoB-amoB	2.1e-104	356.1	0.985	411
+REF__xmo_Dormibacteraceae__GCA_035263645.1__DATFRD010000226.1_13	C	xmo_Dormibacteraceae	GCA_035263645.1	s__CF-161 sp035263645	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoC-amoC	1.5e-51	181.8	0.899	290
+REF__xmo_Dormibacteraceae__GCA_035263645.1__DATFRD010000226.1_14	A	xmo_Dormibacteraceae	GCA_035263645.1	s__CF-161 sp035263645	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	K10944_pmoA	1e-80	277.4	0.908	258
+REF__xmo_Dormibacteraceae__GCA_035263645.1__DATFRD010000226.1_15	B	xmo_Dormibacteraceae	GCA_035263645.1	s__CF-161 sp035263645	OTHER	chloroflexota_xmo	CuMMO;OTHER;chloroflexota_xmo	xmoCAB	pmoB-amoB	3.7e-104	355.3	0.973	413

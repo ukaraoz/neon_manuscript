@@ -1,0 +1,17 @@
+ref_id	accessions	group	clade	note
+Nitrospira	A0A0K2G747,A0A0K2GIJ0,A0ABM8RCK9,A0A1W1I5V4,A0AA86N2E7	nxr_periplasmic	Nitrospira	periplasmic NXR: N. moscoviensis (2 copies), N. defluvii, N. japonica, N. tepida (Lucker et al. 2010 PNAS 107:13479; Koch et al. 2015 PNAS 112:11371)
+Nitrospira_comammox	A0A0S4KRS1,A0A0S4LQF4,A0A0S4L817	nxr_periplasmic	Nitrospira_comammox	comammox Ca. N. inopinata, Ca. N. nitrificans, Ca. N. nitrosa (Daims et al. 2015 Nature 528:504; van Kessel et al. 2015 Nature 528:555)
+Nitrospina	A0ABM9HBT2	nxr_periplasmic	Nitrospina	marine NOB Nitrospina watsonii, periplasmic NXR (Lucker et al. 2013 Front Microbiol 4:27)
+Nitrotoga	A0ABN8AJF8,A0A916FC48	nxr_nitrotoga	Nitrotoga	Ca. Nitrotoga arctica and fabula NXR, a separate lineage (Kitzinger et al. 2018 mBio 9:e01186)
+Nitrobacter	Q3SUK2,Q3SQW5,A0A1V4I163	nxr_cytoplasmic	Nitrobacter	cytoplasmic NarG-like NXR: N. winogradskyi Nb-255 nxrA1/nxrA2 (Nwi_0774, Nwi_2068), N. vulgaris (Starkenburg et al. 2006 AEM 72:2050)
+Nitrococcus	A4BM17,A4BST3	nxr_cytoplasmic	Nitrococcus	Nitrococcus mobilis Nb-231, cytoplasmic NXR (Fussel et al. 2017 ISME J 11:2341)
+Nitrolancea	A0A894Z0L1	nxr_cytoplasmic	Nitrolancea	Chloroflexota NOB Nitrolancea hollandica, cytoplasmic NXR (Sorokin et al. 2012 ISME J 6:2245)
+Anammox	A0A2C9CDW2,A0A0M2URQ3	anammox_nxr	anammox	Kuenenia stuttgartiensis, Brocadia fulgida NXR; related to Nitrospira NXR (Lucker et al. 2010); not counted as nitrite oxidation
+NarG	P09152,P19319,P42175,P9WJQ3,G3XCX1,A0AAD3RUE8,O06459,O86717	narG	NarG	respiratory nitrate reductase alpha: E. coli NarG and NarZ, B. subtilis, M. tuberculosis, P. aeruginosa PAO1, Paracoccus, Thermus thermophilus, Streptomyces coelicolor
+NarG_haloarchaea	I3R9M9,D4GPG6	other_typeII	haloarchaeal_NarG	periplasmic haloarchaeal NarG of Haloferax mediterranei and H. volcanii (Martinez-Espinosa et al. 2007 FEMS Microbiol Lett 276:129)
+PcrA	Q47CW6	other_typeII	perchlorate_reductase	Dechloromonas aromatica PcrA (Youngblut et al. 2016 J Biol Chem 291:9190)
+ClrA	P60068	other_typeII	chlorate_reductase	Ideonella dechloratans ClrA (Thorell et al. 2003 J Bacteriol 185:4426)
+SerA	Q9S1H0	other_typeII	selenate_reductase	Thauera selenatis SerA (Krafft et al. 2000 DNA Seq 10:365)
+EbdA	Q5P5I0	other_typeII	ethylbenzene_dehydrogenase	Aromatoleum aromaticum EbdA (Kloer et al. 2006 Structure 14:1377)
+DdhA	Q8GPG4	other_typeII	DMS_dehydrogenase	Rhodovulum sulfidophilum DdhA (McDevitt et al. 2002 Mol Microbiol 44:1575)
+outgroup	P33937,P18775	outgroup	outgroup	E. coli NapA (periplasmic nitrate reductase) and DmsA (DMSO reductase): other DMSO reductase family subfamilies, used to root the tree

@@ -1,0 +1,19 @@
+# Check of steps 3-4 against the outputs of the original scripts (all-binning genome set), run locally:
+#   Rscript 03_hmmhits2traits.R     config/check_allbinning_local.yaml   -> compare with data/additional_hmms/bins2additionaltraits.txt
+#   Rscript 04_build_trait_matrix.R config/check_allbinning_local.yaml   -> compare with data/bins2traits_final.txt
+# Inputs are the files the original scripts read.
+additional_hmms:
+  names_file: ../reference/all_additional_hmms_v4_names.txt
+  info_file: ../reference/additional_hmms_info.tsv
+  domtblout_dir: ../../../data/additional_hmms/domtblout.out.all_additional_hmms_v4
+  domtblout_suffix: .all_additional_hmms_v4.domtblout
+  cov_threshold: 80
+  ncores: 8
+  out_file: /private/tmp/claude-501/-Users-ukaraoz-Work-EastRiver-synthesis-scripts-neon-manuscript/3362145f-3e4e-4502-87a0-18f6746dc82c/scratchpad/genome_traits_check/genome2additionaltraits.tsv
+
+trait_matrix:
+  microtrait_tables_dir: ../../../data/microtrait_pooled_bins_comp50cont25_wneoncoassembly
+  taxonomy_files: [../../../data/gtdbtk.ar53bac120.summary.tsv]
+  amopmo_file: ../../../data/bin2amopmo.txt
+  final_columns_file: ../reference/microtrait_final_columns.txt
+  out_dir: /private/tmp/claude-501/-Users-ukaraoz-Work-EastRiver-synthesis-scripts-neon-manuscript/3362145f-3e4e-4502-87a0-18f6746dc82c/scratchpad/genome_traits_check

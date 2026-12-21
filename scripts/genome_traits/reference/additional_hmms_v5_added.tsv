@@ -1,0 +1,29 @@
+ko	name	tier	gene
+K28504	K28504	1	amoA, ammonia monooxygenase subunit A
+K10944	K10944_pmoA	1	pmoA, methane monooxygenase subunit A (2026 model; v4 K10944 is the older amoA/pmoA model)
+K16157	K16157	1	mmoX, sMMO hydroxylase alpha
+K16158	K16158	1	mmoY, sMMO hydroxylase beta
+K16159	K16159	1	mmoZ, sMMO hydroxylase gamma
+K16161	K16161	1	mmoC, sMMO reductase
+K18223	K18223	2	prmA, propane 2-monooxygenase large subunit
+K18224	K18224	2	prmC, propane 2-monooxygenase small subunit
+K18225	K18225	2	prmB, propane monooxygenase reductase
+K18226	K18226	2	prmD, propane monooxygenase coupling protein
+K16249	K16249	2	dmpK, phenol/toluene 2-monooxygenase P0
+K16243	K16243	2	dmpL, phenol/toluene 2-monooxygenase P1
+K16244	K16244	2	dmpM, phenol/toluene 2-monooxygenase P2
+K16242	K16242	2	dmpN, phenol/toluene 2-monooxygenase P3 (large hydroxylase subunit)
+K16245	K16245	2	dmpO, phenol/toluene 2-monooxygenase P4
+K16246	K16246	2	dmpP, phenol/toluene 2-monooxygenase P5 (reductase)
+K15760	K15760	2	tmoA, toluene monooxygenase protein A
+K15761	K15761	2	tmoB, toluene monooxygenase protein B
+K15762	K15762	2	tmoC, toluene monooxygenase ferredoxin
+K15763	K15763	2	tmoD, toluene monooxygenase protein D
+K15764	K15764	2	tmoE, toluene monooxygenase protein E
+K15765	K15765	2	tmoF, toluene monooxygenase reductase
+K22353	K22353	2	alkene monooxygenase alpha subunit
+K22354	K22354	2	alkene monooxygenase beta subunit
+K22355	K22355	2	alkene monooxygenase coupling protein
+K22356	K22356	2	alkene monooxygenase reductase
+K21317	K21317	2	butane monooxygenase alpha subunit
+K21321	K21321	2	butane monooxygenase regulatory protein
