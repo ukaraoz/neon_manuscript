@@ -16,23 +16,27 @@
 ###   kept, after the same check (dates compared as dates: the plots file writes the year with two digits).
 ### Changes to values (as in read_biogeoremote() in ../misc.R): Lidar_TWI_x5 = Inf -> NA (one site, a flow-accumulation
 ###   divide by zero).
-### Columns (names, long names and units from biogeo-remote-variables.xlsx in the same raw folder; blank = not recorded there).
+### Columns (names, long names and units from data/ER18/ER_2018_NEON_variables.xlsx, the corrected dictionary built by
+###   make_er18_variables.R; blank = not recorded there).
 ###   x5 / x9: computed over a 5 x 5 or 9 x 9 cell window.
-###   Lidar_Aspect_x5/_x9       aspect
+###   Lidar_Aspect_x5/_x9       aspect, degree
 ###   Lidar_Curv_x5/_x9         curvature
-###   Lidar_Elevation           elevation
-###   Lidar_FlowAcc_x5/_x9      flow accumulation
+###   Lidar_Elevation           elevation, m
+###   Lidar_FlowAcc_x5/_x9      flow accumulation, cells
 ###   Lidar_SlopeDeg_x5/_x9     slope, degree
-###   Lidar_Srad                solar radiation (irradiance), kW m-2; estimated over the watershed to replace aspect
+###   Lidar_Srad                solar radiation, Wh m-2 (insolation over a period not documented; the original dictionary
+###                             said kW m-2, which the values rule out); estimated over the watershed to replace aspect
 ###   Lidar_TPI_x5/_x9          topographic position index
 ###   Lidar_TWI_x5/_x9          topographic wetness index
-###   Lidar_UPslope_x5/_x9      upslope area
-###   Lidar_chm_mosaic          canopy height model mosaic
+###   Lidar_UPslope_x5/_x9      upslope area, cells; identical to Lidar_FlowAcc_x5/_x9 at every site
+###   Lidar_chm_mosaic          canopy height model mosaic, m
 ###   Spectr_C                  canopy C, % weight          Spectr_CN     C:N, molar ratio
-###   Spectr_LC_map             land cover map class        Spectr_LMA    leaf mass per area, g m-2
-###   Spectr_LWC                leaf water content, %       Spectr_N_leaf leaf N, % weight
+###   Spectr_LC_map             land cover class code*       Spectr_LMA    leaf mass per area, g m-2
+###   Spectr_LWC                leaf water content, unit?** Spectr_N_leaf leaf N, % weight
 ###   Spectr_NDNI, Spectr_NDVI, Spectr_NDWI, Spectr_RENDVI  normalized difference nitrogen, vegetation, water and red-edge
 ###                             vegetation indices
+###   * codes 41-73 = Class_genus of neon_classes_reference_hyper_lidar.csv; 0 and 30 not in that file
+###   ** the original dictionary said %, but values run 173-5,260; unit unknown
 ### Usage: Rscript scripts/make_er18_remote_sensing.R
 suppressPackageStartupMessages({ library(data.table); library(jsonlite) })
 

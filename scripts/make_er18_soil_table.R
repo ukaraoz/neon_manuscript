@@ -15,7 +15,7 @@
 ###         data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.source.json: inputs and their MD5s, counts
 ### Checks: the same 438 SampleSiteCodes in the site and soil files, no duplicates; latitude/longitude, sampling area agree
 ###   between the site file and the soil file (numbers compared as numbers)
-### Units (from read.me_biogeochem.txt and the ESS-DIVE data dictionary): bulk density g cm-3; water content vol/vol;
+### Units (from data/ER18/ER_2018_NEON_variables.xlsx, the corrected data dictionary; N is total soil nitrogen): bulk density g cm-3; water content vol/vol;
 ###   microbial biomass C and N, extractable organic C and N, nitrate, ammonium, DIN, DON ug per g dry soil;
 ###   DNA yield ng per ul; TOC400, ROC, TIC, TOC, TC, N and loss on ignition %; pH unitless
 ### Usage: Rscript scripts/make_er18_soil_table.R

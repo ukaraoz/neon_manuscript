@@ -16,7 +16,7 @@
 ###   kept, after the same check (dates compared as dates: the plots file writes the year with two digits).
 ### Changes to values (as in read_biogeoremote() in ../misc.R): Genus "Artemisia " -> "Artemisia" (trailing space, 3 sites),
 ###   and the double space this left in PlantGenusSpecies. "Tridentata" (capital T, same sites) is left as in the raw file.
-### Units: d15N, d13C per mil; Leaf_N_weight_percent, Leaf_C_weight_percent %; CN unitless; Bare, NPV (non-photosynthetic
+### Units: d15N, d13C per mil; Leaf_N_weight_percent, Leaf_C_weight_percent %; CN molar C:N ratio (= mass C/N x 14/12 at every site); Bare, NPV (non-photosynthetic
 ###   vegetation), PV (photosynthetic vegetation) and FractionalCover % cover; Leaf_LMA_gm2 leaf mass per area g m-2;
 ###   Leaf_LWC_per leaf water content %
 ### Usage: Rscript scripts/make_er18_leaf_traits.R
