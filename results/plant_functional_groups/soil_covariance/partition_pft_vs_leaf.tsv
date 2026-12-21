@@ -1,0 +1,29 @@
+groups	variable	label	n	group_only	shared	leaf_only	unexplained
+"PFT"	"all"	"All 13 (RDA)"	383	0.046	0.0344	0.0213	0.8983
+"PFT"	"bd"	"Bulk density"	413	0.1072	0.0876	0.0158	0.7894
+"PFT"	"vwc"	"Water content"	410	0.1797	0.0067	0.0111	0.8026
+"PFT"	"mbc"	"Microbial C"	418	0.0253	0.0095	0.0052	0.96
+"PFT"	"mbn"	"Microbial N"	418	0.0456	-0.0125	0.027	0.9399
+"PFT"	"doc"	"Extractable org. C"	418	0.0033	0.1171	0.0055	0.8741
+"PFT"	"tn_ext"	"Total extractable N"	418	0.0111	0.0104	0.0178	0.9607
+"PFT"	"no3"	"Nitrate"	418	0.0863	0.1283	0.09	0.6954
+"PFT"	"nh4"	"Ammonium"	418	0.0279	-0.0143	0.0295	0.9569
+"PFT"	"don"	"Dissolved org. N"	418	0.0315	0.0216	0.0063	0.9406
+"PFT"	"ph"	"pH"	407	0.0329	-0.0085	0.0461	0.9296
+"PFT"	"toc"	"TOC"	417	0.0327	0.1047	0.0169	0.8457
+"PFT"	"tic"	"TIC"	417	-0.0025	0.0043	0.011	0.9872
+"PFT"	"n"	"Total N"	416	-0.0081	0.0124	0.0033	0.9924
+"Fine PFT + tree sp."	"all"	"All 13 (RDA)"	383	0.0607	0.0422	0.0135	0.8836
+"Fine PFT + tree sp."	"bd"	"Bulk density"	413	0.1276	0.1036	-3e-04	0.7691
+"Fine PFT + tree sp."	"vwc"	"Water content"	410	0.2159	0.0068	0.0109	0.7663
+"Fine PFT + tree sp."	"mbc"	"Microbial C"	418	0.0309	0.018	-0.0033	0.9545
+"Fine PFT + tree sp."	"mbn"	"Microbial N"	418	0.0689	-8e-04	0.0152	0.9167
+"Fine PFT + tree sp."	"doc"	"Extractable org. C"	418	0.0025	0.1193	0.0033	0.875
+"Fine PFT + tree sp."	"tn_ext"	"Total extractable N"	418	0.0129	0.0206	0.0075	0.959
+"Fine PFT + tree sp."	"no3"	"Nitrate"	418	0.1018	0.1238	0.0945	0.6799
+"Fine PFT + tree sp."	"nh4"	"Ammonium"	418	0.0389	0.0029	0.0123	0.9459
+"Fine PFT + tree sp."	"don"	"Dissolved org. N"	418	0.033	0.029	-0.001	0.9391
+"Fine PFT + tree sp."	"ph"	"pH"	407	0.0554	0.0029	0.0347	0.9071
+"Fine PFT + tree sp."	"toc"	"TOC"	417	0.037	0.1128	0.0089	0.8413
+"Fine PFT + tree sp."	"tic"	"TIC"	417	0.0226	0.0118	0.0035	0.9621
+"Fine PFT + tree sp."	"n"	"Total N"	416	0.016	0.0164	-7e-04	0.9683

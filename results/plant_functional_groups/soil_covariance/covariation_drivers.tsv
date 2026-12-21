@@ -1,0 +1,20 @@
+set	variable	label	coinertia_r	lo	hi	cross_r	rcca_r	scca_weight	scca_freq
+"Leaf traits"	"leaf_C"	"Leaf C"	-0.325	-0.44	-0.204	-0.201	-0.399	0	0
+"Leaf traits"	"leaf_N"	"Leaf N"	0.922	0.902	0.938	0.495	0.924	0.828	0.986
+"Leaf traits"	"leaf_CN"	"Leaf C:N"	-0.966	-0.972	-0.957	-0.494	-0.927	-0.179	0.992
+"Leaf traits"	"d13C"	"Leaf d13C"	-0.133	-0.268	0.021	-0.041	0.022	0	0
+"Leaf traits"	"LMA"	"Leaf mass per area"	-0.953	-0.963	-0.939	-0.505	-0.9	-0.226	0.992
+"Leaf traits"	"LWC"	"Leaf water content"	0.923	0.894	0.942	0.504	0.923	0.481	0.988
+"Soil"	"bd"	"Bulk density"	0.756	0.58	0.83	0.329	0.517	0.21	1
+"Soil"	"vwc"	"Water content"	-0.119	-0.331	0.153	0.116	0.172	0	0.026
+"Soil"	"mbc"	"Microbial C"	-0.136	-0.42	0.204	0.047	0.09	0	0.008
+"Soil"	"mbn"	"Microbial N"	-0.356	-0.551	-0.027	-0.078	-0.095	0	0.008
+"Soil"	"doc"	"Extractable org. C"	-0.691	-0.772	-0.556	-0.346	-0.514	-0.319	1
+"Soil"	"tn_ext"	"Total extractable N"	-0.48	-0.692	-0.182	-0.105	-0.129	0	0.006
+"Soil"	"no3"	"Nitrate"	0.519	0.344	0.676	0.384	0.672	0.783	0.996
+"Soil"	"nh4"	"Ammonium"	-0.108	-0.261	0.095	-0.027	0.005	0	0.002
+"Soil"	"don"	"Dissolved org. N"	-0.514	-0.692	-0.243	-0.15	-0.22	0	0.054
+"Soil"	"ph"	"pH"	0.124	-0.089	0.351	0.078	0.117	0	0.02
+"Soil"	"toc"	"TOC"	-0.76	-0.84	-0.555	-0.353	-0.547	-0.491	1
+"Soil"	"tic"	"TIC"	-0.157	-0.344	0.098	-0.06	-0.101	0	0.004
+"Soil"	"n"	"Total N"	-0.062	-0.282	0.212	0.149	0.256	0	0.084

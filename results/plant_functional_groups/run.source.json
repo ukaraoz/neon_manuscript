@@ -1,6 +1,6 @@
 {
   "script": "scripts/er18_plant_functional_groups.R",
-  "run": "2026-12-20T21:28:21-0800",
+  "run": "2026-12-20T22:28:31-0800",
   "inputs": {
     "vegetation": {
       "path": "data/ER18/ER_2018_NEON_vegetation.csv",

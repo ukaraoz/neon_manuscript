@@ -1,0 +1,14 @@
+analysis	statistic	space_not_removed	space_removed	p	p_space_removed
+"Co-inertia"	"RV"	0.119	0.1142	0.001	0.001
+"Co-inertia"	"Standardized RV"	28.9245	27.5775	NA	NA
+"Co-inertia"	"Share of co-inertia, axis 1"	0.9284	0.9612	NA	NA
+"Co-inertia"	"Share of co-inertia, axis 2"	0.0473	0.0228	NA	NA
+"Co-inertia"	"Correlation of paired axis-1 scores"	0.5333	0.5319	NA	NA
+"Regularized CCA"	"First canonical r, in-sample"	0.6327	0.6237	NA	NA
+"Regularized CCA"	"First canonical r, cross-validated"	0.5968	0.5751	0.001	0.001
+"Regularized CCA"	"Shrinkage leaf"	0.2	0	NA	NA
+"Regularized CCA"	"Shrinkage soil"	0	0	NA	NA
+"Regularized CCA"	"Permutation p (cross-validated r)"	0.001	0.001	NA	NA
+"Sparse CCA"	"First canonical r"	0.5277	NA	NA	NA
+"Sparse CCA"	"Leaf traits kept"	4	NA	NA	NA
+"Sparse CCA"	"Soil variables kept"	4	NA	NA	NA

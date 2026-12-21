@@ -1,0 +1,30 @@
+{
+  "script": "scripts/er18_pft_soil_variance.R",
+  "run": "2026-12-21T00:14:12-0800",
+  "inputs": {
+    "soil": {
+      "path": "results/soil_variance_pca/soil_qc_transformed.tsv",
+      "md5": "86008a84e329360f3da590305b631daf"
+    },
+    "pft": {
+      "path": "results/plant_functional_groups/plant_functional_groups.tsv",
+      "md5": "e66168f05b6b25d5f2bc52d8554b4e28"
+    },
+    "leaf": {
+      "path": "data/ER18/ER_2018_NEON_leaf-traits.csv",
+      "md5": "c79cb6c078dd7b4875696a1ba0852de1"
+    },
+    "coords": {
+      "path": "data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.csv",
+      "md5": "7bd3b38baad1b13a55e792c4a42d0652"
+    }
+  },
+  "sites": 428,
+  "sites_rda": 383,
+  "sites_association": 374,
+  "pcnm_selected": ["PCNM1", "PCNM4", "PCNM31", "PCNM5", "PCNM2", "PCNM3", "PCNM29", "PCNM6", "PCNM34", "PCNM7", "PCNM36", "PCNM11", "PCNM9"],
+  "R": "R version 4.4.0 (2024-04-24)",
+  "vegan": "2.6.10",
+  "ade4": "1.7.23",
+  "FactoMineR": "2.11"
+}

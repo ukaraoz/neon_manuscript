@@ -1,0 +1,8 @@
+predictor_set	group	terms	model_df	sites
+"PFT"	"Groups"	"pft"	6	428
+"Fine PFT"	"Groups"	"pft_fine"	10	428
+"Fine PFT + tree sp."	"Groups"	"pft_fine_tree"	12	428
+"Leaf traits"	"Leaf traits"	"leaf_C + leaf_N + leaf_CN + d13C + LMA + LWC"	6	428
+"PFT + leaf traits"	"Both"	"pft + leaf_C + leaf_N + leaf_CN + d13C + LMA + LWC"	12	428
+"Fine PFT + tree sp. + leaf traits"	"Both"	"pft_fine_tree + leaf_C + leaf_N + leaf_CN + d13C + LMA + LWC"	18	428
+"Species"	"Reference"	"species"	67	428

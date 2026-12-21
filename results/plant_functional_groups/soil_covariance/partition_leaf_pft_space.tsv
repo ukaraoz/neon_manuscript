@@ -1,0 +1,9 @@
+fraction	adj_r2
+"Leaf only"	0.0064
+"PFT only"	0.0434
+"Space only"	0.1105
+"Leaf + PFT"	0.0364
+"PFT + space"	0.0035
+"Leaf + space"	0.0141
+"Leaf + PFT + space"	-2e-04
+"Unexplained"	0.7859
