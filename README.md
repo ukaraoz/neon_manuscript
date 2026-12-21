@@ -155,7 +155,7 @@ representation of microbial genomes. *Frontiers in Bioinformatics*, 2. https://d
   - The genomes are **not dereplicated** (see above).
   - The methanotrophy column built from sMMO genes (`mmoXYZCD`) was mislabelled "anaerobic methane oxidation pathway".
     It was renamed "soluble methane monooxygenase (sMMO)" on 2026-11-15 (sMMO is aerobic), in
-    `prepare_analysis_inputs_traits.R`, `bins_biclustering.R` and the headers of `bins2traits_final.txt`/`.xls`,
+    `prepare_analysis_inputs_traits.R` and the headers of `bins2traits_final.txt`/`.xls`,
     `bins2traits_final_temp.xls` and `bins2traits_final_wcoverage.txt`. A real anaerobic methane oxidation trait
     (ANME reverse methanogenesis; NC10 with an NO-dismutase HMM) is still to be built.
 - **Companions:**
