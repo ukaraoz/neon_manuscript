@@ -1,0 +1,8 @@
+variable	sites	both	identical	differ	max_abs_diff	r	repo_only	essdive_only
+"Leaf N (%)"	"all"	434	433	1	0.155	1	0	2
+"Leaf C (%)"	"all"	434	433	1	0.72	0.9999	0	2
+"Leaf d13C"	"all"	434	433	1	0.045	1	0	2
+"LMA (g/m2)"	"trees and shrubs"	232	232	0	0.05	1	0	2
+"LWC (%)"	"trees and shrubs"	232	232	0	0.05	1	0	4
+"LMA (g/m2)"	"meadow, vs cover-weighted species mean"	196	28	168	47.547	0.9529	6	0
+"LWC (%)"	"meadow, vs cover-weighted species mean"	200	7	193	11.438	0.9805	2	0

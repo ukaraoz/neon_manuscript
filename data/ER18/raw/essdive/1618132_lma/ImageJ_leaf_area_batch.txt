@@ -1,0 +1,36 @@
+macro "Leaf batch [b]" {
+  dir1 = getDirectory("Choose Source Directory ");
+  outputDir = getDirectory("Choose Output Directory ");
+  list = getFileList(dir1);
+  for (i=0; i<list.length; i++) {
+     showProgress(i+1, list.length);
+	open(dir1+list[i]);
+	leafArea(dir1+list[i], outputDir+list[i]);
+	close(); 
+     
+  }
+}
+
+macro "Leaf area [a]" 
+{
+leafArea();
+}
+
+function leafArea(filename, saveFilename) {
+var dpi = 300;
+var pixelsPerCentimeter = dpi / 2.54; // 300 dpi
+run("Clear Results");
+run("Set Scale...", "distance=" + pixelsPerCentimeter + " known=1 pixel=1 unit=cm");
+run("Subtract Background...", "rolling=800 light");
+run("Make Binary");
+//run("Fill Holes");
+run("Create Selection");
+run("Set Measurements...", "area redirect=None decimal=3");
+run("Analyze Particles...", "size=0-Infinity circularity=0.00-1.00 show=Nothing display clear");
+waitForUser("Manual Change", "Manual change");
+run("Summarize");
+var area = getResult("Area"); // this will get the last line of the results, the max
+getStatistics(area);
+print(getTitle(), area);
+saveAs("results", saveFilename+"_results.txt");
+}
