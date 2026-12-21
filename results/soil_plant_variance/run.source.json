@@ -1,0 +1,26 @@
+{
+  "script": "scripts/er18_soil_plant_variance.R",
+  "run": "2026-12-20T20:45:32-0800",
+  "inputs": {
+    "soil": {
+      "path": "results/soil_variance_pca/soil_qc_transformed.tsv",
+      "md5": "86008a84e329360f3da590305b631daf"
+    },
+    "vegetation": {
+      "path": "data/ER18/ER_2018_NEON_vegetation.csv",
+      "md5": "196157dce168a134bcc2b1027a987077"
+    },
+    "plant_traits": {
+      "path": "data/ER18/ER_2018_NEON_plant-traits.tsv",
+      "md5": "a7e681e953d4f5b761f50b39eee87049"
+    },
+    "leaf": {
+      "path": "data/ER18/ER_2018_NEON_leaf-traits.csv",
+      "md5": "c79cb6c078dd7b4875696a1ba0852de1"
+    }
+  },
+  "sites": 404,
+  "sites_multivariate": 363,
+  "R": "R version 4.4.0 (2024-04-24)",
+  "vegan": "2.6.10"
+}

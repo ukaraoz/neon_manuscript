@@ -1,0 +1,11 @@
+categorization	group	terms	groups_or_predictors	sites
+"Vegetation type"	"Vegetation"	"vegetation"	3	404
+"Family"	"Taxonomy"	"family"	25	404
+"Genus"	"Taxonomy"	"genus"	53	404
+"Species"	"Taxonomy"	"species"	65	404
+"Growth form"	"Functional type"	"growth_form"	5	404
+"Leaf habit"	"Functional type"	"leaf_habit"	3	404
+"Mycorrhizal type"	"Functional type"	"mycorrhiza"	5	404
+"N fixation"	"Functional type"	"n_fixing"	2	404
+"All four functional"	"Functional type"	"growth_form + leaf_habit + mycorrhiza + n_fixing"	4	404
+"Leaf properties"	"Leaf"	"leaf_C + leaf_N + leaf_CN + d13C + LMA + LWC"	6	404

@@ -1,0 +1,409 @@
+taxon	trait	value	method	source	basis	n_records	detail
+Abies lasiocarpa	leaf_habit	evergreen	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: Yes
+Abies lasiocarpa	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	8	EcM 8
+Abies lasiocarpa	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Abies lasiocarpa	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Abies lasiocarpa	usda_growth_rate	Slow	documented	USDA PLANTS characteristics	usda	NA	NA
+Abies lasiocarpa	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Agastache urticifolia	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Agastache urticifolia	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	669	AM 593, NM 61, other 12, EcM 2, ErM 1
+Agastache urticifolia	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Agastache urticifolia	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Agastache urticifolia	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Agastache urticifolia	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Anemone multifida	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Anemone multifida	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	56	AM 51, NM 3, other 2
+Anemone multifida	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Anemone multifida	usda_cn_ratio	Low	documented	USDA PLANTS characteristics	usda	NA	NA
+Anemone multifida	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Anemone multifida	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Aquilegia coerulea var. coerulea	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Aquilegia coerulea var. coerulea	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	10	AM 10
+Aquilegia coerulea var. coerulea	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Aquilegia coerulea var. coerulea	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Aquilegia coerulea var. coerulea	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Aquilegia coerulea var. coerulea	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Arnica mollis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Arnica mollis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	10	AM 10
+Arnica mollis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Arnica mollis	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Arnica mollis	usda_growth_rate	Slow	documented	USDA PLANTS characteristics	usda	NA	NA
+Arnica mollis	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Artemisia dracunculus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Artemisia dracunculus	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	6	AM 6
+Artemisia dracunculus	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Artemisia dracunculus	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Artemisia dracunculus	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Artemisia dracunculus	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Artemisia tridentata	leaf_habit	evergreen	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: Yes
+Artemisia tridentata	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	3	AM 3
+Artemisia tridentata	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Artemisia tridentata	usda_cn_ratio	Low	documented	USDA PLANTS characteristics	usda	NA	NA
+Artemisia tridentata	usda_growth_rate	Slow	documented	USDA PLANTS characteristics	usda	NA	NA
+Artemisia tridentata	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Bromus inermis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Bromus inermis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	16	AM 14, NM 2
+Bromus inermis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Bromus inermis	usda_cn_ratio	Low	documented	USDA PLANTS characteristics	usda	NA	NA
+Bromus inermis	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Bromus inermis	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Caltha leptosepala	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Caltha leptosepala	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	33	AM 25, NM 8
+Caltha leptosepala	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Caltha leptosepala	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Caltha leptosepala	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Caltha leptosepala	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Carex	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Carex	mycorrhizal_type	NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	582	NM 401, AM 166, other 15, notEcM 1
+Carex	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Carex	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Carex	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Carex	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Carex hoodii	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Carex hoodii	mycorrhizal_type	NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	582	NM 401, AM 166, other 15, notEcM 1
+Carex hoodii	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Carex hoodii	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Carex hoodii	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Carex hoodii	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Chamerion angustifolium ssp. circumvagum	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Chamerion angustifolium ssp. circumvagum	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	160	AM 130, NM 28, other 2, notEcM 1
+Chamerion angustifolium ssp. circumvagum	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Chamerion angustifolium ssp. circumvagum	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Chamerion angustifolium ssp. circumvagum	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Chamerion angustifolium ssp. circumvagum	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Corydalis caseana	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Corydalis caseana	mycorrhizal_type	AM/NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	18	AM 9, NM 9
+Corydalis caseana	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Corydalis caseana	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Corydalis caseana	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Corydalis caseana	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Dasiphora fruticosa	leaf_habit	NA	documented	rule: Pinaceae (not Larix) and Cupressaceae are evergreen	none	NA	NA
+Dasiphora fruticosa	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	7	AM 7, notEcM 1
+Dasiphora fruticosa	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Dasiphora fruticosa	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Dasiphora fruticosa	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Dasiphora fruticosa	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Delphinium barbeyi	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Delphinium barbeyi	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	10	AM 9, NM 1
+Delphinium barbeyi	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Delphinium barbeyi	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Delphinium barbeyi	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Delphinium barbeyi	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Deschampsia cespitosa	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Deschampsia cespitosa	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	36	AM 32, NM 4
+Deschampsia cespitosa	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Deschampsia cespitosa	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Deschampsia cespitosa	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Deschampsia cespitosa	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Elymus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Elymus	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	94	AM 84, NM 10
+Elymus	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Elymus	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Elymus	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Elymus	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Erigeron speciosus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Erigeron speciosus	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	68	AM 60, NM 6, other 2
+Erigeron speciosus	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Erigeron speciosus	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Erigeron speciosus	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Erigeron speciosus	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Festuca thurberi	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Festuca thurberi	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	286	AM 261, NM 23, other 2
+Festuca thurberi	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Festuca thurberi	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Festuca thurberi	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Festuca thurberi	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Fragaria virginiana	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Fragaria virginiana	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	4	AM 3, NM 1
+Fragaria virginiana	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Fragaria virginiana	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Fragaria virginiana	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Fragaria virginiana	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Frasera speciosa	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Frasera speciosa	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	182	AM 157, NM 17, other 7, OM 1
+Frasera speciosa	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Frasera speciosa	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Frasera speciosa	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Frasera speciosa	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Geranium richardsonii	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Geranium richardsonii	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	119	AM 107, NM 12, notEcM 1
+Geranium richardsonii	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Geranium richardsonii	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Geranium richardsonii	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Geranium richardsonii	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Geum rossii	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Geum rossii	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	6	AM 5, NM 1
+Geum rossii	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Geum rossii	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Geum rossii	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Geum rossii	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Helianthella quinquenervis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Helianthella quinquenervis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	2698	AM 2389, NM 157, EcM 89, EcM-AM 37, other 24, ErM 2
+Helianthella quinquenervis	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Helianthella quinquenervis	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Helianthella quinquenervis	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Helianthella quinquenervis	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Heliomeris multiflora	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Heliomeris multiflora	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	2698	AM 2389, NM 157, EcM 89, EcM-AM 37, other 24, ErM 2
+Heliomeris multiflora	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Heliomeris multiflora	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Heliomeris multiflora	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Heliomeris multiflora	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Heracleum maximum	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Heracleum maximum	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	22	AM 22
+Heracleum maximum	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Heracleum maximum	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Heracleum maximum	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Heracleum maximum	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Heterotheca villosa	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Heterotheca villosa	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	2698	AM 2389, NM 157, EcM 89, EcM-AM 37, other 24, ErM 2
+Heterotheca villosa	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Heterotheca villosa	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Heterotheca villosa	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Heterotheca villosa	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Hymenoxys hoopesii	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Hymenoxys hoopesii	mycorrhizal_type	NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	3	NM 2, AM 1
+Hymenoxys hoopesii	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Hymenoxys hoopesii	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Hymenoxys hoopesii	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Hymenoxys hoopesii	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Iris missouriensis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Iris missouriensis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	39	AM 32, NM 6, other 1
+Iris missouriensis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Iris missouriensis	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Iris missouriensis	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Iris missouriensis	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Juncus arcticus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Juncus arcticus	mycorrhizal_type	NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	133	NM 69, AM 60, other 4
+Juncus arcticus	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Juncus arcticus	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Juncus arcticus	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Juncus arcticus	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Juniperus communis	leaf_habit	evergreen	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: Yes
+Juniperus communis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	47	AM 39, EcM 7, notEcM 1, other 1
+Juniperus communis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Juniperus communis	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Juniperus communis	usda_growth_rate	Slow	documented	USDA PLANTS characteristics	usda	NA	NA
+Juniperus communis	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Lathyrus lanszwertii	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Lathyrus lanszwertii	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	71	AM 65, NM 6
+Lathyrus lanszwertii	n_fixing	yes	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Lathyrus lanszwertii	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lathyrus lanszwertii	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lathyrus lanszwertii	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Ligusticum porteri	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Ligusticum porteri	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	485	AM 440, NM 38, other 5, EcM 2
+Ligusticum porteri	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Ligusticum porteri	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Ligusticum porteri	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Ligusticum porteri	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lonicera involucrata var. involucrata	leaf_habit	NA	documented	rule: Pinaceae (not Larix) and Cupressaceae are evergreen	none	NA	NA
+Lonicera involucrata var. involucrata	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	72	AM 63, NM 8, notEcM 2, EcM-AM 1
+Lonicera involucrata var. involucrata	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Lonicera involucrata var. involucrata	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lonicera involucrata var. involucrata	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lonicera involucrata var. involucrata	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lupinus argenteus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Lupinus argenteus	mycorrhizal_type	AM/NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	8	AM 4, NM 4
+Lupinus argenteus	n_fixing	yes	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: Low
+Lupinus argenteus	usda_cn_ratio	Low	documented	USDA PLANTS characteristics	usda	NA	NA
+Lupinus argenteus	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Lupinus argenteus	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Lupinus bakeri	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Lupinus bakeri	mycorrhizal_type	AM/NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	8	AM 4, NM 4
+Lupinus bakeri	n_fixing	yes	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Lupinus bakeri	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lupinus bakeri	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Lupinus bakeri	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Mertensia ciliata	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Mertensia ciliata	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	4	AM 4
+Mertensia ciliata	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Mertensia ciliata	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Mertensia ciliata	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Mertensia ciliata	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Mertensia lanceolata	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Mertensia lanceolata	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	4	AM 4
+Mertensia lanceolata	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Mertensia lanceolata	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Mertensia lanceolata	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Mertensia lanceolata	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Osmorhiza occidentalis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Osmorhiza occidentalis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	3	AM 3
+Osmorhiza occidentalis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Osmorhiza occidentalis	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Osmorhiza occidentalis	usda_growth_rate	Slow	documented	USDA PLANTS characteristics	usda	NA	NA
+Osmorhiza occidentalis	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Picea engelmannii	leaf_habit	evergreen	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: Yes
+Picea engelmannii	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	7	EcM 7
+Picea engelmannii	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Picea engelmannii	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Picea engelmannii	usda_growth_rate	Slow	documented	USDA PLANTS characteristics	usda	NA	NA
+Picea engelmannii	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Pinus contorta	leaf_habit	evergreen	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: Yes
+Pinus contorta	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	9	EcM 8, AM 1
+Pinus contorta	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Pinus contorta	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Pinus contorta	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Pinus contorta	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Populus tremuloides	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Populus tremuloides	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	15	EcM 12, EcM-AM 2, AM 1
+Populus tremuloides	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Populus tremuloides	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Populus tremuloides	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Populus tremuloides	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Potentilla pulcherrima	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Potentilla pulcherrima	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	145	AM 130, NM 8, other 4, EcM 3, notEcM 1
+Potentilla pulcherrima	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Potentilla pulcherrima	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Potentilla pulcherrima	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Potentilla pulcherrima	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Pyrrocoma crocea	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Pyrrocoma crocea	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	2698	AM 2389, NM 157, EcM 89, EcM-AM 37, other 24, ErM 2
+Pyrrocoma crocea	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Pyrrocoma crocea	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Pyrrocoma crocea	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Pyrrocoma crocea	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Rhodiola integrifolia	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Rhodiola integrifolia	mycorrhizal_type	NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	7	NM 5, AM 2
+Rhodiola integrifolia	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Rhodiola integrifolia	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Rhodiola integrifolia	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Rhodiola integrifolia	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Ribes montigenum	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Ribes montigenum	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	47	AM 39, EcM 4, NM 4, notEcM 1
+Ribes montigenum	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Ribes montigenum	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Ribes montigenum	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Ribes montigenum	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Rubus idaeus	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Rubus idaeus	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	27	AM 20, NM 7
+Rubus idaeus	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Rubus idaeus	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Rubus idaeus	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Rubus idaeus	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Rumex densiflorus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Rumex densiflorus	mycorrhizal_type	NM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	100	NM 50, AM 49, EcM 1
+Rumex densiflorus	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Rumex densiflorus	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Rumex densiflorus	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Rumex densiflorus	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix	leaf_habit	deciduous	documented	USDA PLANTS characteristics	genus	NA	USDA Leaf Retention of Salix boothii, Salix brachycarpa, Salix drummondiana, Salix glauca, Salix planifolia
+Salix	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	384	EcM 313, AM 38, EcM-AM 14, NM 14, notEcM 7, other 5
+Salix	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Salix	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix boothii	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Salix boothii	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	384	EcM 313, AM 38, EcM-AM 14, NM 14, notEcM 7, other 5
+Salix boothii	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Salix boothii	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix boothii	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix boothii	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix brachycarpa	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Salix brachycarpa	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	384	EcM 313, AM 38, EcM-AM 14, NM 14, notEcM 7, other 5
+Salix brachycarpa	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Salix brachycarpa	usda_cn_ratio	Low	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix brachycarpa	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix brachycarpa	usda_lifespan	Short	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix drummondiana	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Salix drummondiana	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	384	EcM 313, AM 38, EcM-AM 14, NM 14, notEcM 7, other 5
+Salix drummondiana	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Salix drummondiana	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix drummondiana	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix drummondiana	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix glauca	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Salix glauca	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	14	EcM 13, EcM-AM 1, notEcM 1
+Salix glauca	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Salix glauca	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix glauca	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix glauca	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix planifolia	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Salix planifolia	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	384	EcM 313, AM 38, EcM-AM 14, NM 14, notEcM 7, other 5
+Salix planifolia	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Salix planifolia	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix planifolia	usda_growth_rate	Rapid	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix planifolia	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Salix wolfii	leaf_habit	deciduous	documented	USDA PLANTS characteristics	genus	NA	USDA Leaf Retention of Salix boothii, Salix brachycarpa, Salix drummondiana, Salix glauca, Salix planifolia
+Salix wolfii	mycorrhizal_type	EcM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	384	EcM 313, AM 38, EcM-AM 14, NM 14, notEcM 7, other 5
+Salix wolfii	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Salix wolfii	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix wolfii	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Salix wolfii	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Sambucus racemosa var. racemosa	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Sambucus racemosa var. racemosa	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	7	AM 6, EcM-AM 1
+Sambucus racemosa var. racemosa	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Sambucus racemosa var. racemosa	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Sambucus racemosa var. racemosa	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Sambucus racemosa var. racemosa	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Senecio crassulus	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Senecio crassulus	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	82	AM 70, NM 10, EcM 1, other 1
+Senecio crassulus	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Senecio crassulus	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Senecio crassulus	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Senecio crassulus	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Senecio triangularis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Senecio triangularis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	82	AM 70, NM 10, EcM 1, other 1
+Senecio triangularis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Senecio triangularis	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Senecio triangularis	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Senecio triangularis	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA
+Sibbaldia procumbens	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Sibbaldia procumbens	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	species	26	AM 24, NM 2
+Sibbaldia procumbens	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Sibbaldia procumbens	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Sibbaldia procumbens	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Sibbaldia procumbens	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Sorbus scopulina	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Sorbus scopulina	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	64	AM 47, EcM 9, NM 8, notEcM 3
+Sorbus scopulina	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Sorbus scopulina	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Sorbus scopulina	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Sorbus scopulina	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Symphoricarpos rotundifolius	leaf_habit	NA	documented	rule: Pinaceae (not Larix) and Cupressaceae are evergreen	none	NA	NA
+Symphoricarpos rotundifolius	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	5	AM 4, NM 1
+Symphoricarpos rotundifolius	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Symphoricarpos rotundifolius	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Symphoricarpos rotundifolius	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Symphoricarpos rotundifolius	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Symphyotrichum	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Symphyotrichum	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	17	AM 16, NM 1
+Symphyotrichum	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Symphyotrichum	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Symphyotrichum	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Symphyotrichum	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Thalictrum fendleri	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Thalictrum fendleri	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	44	AM 43, other 1
+Thalictrum fendleri	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Thalictrum fendleri	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Thalictrum fendleri	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Thalictrum fendleri	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Vaccinium cespitosum	leaf_habit	deciduous	documented	USDA PLANTS characteristics	usda	NA	Leaf Retention: No
+Vaccinium cespitosum	mycorrhizal_type	ErM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	224	ErM 194, AM 17, EcM 4, AM-ErM 3, EcM-ErM 3, notEcM 3, other 2, NM 1
+Vaccinium cespitosum	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Vaccinium cespitosum	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Vaccinium cespitosum	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Vaccinium cespitosum	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Valeriana occidentalis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Valeriana occidentalis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	41	AM 31, NM 10
+Valeriana occidentalis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Valeriana occidentalis	usda_cn_ratio	Medium	documented	USDA PLANTS characteristics	usda	NA	NA
+Valeriana occidentalis	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Valeriana occidentalis	usda_lifespan	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Veratrum tenuipetalum	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Veratrum tenuipetalum	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	genus	26	AM 26
+Veratrum tenuipetalum	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Veratrum tenuipetalum	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Veratrum tenuipetalum	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Veratrum tenuipetalum	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Wyethia	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Wyethia	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	2698	AM 2389, NM 157, EcM 89, EcM-AM 37, other 24, ErM 2
+Wyethia	n_fixing	no	documented	rule: Fabaceae and actinorhizal genera fix N	rule	NA	NA
+Wyethia	usda_cn_ratio	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Wyethia	usda_growth_rate	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Wyethia	usda_lifespan	NA	documented	USDA PLANTS characteristics	none	NA	NA
+Wyethia amplexicaulis	leaf_habit	herbaceous	documented	plant table growth_form (USDA growth habit)	growth_form	NA	NA
+Wyethia amplexicaulis	mycorrhizal_type	AM	documented	FungalRoot (Soudzilovskaia et al. 2020), GBIF dataset 744edc21-8dd2-474e-8a0b-b8c3d56a3c2d	family	2698	AM 2389, NM 157, EcM 89, EcM-AM 37, other 24, ErM 2
+Wyethia amplexicaulis	n_fixing	no	documented	USDA PLANTS characteristics	usda	NA	Nitrogen Fixation: None
+Wyethia amplexicaulis	usda_cn_ratio	High	documented	USDA PLANTS characteristics	usda	NA	NA
+Wyethia amplexicaulis	usda_growth_rate	Moderate	documented	USDA PLANTS characteristics	usda	NA	NA
+Wyethia amplexicaulis	usda_lifespan	Long	documented	USDA PLANTS characteristics	usda	NA	NA

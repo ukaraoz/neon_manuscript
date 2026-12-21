@@ -2,7 +2,8 @@
 ### Input:  data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.csv (make_er18_soil_table.R), 438 sites
 ###         data/ER18/ER_2018_NEON_leaf-traits.csv (Vegetation.Type and Collection.Date per site)
 ###         data/ER18/ER_2018_NEON_variables.tsv (variable-class and variable-derived of the soil variables)
-### Output: results/soil_variance_pca/ (tables .tsv, figures .pdf and .png, run.source.json)
+### Output: results/soil_variance_pca/ (tables .tsv, figures .pdf and .png, run.source.json); soil_qc_transformed.tsv holds
+###         the 13 analysis variables after QC and transformation, one row per site, for er18_soil_plant_variance.R
 ###
 ### 1. QC (qc_flags.tsv lists every flag and every value changed, with the reason)
 ###    set to NA (physically impossible):
@@ -329,6 +330,7 @@ var_table = data.frame(key = names(vars), variable = unname(vars), label = unnam
   transform = ifelse(names(vars) %in% logged, ifelse(offset[names(vars)] > 0, paste0("log10(x + ", signif(offset[names(vars)], 3), ")"), "log10"), "none"),
   n = colSums(!is.na(X)), skew_raw = round(sapply(X, skew), 2), skew_transformed = round(sapply(Xt, skew), 2))
 wt(var_table, "variables.tsv")
+wt(data.frame(SampleSiteCode = soil$SampleSiteCode, Xt, check.names = FALSE), "soil_qc_transformed.tsv")   # QC applied, transformed; read by er18_soil_plant_variance.R
 Z = scale(Xt)
 keep = complete.cases(Z) & !is.na(soil$veg) & !is.na(soil$area)
 Zc = Z[keep, ]; meta = soil[keep, c("SampleSiteCode", "area", "veg", "date", "ext_N_high_group")]
@@ -339,12 +341,28 @@ cat(sprintf("QC: %d flags (%d values set to NA); complete cases for multivariate
 cm = cor(Xt, use = "pairwise.complete.obs", method = "spearman"); dimnames(cm) = list(short[colnames(cm)], short[colnames(cm)])
 ord = hclust(as.dist(1 - abs(cm)))$order
 cml = as.data.table(as.table(cm[ord, ord])); setnames(cml, c("x", "y", "rho"))
-p = ggplot(cml, aes(x, y, fill = rho)) + geom_tile(colour = "white", linewidth = 0.6) +
+# pairs discussed in CONCLUSIONS.md section 5 and Supplementary Methods, boxed by how they are interpreted
+rel = rbind(
+  data.frame(type = "Expected from soil processes", a = c("Bulk density", "Bulk density", "Bulk density", "Bulk density",
+    "Bulk density", "Bulk density", "Microbial C", "Microbial C", "Microbial N", "Microbial C", "Microbial N",
+    "Extractable org. C", "Extractable org. C", "Nitrate", "Nitrate", "Nitrate"),
+    b = c("TOC", "Microbial C", "Microbial N", "Extractable org. C", "Total extractable N", "Water content",
+    "Microbial N", "Water content", "Water content", "TOC", "TOC", "TOC", "Ammonium", "Ammonium", "pH", "Dissolved org. N")),
+  data.frame(type = "Arising from how variables are calculated", a = c("Total extractable N", "Water content", "Water content"),
+    b = c("Dissolved org. N", "Total extractable N", "Dissolved org. N")),
+  data.frame(type = "Inconsistent with expectations", a = c("Total N", "Total N"), b = c("TOC", "TIC")))
+stopifnot(all(c(rel$a, rel$b) %in% rownames(cm)))
+relm = rbind(data.frame(x = rel$a, y = rel$b, type = rel$type), data.frame(x = rel$b, y = rel$a, type = rel$type))
+relm$type = factor(relm$type, unique(rel$type))
+p = ggplot(cml, aes(x, y)) + geom_tile(aes(fill = rho), colour = "white", linewidth = 0.6) +
+  geom_tile(data = relm, aes(colour = type), fill = NA, width = 0.9, height = 0.9, linewidth = 1.1) +
   geom_text(aes(label = sprintf("%.2f", rho)), size = 2.6, colour = ink) +
   scale_fill_gradient2(low = "#257de0", mid = "#efefef", high = "#ec4647", limits = c(-1, 1), name = "Spearman rho") +
+  scale_colour_manual(values = c("#0b8a5f", "#7b4fd6", "#191919"), name = NULL) +
+  guides(colour = guide_legend(ncol = 1, override.aes = list(linewidth = 1.1), order = 2), fill = guide_colourbar(order = 1)) +
   labs(x = NULL, y = NULL, title = "Correlations among soil variables (transformed values)") +
   theme(axis.text.x = element_text(angle = 45, hjust = 1), panel.grid = element_blank())
-save_fig(p, "03_correlations", 8.5, 7.5)
+save_fig(p, "03_correlations", 9, 8)
 wt(data.frame(variable = rownames(cm), round(cm, 3), check.names = FALSE), "correlations_spearman.tsv")
 
 # ---- 3. variance analysis --------------------------------------------------------------------------------------

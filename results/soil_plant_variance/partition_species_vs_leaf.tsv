@@ -1,0 +1,15 @@
+variable	label	n	species_only	shared	leaf_only	unexplained
+"all"	"All 13 (RDA)"	363	0.0853	0.0058	0.0494	0.8595
+"bd"	"Bulk density"	391	0.1244	0.0053	0.0989	0.7714
+"vwc"	"Water content"	388	0.3351	-0.0057	0.023	0.6475
+"mbc"	"Microbial C"	395	0.0338	-0.0083	0.0169	0.9576
+"mbn"	"Microbial N"	395	0.0836	-0.0024	0.0073	0.9116
+"doc"	"Extractable org. C"	395	0.0017	-0.0049	0.1325	0.8708
+"tn_ext"	"Total extractable N"	395	-0.01	0.0046	0.0237	0.9817
+"no3"	"Nitrate"	395	0.1557	0.037	0.1804	0.6269
+"nh4"	"Ammonium"	395	0.0523	0.0262	-0.0143	0.9357
+"don"	"Dissolved org. N"	395	0.0048	-0.0019	0.0329	0.9641
+"ph"	"pH"	385	0.0842	0.0283	0.0077	0.8797
+"toc"	"TOC"	393	0.0285	0.001	0.1289	0.8416
+"tic"	"TIC"	393	0.0586	-0.0012	0.0186	0.924
+"n"	"Total N"	392	0.0567	-0.0051	0.0179	0.9305

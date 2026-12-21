@@ -1,0 +1,141 @@
+variable	label	categorization	group	n	df	adj_r2	p	q	cv_r2
+"all"	"All 13 (RDA)"	"Vegetation type"	"Vegetation"	363	2	0.0521	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Family"	"Taxonomy"	363	23	0.0828	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Genus"	"Taxonomy"	363	49	0.1279	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Species"	"Taxonomy"	363	61	0.1347	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Growth form"	"Functional type"	363	4	0.0569	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Leaf habit"	"Functional type"	363	2	0.0551	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Mycorrhizal type"	"Functional type"	363	4	0.0538	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"N fixation"	"Functional type"	363	1	0.0049	0.013	0.0232	NA
+"all"	"All 13 (RDA)"	"All four functional"	"Functional type"	363	10	0.0872	0.001	0.00246	NA
+"all"	"All 13 (RDA)"	"Leaf properties"	"Leaf"	363	6	0.0552	0.001	0.00246	NA
+"bd"	"Bulk density"	"Vegetation type"	"Vegetation"	391	2	0.1331	3.39e-13	2.69e-12	0.1223
+"bd"	"Bulk density"	"Family"	"Taxonomy"	391	24	0.1935	4.32e-12	2.88e-11	0.1383
+"bd"	"Bulk density"	"Genus"	"Taxonomy"	391	52	0.236	2.53e-11	1.54e-10	0.164
+"bd"	"Bulk density"	"Species"	"Taxonomy"	391	64	0.2233	2.56e-09	1.09e-08	0.1242
+"bd"	"Bulk density"	"Growth form"	"Functional type"	391	4	0.1538	4.48e-14	4.18e-13	0.1406
+"bd"	"Bulk density"	"Leaf habit"	"Functional type"	391	2	0.1412	5.53e-14	4.84e-13	0.131
+"bd"	"Bulk density"	"Mycorrhizal type"	"Functional type"	391	4	0.1707	9.93e-16	1.07e-14	0.1562
+"bd"	"Bulk density"	"N fixation"	"Functional type"	391	1	0.0167	0.00604	0.0121	0.0103
+"bd"	"Bulk density"	"All four functional"	"Functional type"	391	10	0.2329	2.36e-19	5.51e-18	0.2103
+"bd"	"Bulk density"	"Leaf properties"	"Leaf"	391	6	0.1042	9.56e-09	3.94e-08	0.0786
+"vwc"	"Water content"	"Vegetation type"	"Vegetation"	388	2	0.1338	3.64e-13	2.69e-12	0.124
+"vwc"	"Water content"	"Family"	"Taxonomy"	388	23	0.1212	7.68e-07	2.76e-06	0.049
+"vwc"	"Water content"	"Genus"	"Taxonomy"	388	51	0.3419	1.09e-19	3.29e-18	0.231
+"vwc"	"Water content"	"Species"	"Taxonomy"	388	63	0.3582	4.3e-19	8.6e-18	0.2353
+"vwc"	"Water content"	"Growth form"	"Functional type"	388	4	0.1182	1.21e-10	6.08e-10	0.1038
+"vwc"	"Water content"	"Leaf habit"	"Functional type"	388	2	0.0677	5.05e-07	1.91e-06	0.0586
+"vwc"	"Water content"	"Mycorrhizal type"	"Functional type"	388	4	0.0188	0.0235	0.0391	0.0019
+"vwc"	"Water content"	"N fixation"	"Functional type"	388	1	0.015	0.00895	0.0172	0.0109
+"vwc"	"Water content"	"All four functional"	"Functional type"	388	10	0.2089	7.76e-17	9.88e-16	0.181
+"vwc"	"Water content"	"Leaf properties"	"Leaf"	388	6	0.0173	0.0483	0.072	-0.0062
+"mbc"	"Microbial C"	"Vegetation type"	"Vegetation"	395	2	0.0087	0.0665	0.0941	-0.0042
+"mbc"	"Microbial C"	"Family"	"Taxonomy"	395	24	0.0397	0.025	0.0407	-0.0481
+"mbc"	"Microbial C"	"Genus"	"Taxonomy"	395	52	0.0674	0.0127	0.0232	-0.0492
+"mbc"	"Microbial C"	"Species"	"Taxonomy"	395	64	0.0507	0.0593	0.0874	-0.1028
+"mbc"	"Microbial C"	"Growth form"	"Functional type"	395	4	0.0085	0.12	0.151	-0.0112
+"mbc"	"Microbial C"	"Leaf habit"	"Functional type"	395	2	0.0075	0.0839	0.114	-0.006
+"mbc"	"Microbial C"	"Mycorrhizal type"	"Functional type"	395	4	0.0023	0.297	0.335	-0.0161
+"mbc"	"Microbial C"	"N fixation"	"Functional type"	395	1	-0.0024	0.806	0.818	-0.0077
+"mbc"	"Microbial C"	"All four functional"	"Functional type"	395	10	0.0323	0.0119	0.0222	0.0028
+"mbc"	"Microbial C"	"Leaf properties"	"Leaf"	395	6	0.0086	0.154	0.191	-0.0173
+"mbn"	"Microbial N"	"Vegetation type"	"Vegetation"	395	2	0.0019	0.253	0.288	-0.0095
+"mbn"	"Microbial N"	"Family"	"Taxonomy"	395	24	0.0337	0.0437	0.0672	-0.0822
+"mbn"	"Microbial N"	"Genus"	"Taxonomy"	395	52	0.0939	0.00136	0.00324	-0.0767
+"mbn"	"Microbial N"	"Species"	"Taxonomy"	395	64	0.0909	0.00397	0.00844	-0.0819
+"mbn"	"Microbial N"	"Growth form"	"Functional type"	395	4	-0.0029	0.579	0.603	-0.0154
+"mbn"	"Microbial N"	"Leaf habit"	"Functional type"	395	2	-0.002	0.541	0.574	-0.0148
+"mbn"	"Microbial N"	"Mycorrhizal type"	"Functional type"	395	4	0.0127	0.0613	0.0895	-0.0076
+"mbn"	"Microbial N"	"N fixation"	"Functional type"	395	1	-0.0025	0.856	0.862	-0.0079
+"mbn"	"Microbial N"	"All four functional"	"Functional type"	395	10	0.0165	0.0877	0.117	-0.0161
+"mbn"	"Microbial N"	"Leaf properties"	"Leaf"	395	6	0.0049	0.247	0.283	-0.0258
+"doc"	"Extractable org. C"	"Vegetation type"	"Vegetation"	395	2	0.1072	8.3e-11	4.47e-10	0.0955
+"doc"	"Extractable org. C"	"Family"	"Taxonomy"	395	24	0.1283	2.4e-07	9.59e-07	0.0729
+"doc"	"Extractable org. C"	"Genus"	"Taxonomy"	395	52	0.1315	2.91e-05	9.24e-05	0.0158
+"doc"	"Extractable org. C"	"Species"	"Taxonomy"	395	64	0.1342	8.35e-05	0.00026	-0.0181
+"doc"	"Extractable org. C"	"Growth form"	"Functional type"	395	4	0.1067	8.98e-10	3.93e-09	0.0978
+"doc"	"Extractable org. C"	"Leaf habit"	"Functional type"	395	2	0.1205	4.31e-12	2.88e-11	0.1097
+"doc"	"Extractable org. C"	"Mycorrhizal type"	"Functional type"	395	4	0.0558	2.56e-05	8.32e-05	0.042
+"doc"	"Extractable org. C"	"N fixation"	"Functional type"	395	1	-0.0018	0.582	0.603	-0.0082
+"doc"	"Extractable org. C"	"All four functional"	"Functional type"	395	10	0.1333	3.27e-10	1.58e-09	0.1101
+"doc"	"Extractable org. C"	"Leaf properties"	"Leaf"	395	6	0.1276	6.53e-11	3.66e-10	0.1028
+"tn_ext"	"Total extractable N"	"Vegetation type"	"Vegetation"	395	2	0.0282	0.00137	0.00324	0.0158
+"tn_ext"	"Total extractable N"	"Family"	"Taxonomy"	395	24	0.0291	0.0659	0.0941	-0.0595
+"tn_ext"	"Total extractable N"	"Genus"	"Taxonomy"	395	52	5e-04	0.472	0.512	-0.108
+"tn_ext"	"Total extractable N"	"Species"	"Taxonomy"	395	64	0.0137	0.319	0.357	-0.1192
+"tn_ext"	"Total extractable N"	"Growth form"	"Functional type"	395	4	0.0174	0.0285	0.0455	0.0015
+"tn_ext"	"Total extractable N"	"Leaf habit"	"Functional type"	395	2	0.0165	0.0142	0.0242	0.0041
+"tn_ext"	"Total extractable N"	"Mycorrhizal type"	"Functional type"	395	4	0.0302	0.00305	0.00679	0.0125
+"tn_ext"	"Total extractable N"	"N fixation"	"Functional type"	395	1	0.0057	0.0721	0.0999	0.0018
+"tn_ext"	"Total extractable N"	"All four functional"	"Functional type"	395	10	0.0253	0.03	0.0472	-0.0049
+"tn_ext"	"Total extractable N"	"Leaf properties"	"Leaf"	395	6	0.0283	0.0086	0.0167	7e-04
+"no3"	"Nitrate"	"Vegetation type"	"Vegetation"	395	2	0.1482	8.12e-15	8.12e-14	0.1364
+"no3"	"Nitrate"	"Family"	"Taxonomy"	395	24	0.31	4.88e-23	6.84e-21	0.2576
+"no3"	"Nitrate"	"Genus"	"Taxonomy"	395	52	0.3419	5.47e-20	2.55e-18	0.2652
+"no3"	"Nitrate"	"Species"	"Taxonomy"	395	64	0.3361	1.52e-17	2.37e-16	0.245
+"no3"	"Nitrate"	"Growth form"	"Functional type"	395	4	0.1797	8.72e-17	1.02e-15	0.1651
+"no3"	"Nitrate"	"Leaf habit"	"Functional type"	395	2	0.1739	2e-17	2.8e-16	0.1634
+"no3"	"Nitrate"	"Mycorrhizal type"	"Functional type"	395	4	0.2152	1.83e-20	1.28e-18	0.2004
+"no3"	"Nitrate"	"N fixation"	"Functional type"	395	1	0.0084	0.0379	0.059	0.0031
+"no3"	"Nitrate"	"All four functional"	"Functional type"	395	10	0.2201	2.8e-18	4.9e-17	0.1944
+"no3"	"Nitrate"	"Leaf properties"	"Leaf"	395	6	0.2174	1.18e-19	3.29e-18	0.1925
+"nh4"	"Ammonium"	"Vegetation type"	"Vegetation"	395	2	0.0027	0.218	0.255	-0.0076
+"nh4"	"Ammonium"	"Family"	"Taxonomy"	395	24	0.0031	0.399	0.44	-0.0468
+"nh4"	"Ammonium"	"Genus"	"Taxonomy"	395	52	0.0257	0.175	0.211	-0.0596
+"nh4"	"Ammonium"	"Species"	"Taxonomy"	395	64	0.0381	0.115	0.148	-0.1477
+"nh4"	"Ammonium"	"Growth form"	"Functional type"	395	4	0.0107	0.0851	0.115	4e-04
+"nh4"	"Ammonium"	"Leaf habit"	"Functional type"	395	2	0.0086	0.0676	0.0947	-0.0036
+"nh4"	"Ammonium"	"Mycorrhizal type"	"Functional type"	395	4	0.0329	0.00188	0.00431	-0.0121
+"nh4"	"Ammonium"	"N fixation"	"Functional type"	395	1	-0.0018	0.601	0.618	-0.0151
+"nh4"	"Ammonium"	"All four functional"	"Functional type"	395	10	0.031	0.0141	0.0242	-0.0179
+"nh4"	"Ammonium"	"Leaf properties"	"Leaf"	395	6	0.012	0.0986	0.128	-0.0146
+"don"	"Dissolved org. N"	"Vegetation type"	"Vegetation"	395	2	0.0535	7.65e-06	2.61e-05	0.0434
+"don"	"Dissolved org. N"	"Family"	"Taxonomy"	395	24	0.0573	0.00398	0.00844	-0.0338
+"don"	"Dissolved org. N"	"Genus"	"Taxonomy"	395	52	0.03	0.141	0.176	-0.0911
+"don"	"Dissolved org. N"	"Species"	"Taxonomy"	395	64	0.0378	0.117	0.149	-0.1055
+"don"	"Dissolved org. N"	"Growth form"	"Functional type"	395	4	0.0419	0.000358	0.00104	0.0254
+"don"	"Dissolved org. N"	"Leaf habit"	"Functional type"	395	2	0.0413	9.55e-05	0.000291	0.0283
+"don"	"Dissolved org. N"	"Mycorrhizal type"	"Functional type"	395	4	0.0595	1.26e-05	4.19e-05	0.0419
+"don"	"Dissolved org. N"	"N fixation"	"Functional type"	395	1	0.0133	0.0124	0.0228	0.0083
+"don"	"Dissolved org. N"	"All four functional"	"Functional type"	395	10	0.059	0.000218	0.000649	0.0313
+"don"	"Dissolved org. N"	"Leaf properties"	"Leaf"	395	6	0.0311	0.00554	0.0112	0.0012
+"ph"	"pH"	"Vegetation type"	"Vegetation"	385	2	-0.0051	0.968	0.968	-0.0163
+"ph"	"pH"	"Family"	"Taxonomy"	385	24	0.0456	0.0156	0.0264	0.0061
+"ph"	"pH"	"Genus"	"Taxonomy"	385	51	0.0834	0.00391	0.00844	0.0232
+"ph"	"pH"	"Species"	"Taxonomy"	385	63	0.0919	0.00418	0.00873	-0.0273
+"ph"	"pH"	"Growth form"	"Functional type"	385	4	-0.0019	0.512	0.551	-0.0155
+"ph"	"pH"	"Leaf habit"	"Functional type"	385	2	0.0071	0.0939	0.123	-0.0081
+"ph"	"pH"	"Mycorrhizal type"	"Functional type"	385	4	0.0288	0.00443	0.00912	0.0208
+"ph"	"pH"	"N fixation"	"Functional type"	385	1	-0.0015	0.52	0.556	-0.0075
+"ph"	"pH"	"All four functional"	"Functional type"	385	10	0.0474	0.00159	0.00371	0.0293
+"ph"	"pH"	"Leaf properties"	"Leaf"	385	6	0.0361	0.00282	0.00638	0.0044
+"toc"	"TOC"	"Vegetation type"	"Vegetation"	393	2	0.0999	4.48e-10	2.09e-09	0.0874
+"toc"	"TOC"	"Family"	"Taxonomy"	393	24	0.1219	7.15e-07	2.63e-06	0.0718
+"toc"	"TOC"	"Genus"	"Taxonomy"	393	51	0.1649	4.93e-07	1.91e-06	0.0969
+"toc"	"TOC"	"Species"	"Taxonomy"	393	63	0.1574	7e-06	2.45e-05	0.0637
+"toc"	"TOC"	"Growth form"	"Functional type"	393	4	0.1167	1.22e-10	6.08e-10	0.104
+"toc"	"TOC"	"Leaf habit"	"Functional type"	393	2	0.1322	3.65e-13	2.69e-12	0.1195
+"toc"	"TOC"	"Mycorrhizal type"	"Functional type"	393	4	0.1077	8.15e-10	3.68e-09	0.0941
+"toc"	"TOC"	"N fixation"	"Functional type"	393	1	0.0017	0.198	0.236	-0.0019
+"toc"	"TOC"	"All four functional"	"Functional type"	393	10	0.152	8.88e-12	5.65e-11	0.126
+"toc"	"TOC"	"Leaf properties"	"Leaf"	393	6	0.1299	4.61e-11	2.69e-10	0.1052
+"tic"	"TIC"	"Vegetation type"	"Vegetation"	393	2	-9e-04	0.441	0.482	-0.0131
+"tic"	"TIC"	"Family"	"Taxonomy"	393	24	0.0125	0.232	0.268	-0.0415
+"tic"	"TIC"	"Genus"	"Taxonomy"	393	51	0.0666	0.0132	0.0232	-0.0135
+"tic"	"TIC"	"Species"	"Taxonomy"	393	63	0.0772	0.0108	0.0205	-0.0332
+"tic"	"TIC"	"Growth form"	"Functional type"	393	4	0.0052	0.199	0.236	-0.0092
+"tic"	"TIC"	"Leaf habit"	"Functional type"	393	2	0.0042	0.161	0.196	-0.0098
+"tic"	"TIC"	"Mycorrhizal type"	"Functional type"	393	4	0.0047	0.212	0.249	-0.0148
+"tic"	"TIC"	"N fixation"	"Functional type"	393	1	-0.002	0.652	0.666	-0.0116
+"tic"	"TIC"	"All four functional"	"Functional type"	393	10	0.0023	0.369	0.41	-0.0379
+"tic"	"TIC"	"Leaf properties"	"Leaf"	393	6	0.0174	0.0467	0.0703	-0.0077
+"n"	"Total N"	"Vegetation type"	"Vegetation"	392	2	0.0089	0.0647	0.0934	-0.0032
+"n"	"Total N"	"Family"	"Taxonomy"	392	24	0.0336	0.0453	0.069	-0.0555
+"n"	"Total N"	"Genus"	"Taxonomy"	392	51	0.0725	0.00844	0.0166	-0.0577
+"n"	"Total N"	"Species"	"Taxonomy"	392	63	0.0746	0.0132	0.0232	-0.0736
+"n"	"Total N"	"Growth form"	"Functional type"	392	4	0.0111	0.0811	0.111	-0.0014
+"n"	"Total N"	"Leaf habit"	"Functional type"	392	2	0.014	0.024	0.0395	9e-04
+"n"	"Total N"	"Mycorrhizal type"	"Functional type"	392	4	0.0175	0.0286	0.0455	-0.0026
+"n"	"Total N"	"N fixation"	"Functional type"	392	1	-0.0018	0.577	0.603	-0.0104
+"n"	"Total N"	"All four functional"	"Functional type"	392	10	0.0113	0.158	0.194	-0.0185
+"n"	"Total N"	"Leaf properties"	"Leaf"	392	6	0.0128	0.0894	0.118	-0.0109

@@ -134,6 +134,22 @@ complete). Expected relationships are from general soil science; "matches" means
   odd one out.
 - **Recommendation:** ask the data providers how total N was measured (instrument, combustion temperature,
   standards) before using it or C:N ratios; meanwhile consider running the PCA without total N and TIC as a check.
+- **Are these inconsistencies caused by the QC-flagged values? No.** They come from the correlation matrix and the
+  TOC/N ratios, not from the range QC. Total N has only one QC issue (one value < 0.05 %, removed). Recomputing the
+  correlations without the flagged sites (Spearman):
+
+  | Pair | All sites | Without TIC > 0.5 % at pH < 6 (94 sites) | Without TOC / LOI flags (47) | Without ROC = 0 (10) | Without any of these (140) |
+  |---|---|---|---|---|---|
+  | N ~ TOC | 0.39 | 0.33 | 0.44 | 0.39 | 0.37 |
+  | N ~ loss on ignition | 0.32 | 0.27 | 0.37 | 0.32 | 0.32 |
+  | N ~ TIC | 0.70 | 0.61 | 0.69 | 0.72 | 0.62 |
+  | N ~ ROC | 0.51 | 0.37 | 0.50 | 0.54 | 0.40 |
+  | TOC ~ loss on ignition | 0.77 | 0.77 | 0.86 | 0.77 | 0.85 |
+
+  In the 286 unflagged sites, TOC/N still exceeds 50 at 10 sites and 30 at 39, and TIC is still about 1.2 x total N
+  (IQR 1.05 to 1.5). Dropping the flagged sites weakens the N–TIC and N–ROC links somewhat (the flagged TIC sites
+  are part of the pattern) but leaves total N as weakly tied to organic C as before. Dropping the TOC / LOI flags
+  improves TOC ~ LOI (0.86) but not N ~ TOC, so the problem sits in total N, not in the flagged TOC values.
 
 ## 6. How much soil variation do sampling area and vegetation type explain?
 

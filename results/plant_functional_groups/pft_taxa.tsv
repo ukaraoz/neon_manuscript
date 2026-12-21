@@ -1,0 +1,69 @@
+species	family	growth_form	leaf_habit	mycorrhiza	n_fixing	pft_fine	pft	sites
+"Picea engelmannii"	"Pinaceae"	"Tree"	"evergreen"	"EcM"	"no"	"Evergreen EcM tree"	"Evergreen conifers"	62
+"Abies lasiocarpa"	"Pinaceae"	"Tree"	"evergreen"	"EcM"	"no"	"Evergreen EcM tree"	"Evergreen conifers"	15
+"Pinus contorta"	"Pinaceae"	"Tree"	"evergreen"	"EcM"	"no"	"Evergreen EcM tree"	"Evergreen conifers"	11
+"Populus tremuloides"	"Salicaceae"	"Tree"	"deciduous"	"EcM"	"no"	"Deciduous EcM tree"	"Deciduous EcM trees"	29
+"Salix boothii"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	27
+"Salix wolfii"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	18
+"Salix planifolia"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	13
+"Vaccinium cespitosum"	"Ericaceae"	"Shrub"	"deciduous"	"ErM"	"no"	"ErM shrub"	"EcM shrubs"	7
+"Salix brachycarpa"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	4
+"Salix"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	4
+"Salix glauca"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	3
+"Salix drummondiana"	"Salicaceae"	"Shrub"	"deciduous"	"EcM"	"no"	"EcM shrub"	"EcM shrubs"	2
+"Dasiphora fruticosa"	"Rosaceae"	"Shrub"	NA	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	14
+"Symphoricarpos rotundifolius"	"Caprifoliaceae"	"Shrub"	NA	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	7
+"Sambucus racemosa var. racemosa"	"Caprifoliaceae"	"Shrub"	"deciduous"	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	7
+"Artemisia tridentata"	"Asteraceae"	"Shrub"	"evergreen"	"AM"	"no"	"Evergreen AM shrub"	"AM shrubs"	6
+"Ribes montigenum"	"Grossulariaceae"	"Shrub"	"deciduous"	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	5
+"Lonicera involucrata var. involucrata"	"Caprifoliaceae"	"Shrub"	NA	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	3
+"Juniperus communis"	"Cupressaceae"	"Shrub"	"evergreen"	"AM"	"no"	"Evergreen AM shrub"	"AM shrubs"	3
+"Rubus idaeus"	"Rosaceae"	"Subshrub"	"deciduous"	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	1
+"Sorbus scopulina"	"Rosaceae"	"Shrub"	"deciduous"	"AM"	"no"	"Deciduous AM shrub"	"AM shrubs"	1
+"Lathyrus lanszwertii"	"Fabaceae"	"Forb/herb"	"herbaceous"	"AM"	"yes"	"N-fixing forb"	"N-fixing forbs"	10
+"Lupinus bakeri"	"Fabaceae"	"Forb/herb"	"herbaceous"	"AM/NM"	"yes"	"N-fixing forb"	"N-fixing forbs"	5
+"Lupinus argenteus"	"Fabaceae"	"Forb/herb"	"herbaceous"	"AM/NM"	"yes"	"N-fixing forb"	"N-fixing forbs"	2
+"Ligusticum porteri"	"Apiaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	29
+"Veratrum tenuipetalum"	"Liliaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	25
+"Caltha leptosepala"	"Ranunculaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	10
+"Delphinium barbeyi"	"Ranunculaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	9
+"Helianthella quinquenervis"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	7
+"Osmorhiza occidentalis"	"Apiaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	7
+"Potentilla pulcherrima"	"Rosaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	6
+"Thalictrum fendleri"	"Ranunculaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	5
+"Corydalis caseana"	"Fumariaceae"	"Forb/herb"	"herbaceous"	"AM/NM"	"no"	"Non-/facultatively mycorrhizal forb"	"AM forbs"	5
+"Frasera speciosa"	"Gentianaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	4
+"Rhodiola integrifolia"	"Crassulaceae"	"Forb/herb"	"herbaceous"	"NM"	"no"	"Non-/facultatively mycorrhizal forb"	"AM forbs"	4
+"Heliomeris multiflora"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	4
+"Artemisia dracunculus"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	4
+"Erigeron speciosus"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	3
+"Wyethia"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	3
+"Geum rossii"	"Rosaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	3
+"Aquilegia coerulea var. coerulea"	"Ranunculaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	3
+"Hymenoxys hoopesii"	"Asteraceae"	"Forb/herb"	"herbaceous"	"NM"	"no"	"Non-/facultatively mycorrhizal forb"	"AM forbs"	2
+"Chamerion angustifolium ssp. circumvagum"	"Onagraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	2
+"Mertensia ciliata"	"Boraginaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	2
+"Symphyotrichum"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	2
+"Agastache urticifolia"	"Lamiaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	2
+"Wyethia amplexicaulis"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Iris missouriensis"	"Iridaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Valeriana occidentalis"	"Valerianaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Heterotheca villosa"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Fragaria virginiana"	"Rosaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Rumex densiflorus"	"Polygonaceae"	"Forb/herb"	"herbaceous"	"NM"	"no"	"Non-/facultatively mycorrhizal forb"	"AM forbs"	1
+"Pyrrocoma crocea"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Sibbaldia procumbens"	"Rosaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Senecio triangularis"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Senecio crassulus"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Anemone multifida"	"Ranunculaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Mertensia lanceolata"	"Boraginaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Geranium richardsonii"	"Geraniaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Heracleum maximum"	"Apiaceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Arnica mollis"	"Asteraceae"	"Forb/herb"	"herbaceous"	"AM"	"no"	"AM forb"	"AM forbs"	1
+"Deschampsia cespitosa"	"Poaceae"	"Graminoid"	"herbaceous"	"AM"	"no"	"AM graminoid"	"Graminoids"	5
+"Festuca thurberi"	"Poaceae"	"Graminoid"	"herbaceous"	"AM"	"no"	"AM graminoid"	"Graminoids"	4
+"Bromus inermis"	"Poaceae"	"Graminoid"	"herbaceous"	"AM"	"no"	"AM graminoid"	"Graminoids"	2
+"Carex"	"Cyperaceae"	"Graminoid"	"herbaceous"	"NM"	"no"	"NM graminoid"	"Graminoids"	2
+"Juncus arcticus"	"Juncaceae"	"Graminoid"	"herbaceous"	"NM"	"no"	"NM graminoid"	"Graminoids"	2
+"Elymus"	"Poaceae"	"Graminoid"	"herbaceous"	"AM"	"no"	"AM graminoid"	"Graminoids"	1
+"Carex hoodii"	"Cyperaceae"	"Graminoid"	"herbaceous"	"NM"	"no"	"NM graminoid"	"Graminoids"	1

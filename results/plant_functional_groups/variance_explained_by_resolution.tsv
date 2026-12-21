@@ -1,0 +1,57 @@
+set	variable	label	resolution	groups	n	adj_r2	p	q	cv_r2
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"Vegetation type"	3	428	0.4583	0.001	0.00108	NA
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"Growth form"	4	428	0.4744	0.001	0.00108	NA
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"PFT"	7	428	0.6108	0.001	0.00108	NA
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"Fine PFT"	11	428	0.6273	0.001	0.00108	NA
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"Family"	25	428	0.6518	0.001	0.00108	NA
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"Genus"	56	428	0.7104	0.001	0.00108	NA
+"leaf"	"all"	"6 leaf traits (w/o d15N)"	"Species"	68	428	0.7226	0.001	0.00108	NA
+"leaf"	"leaf_C"	"Leaf C"	"Vegetation type"	3	428	0.2176	8.31e-24	1.37e-23	0.2087
+"leaf"	"leaf_C"	"Leaf C"	"Growth form"	4	428	0.234	5.15e-25	9.31e-25	0.225
+"leaf"	"leaf_C"	"Leaf C"	"PFT"	7	428	0.2526	1.95e-25	3.64e-25	0.2388
+"leaf"	"leaf_C"	"Leaf C"	"Fine PFT"	11	428	0.2623	1.08e-24	1.89e-24	0.2378
+"leaf"	"leaf_C"	"Leaf C"	"Family"	25	428	0.2703	5.33e-21	8.53e-21	0.2173
+"leaf"	"leaf_C"	"Leaf C"	"Genus"	56	428	0.3703	1.15e-24	1.95e-24	0.2572
+"leaf"	"leaf_C"	"Leaf C"	"Species"	68	428	0.4033	7.31e-26	1.41e-25	0.2698
+"leaf"	"leaf_N"	"Leaf N"	"Vegetation type"	3	428	0.5241	1.09e-69	2.18e-69	0.5187
+"leaf"	"leaf_N"	"Leaf N"	"Growth form"	4	428	0.5407	6.39e-72	1.33e-71	0.5352
+"leaf"	"leaf_N"	"Leaf N"	"PFT"	7	428	0.7081	1.55e-110	4.13e-110	0.6996
+"leaf"	"leaf_N"	"Leaf N"	"Fine PFT"	11	428	0.7548	9.98e-123	2.94e-122	0.7407
+"leaf"	"leaf_N"	"Leaf N"	"Family"	25	428	0.7902	1.3e-125	4.06e-125	0.7725
+"leaf"	"leaf_N"	"Leaf N"	"Genus"	56	428	0.8537	4.53e-135	1.69e-134	0.83
+"leaf"	"leaf_N"	"Leaf N"	"Species"	68	428	0.8568	1.97e-129	6.49e-129	0.8187
+"leaf"	"leaf_CN"	"Leaf C:N"	"Vegetation type"	3	428	0.6352	3.16e-94	7.08e-94	0.6301
+"leaf"	"leaf_CN"	"Leaf C:N"	"Growth form"	4	428	0.6393	3.91e-94	8.41e-94	0.6346
+"leaf"	"leaf_CN"	"Leaf C:N"	"PFT"	7	428	0.8939	7.55e-203	6.04e-202	0.8922
+"leaf"	"leaf_CN"	"Leaf C:N"	"Fine PFT"	11	428	0.902	1.67e-205	1.56e-204	0.9
+"leaf"	"leaf_CN"	"Leaf C:N"	"Family"	25	428	0.9019	1.65e-191	1.16e-190	0.896
+"leaf"	"leaf_CN"	"Leaf C:N"	"Genus"	56	428	0.9264	8.5e-190	5.29e-189	0.9182
+"leaf"	"leaf_CN"	"Leaf C:N"	"Species"	68	428	0.925	4.04e-179	2.26e-178	0.9149
+"leaf"	"d13C"	"Leaf d13C"	"Vegetation type"	3	428	0.0457	1.77e-05	2.36e-05	0.0353
+"leaf"	"d13C"	"Leaf d13C"	"Growth form"	4	428	0.0609	1.62e-06	2.22e-06	0.0492
+"leaf"	"d13C"	"Leaf d13C"	"PFT"	7	428	0.0839	1.13e-07	1.58e-07	0.0671
+"leaf"	"d13C"	"Leaf d13C"	"Fine PFT"	11	428	0.0975	6.99e-08	1e-07	0.0691
+"leaf"	"d13C"	"Leaf d13C"	"Family"	25	428	0.1988	5.78e-14	8.75e-14	0.1711
+"leaf"	"d13C"	"Leaf d13C"	"Genus"	56	428	0.2504	1.47e-13	2.17e-13	0.1855
+"leaf"	"d13C"	"Leaf d13C"	"Species"	68	428	0.284	9.38e-15	1.46e-14	0.1934
+"leaf"	"LMA"	"Leaf mass per area"	"Vegetation type"	3	428	0.6523	1.2e-98	2.8e-98	0.6486
+"leaf"	"LMA"	"Leaf mass per area"	"Growth form"	4	428	0.6566	1.19e-98	2.8e-98	0.652
+"leaf"	"LMA"	"Leaf mass per area"	"PFT"	7	428	0.9369	2.25e-250	4.19e-249	0.9359
+"leaf"	"LMA"	"Leaf mass per area"	"Fine PFT"	11	428	0.9428	3.91e-254	2.19e-252	0.9411
+"leaf"	"LMA"	"Leaf mass per area"	"Family"	25	428	0.9465	1.92e-244	2.69e-243	0.945
+"leaf"	"LMA"	"Leaf mass per area"	"Genus"	56	428	0.9666	2.87e-253	8.05e-252	0.9562
+"leaf"	"LMA"	"Leaf mass per area"	"Species"	68	428	0.9664	1.9e-241	2.13e-240	0.9528
+"leaf"	"LWC"	"Leaf water content"	"Vegetation type"	3	428	0.6747	8.46e-105	2.15e-104	0.6712
+"leaf"	"LWC"	"Leaf water content"	"Growth form"	4	428	0.7151	7.51e-116	2.1e-115	0.7121
+"leaf"	"LWC"	"Leaf water content"	"PFT"	7	428	0.7891	3.69e-140	1.48e-139	0.7863
+"leaf"	"LWC"	"Leaf water content"	"Fine PFT"	11	428	0.8043	5.24e-143	2.26e-142	0.7996
+"leaf"	"LWC"	"Leaf water content"	"Family"	25	428	0.8029	5.09e-131	1.78e-130	0.7903
+"leaf"	"LWC"	"Leaf water content"	"Genus"	56	428	0.895	2.07e-161	1.05e-160	0.8632
+"leaf"	"LWC"	"Leaf water content"	"Species"	68	428	0.8997	9.57e-157	4.47e-156	0.8578
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"Vegetation type"	3	331	-0.0011	0.443	0.443	-0.0143
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"Growth form"	4	331	0.0036	0.244	0.249	-0.0083
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"PFT"	7	331	0.0229	0.0351	0.0364	0.0087
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"Fine PFT"	11	331	0.033	0.0222	0.0234	6e-04
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"Family"	25	331	0.093	0.000329	0.000429	0.0357
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"Genus"	55	331	0.1248	0.000628	8e-04	-0.0662
+"leaf_extra"	"d15N"	"Leaf d15N (not in the 6)"	"Species"	67	331	0.1367	0.000693	0.000862	-0.078

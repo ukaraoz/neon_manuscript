@@ -1,0 +1,50 @@
+{
+  "methods_run": "documented",
+  "methods_in_table": "documented",
+  "inputs": {
+    "plant_metadata": {
+      "file": "data/ER18/ER_2018_NEON_plant-metadata.tsv",
+      "md5": "f8e41b13f701698369f63b1f0ffea5a7"
+    },
+    "fungalroot": {
+      "file": "data/ER18/raw/plant_trait_sources/fungalroot_gbif/fungalroot_dwca.zip",
+      "md5": "f927a5da0b59810b5ef421b6b4a0d188",
+      "url": "https://orphans.gbif.org/EE/744edc21-8dd2-474e-8a0b-b8c3d56a3c2d.232.zip",
+      "license": "CC BY-NC 4.0",
+      "citation": "Soudzilovskaia NA et al. (2020) FungalRoot: global online database of plant mycorrhizal associations. New Phytologist 227:955-966. doi:10.1111/nph.16569"
+    },
+    "usda_cache": "data/ER18/raw/plant_trait_sources/usda"
+  },
+  "built_utc": "2026-12-21T00:43:20Z",
+  "n_taxa": 68,
+  "n_plant_ids": 78,
+  "basis_counts": {
+    "leaf_habit": {
+      "genus": 2,
+      "growth_form": 47,
+      "none": 3,
+      "usda": 16
+    },
+    "mycorrhizal_type": {
+      "family": 10,
+      "genus": 42,
+      "species": 16
+    },
+    "n_fixing": {
+      "rule": 34,
+      "usda": 34
+    },
+    "usda_cn_ratio": {
+      "none": 37,
+      "usda": 31
+    },
+    "usda_growth_rate": {
+      "none": 35,
+      "usda": 33
+    },
+    "usda_lifespan": {
+      "none": 34,
+      "usda": 34
+    }
+  }
+}

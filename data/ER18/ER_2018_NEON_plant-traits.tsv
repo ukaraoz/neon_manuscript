@@ -1,0 +1,79 @@
+plant_id	taxon	leaf_habit	leaf_habit_basis	mycorrhizal_type	mycorrhizal_type_basis	n_fixing	n_fixing_basis	usda_cn_ratio	usda_cn_ratio_basis	usda_growth_rate	usda_growth_rate_basis	usda_lifespan	usda_lifespan_basis
+Meadow:LigPor:Ligusticum porteri	Ligusticum porteri	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Shrubs:LigPor:Ligusticum porteri	Ligusticum porteri	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:HerMax:Heracleum maximum	Heracleum maximum	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Moderate	usda	Short	usda
+Meadow:OsmOcc:Osmorhiza occidentalis	Osmorhiza occidentalis	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Slow	usda	Moderate	usda
+Meadow:ArtDra:Artemisia dracunculus	Artemisia dracunculus	herbaceous	growth_form	AM	species	no	rule	NA	none	NA	none	NA	none
+Meadow:HetVil:Heterotheca villosa	Heterotheca villosa	herbaceous	growth_form	AM	family	no	usda	Medium	usda	Moderate	usda	Short	usda
+Meadow:EriSpe:Erigeron speciosus	Erigeron speciosus	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:PyrCro:Pyrrocoma crocea	Pyrrocoma crocea	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:SymSp:Symphyotrichum sp	Symphyotrichum	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:HymHoo:Hymenoxys hoopesii	Hymenoxys hoopesii	herbaceous	growth_form	NM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:WyeSpp:Wyethia sp	Wyethia	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:HelQui:Helianthella quinquenervis	Helianthella quinquenervis	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:HelMul:Heliomeris multiflora	Heliomeris multiflora	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:WyeAmp:Wyethia amplexicaulis	Wyethia amplexicaulis	herbaceous	growth_form	AM	family	no	usda	High	usda	Moderate	usda	Long	usda
+Meadow:ArnMol:Arnica mollis	Arnica mollis	herbaceous	growth_form	AM	genus	no	usda	NA	none	Slow	usda	Moderate	usda
+Meadow:SenCra:Senecio crassulus	Senecio crassulus	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:SenTri:Senecio triangularis	Senecio triangularis	herbaceous	growth_form	AM	genus	no	usda	High	usda	Moderate	usda	Long	usda
+Meadow:ValOcc:Valeriana occidentalis	Valeriana occidentalis	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Moderate	usda	Moderate	usda
+Meadow:MerCil:Mertensia ciliata	Mertensia ciliata	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Moderate	usda	Moderate	usda
+Meadow:MerLan:Mertensia lanceolata	Mertensia lanceolata	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:FraSpe:Frasera speciosa	Frasera speciosa	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:AgaUrt:Agastache urticifolia	Agastache urticifolia	herbaceous	growth_form	AM	family	no	usda	Medium	usda	Rapid	usda	Long	usda
+Meadow:RumDes:Rumex densiflorus	Rumex densiflorus	herbaceous	growth_form	NM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:LupBak:Lupinus bakeri	Lupinus bakeri	herbaceous	growth_form	AM/NM	genus	yes	rule	NA	none	NA	none	NA	none
+Meadow:LupArg:Lupinus argenteus	Lupinus argenteus	herbaceous	growth_form	AM/NM	genus	yes	usda	Low	usda	Rapid	usda	Short	usda
+Meadow:LatLan:Lathyrus lanszwertii	Lathyrus lanszwertii	herbaceous	growth_form	AM	genus	yes	rule	NA	none	NA	none	NA	none
+Meadow:GeuRos:Geum rossii	Geum rossii	herbaceous	growth_form	AM	species	no	rule	NA	none	NA	none	NA	none
+Meadow:FraVir:Fragaria virgiana	Fragaria virginiana	herbaceous	growth_form	AM	species	no	rule	NA	none	NA	none	NA	none
+Meadow:SabPro:NA NA	Sibbaldia procumbens	herbaceous	growth_form	AM	species	no	rule	NA	none	NA	none	NA	none
+Meadow:PotPul:Potentilla pulcherrima	Potentilla pulcherrima	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:GerRic:Geranium richardsonii	Geranium richardsonii	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Moderate	usda	Short	usda
+Meadow:Fireweed:Chamaenerion angustifolium	Chamerion angustifolium ssp. circumvagum	herbaceous	growth_form	AM	family	no	rule	NA	none	NA	none	NA	none
+Meadow:RhoInt:Rhodiola integrifolia	Rhodiola integrifolia	herbaceous	growth_form	NM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:IriMis:Iris missouriensis	Iris missouriensis	herbaceous	growth_form	AM	genus	no	usda	High	usda	Rapid	usda	Short	usda
+Meadow:VerCal:Veratrum californicum	Veratrum tenuipetalum	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:CorCas:Corydalis caseana	Corydalis caseana	herbaceous	growth_form	AM/NM	genus	no	usda	Medium	usda	Moderate	usda	Moderate	usda
+Shrubs:CorCas:Corydalis caseana	Corydalis caseana	herbaceous	growth_form	AM/NM	genus	no	usda	Medium	usda	Moderate	usda	Moderate	usda
+Meadow:AneMul:Anemone multifida	Anemone multifida	herbaceous	growth_form	AM	genus	no	usda	Low	usda	Rapid	usda	Short	usda
+Meadow:CalLep:Caltha leptosepala	Caltha leptosepala	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Moderate	usda	Moderate	usda
+Meadow:DelBar:Delphinium barbeyi	Delphinium barbeyi	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:AgnCae:Aquilegia coerulea var. coerulea	Aquilegia coerulea var. coerulea	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:ThaFen:Thalictrum fendleri	Thalictrum fendleri	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:CarSp:Carex sp	Carex	herbaceous	growth_form	NM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:CarHoo:Carex hoodii	Carex hoodii	herbaceous	growth_form	NM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:JunArt:Juncus arcticus	Juncus arcticus	herbaceous	growth_form	NM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:DesCes:Deschampsia cespitosa	Deschampsia cespitosa	herbaceous	growth_form	AM	species	no	usda	Medium	usda	Moderate	usda	Long	usda
+Meadow:FesThu:Festuca thurberi	Festuca thurberi	herbaceous	growth_form	AM	genus	no	usda	Medium	usda	Moderate	usda	Moderate	usda
+Meadow:BroIne:Bromus inermis	Bromus inermis	herbaceous	growth_form	AM	species	no	usda	Low	usda	Moderate	usda	Long	usda
+Meadow:Gram1:NA NA	Bromus inermis	herbaceous	growth_form	AM	species	no	usda	Low	usda	Moderate	usda	Long	usda
+Meadow:ElySp:Elymus sp.	Elymus	herbaceous	growth_form	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:Bare:NA NA	bare soil	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Meadow:Litter:NA NA	litter (non-photosynthetic vegetation)	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Meadow:OF:NA NA	other forb	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Shrubs:Juniper:Juniperus communis	Juniperus communis	evergreen	usda	AM	species	no	usda	High	usda	Slow	usda	Long	usda
+Meadow:ArtTri:Artemisia tridentata	Artemisia tridentata	evergreen	usda	AM	species	no	usda	Low	usda	Slow	usda	Long	usda
+Shrubs:Sage:Artemisia Tridentata	Artemisia tridentata	evergreen	usda	AM	species	no	usda	Low	usda	Slow	usda	Long	usda
+Shrubs:Elderberry:Sambucus microbotrys	Sambucus racemosa var. racemosa	deciduous	usda	AM	species	no	usda	NA	none	Moderate	usda	Moderate	usda
+Shrubs:DisInv:Distegia involucrata	Lonicera involucrata var. involucrata	NA	none	AM	genus	no	rule	NA	none	NA	none	NA	none
+Shrubs:Snowberry:Symphoricarpos rotundifolius	Symphoricarpos rotundifolius	NA	none	AM	genus	no	rule	NA	none	NA	none	NA	none
+Meadow:VacCae:Vaccinium cespitosum	Vaccinium cespitosum	deciduous	usda	ErM	genus	no	usda	High	usda	Moderate	usda	Moderate	usda
+Meadow:VacSpp:NA NA	Vaccinium cespitosum	deciduous	usda	ErM	genus	no	usda	High	usda	Moderate	usda	Moderate	usda
+Shrubs:Willow:Salix sp	Salix	deciduous	genus	EcM	genus	no	rule	NA	none	NA	none	NA	none
+Shrubs:boothii:Salix Boothii	Salix boothii	deciduous	usda	EcM	genus	no	usda	Medium	usda	Rapid	usda	Moderate	usda
+Shrubs:brachy:Salix Brachycarpa	Salix brachycarpa	deciduous	usda	EcM	genus	no	usda	Low	usda	NA	none	Short	usda
+Shrubs:drumm:Salix drummondiana	Salix drummondiana	deciduous	usda	EcM	genus	no	usda	High	usda	Rapid	usda	Long	usda
+Shrubs:glauca:Salix glauca	Salix glauca	deciduous	usda	EcM	species	no	usda	NA	none	Rapid	usda	Long	usda
+Shrubs:planifolia:Salix Planifolia	Salix planifolia	deciduous	usda	EcM	genus	no	usda	High	usda	Rapid	usda	Moderate	usda
+Shrubs:wolfii:Salix Wolfii	Salix wolfii	deciduous	genus	EcM	genus	no	rule	NA	none	NA	none	NA	none
+Shrubs:SorSco:Sorbus Scopulina	Sorbus scopulina	deciduous	usda	AM	genus	no	usda	High	usda	Moderate	usda	Moderate	usda
+Meadow:PotFru:Dasiphora fruticosa	Dasiphora fruticosa	NA	none	AM	species	no	rule	NA	none	NA	none	NA	none
+Shrubs:PotFru:Dasiphora fruticosa	Dasiphora fruticosa	NA	none	AM	species	no	rule	NA	none	NA	none	NA	none
+Shrubs:Gooseberry:Ribes montigenum	Ribes montigenum	deciduous	usda	AM	genus	no	usda	High	usda	Rapid	usda	Moderate	usda
+Shrubs:Raspberry:Rubus Idaeus	Rubus idaeus	deciduous	usda	AM	species	no	usda	Medium	usda	Moderate	usda	Short	usda
+Shrubs:SubFir:Abies lasiocarpa	Abies lasiocarpa	evergreen	usda	EcM	species	no	usda	High	usda	Slow	usda	Long	usda
+Trees:SubFir:Abies lasiocarpa	Abies lasiocarpa	evergreen	usda	EcM	species	no	usda	High	usda	Slow	usda	Long	usda
+Trees:Engelmann:Picea engelmannii	Picea engelmannii	evergreen	usda	EcM	species	no	usda	High	usda	Slow	usda	Long	usda
+Trees:Lodgepole:Pinus contorta	Pinus contorta	evergreen	usda	EcM	species	no	usda	High	usda	Rapid	usda	Long	usda
+Trees:Aspen:Populus tremuloides	Populus tremuloides	deciduous	usda	EcM	species	no	usda	Medium	usda	Rapid	usda	Short	usda

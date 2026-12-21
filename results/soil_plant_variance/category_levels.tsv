@@ -1,0 +1,44 @@
+categorization	level	sites
+"Vegetation type"	"Meadow"	195
+"Vegetation type"	"Shrubs"	97
+"Vegetation type"	"Trees"	112
+"Family"	"Apiaceae"	37
+"Family"	"Asteraceae"	37
+"Family"	"Boraginaceae"	3
+"Family"	"Caprifoliaceae"	7
+"Family"	"Crassulaceae"	4
+"Family"	"Cupressaceae"	3
+"Family"	"Cyperaceae"	3
+"Family"	"Ericaceae"	7
+"Family"	"Fabaceae"	17
+"Family"	"Fumariaceae"	5
+"Family"	"Gentianaceae"	4
+"Family"	"Geraniaceae"	1
+"Family"	"Grossulariaceae"	5
+"Family"	"Iridaceae"	1
+"Family"	"Juncaceae"	2
+"Family"	"Lamiaceae"	2
+"Family"	"Liliaceae"	25
+"Family"	"Onagraceae"	2
+"Family"	"Pinaceae"	84
+"Family"	"Poaceae"	12
+"Family"	"Polygonaceae"	1
+"Family"	"Ranunculaceae"	28
+"Family"	"Rosaceae"	13
+"Family"	"Salicaceae"	100
+"Family"	"Valerianaceae"	1
+"Growth form"	"Forb/herb"	173
+"Growth form"	"Graminoid"	17
+"Growth form"	"Shrub"	100
+"Growth form"	"Subshrub"	1
+"Growth form"	"Tree"	113
+"Leaf habit"	"deciduous"	121
+"Leaf habit"	"evergreen"	93
+"Leaf habit"	"herbaceous"	190
+"Mycorrhizal type"	"AM"	189
+"Mycorrhizal type"	"AM/NM"	12
+"Mycorrhizal type"	"EcM"	184
+"Mycorrhizal type"	"ErM"	7
+"Mycorrhizal type"	"NM"	12
+"N fixation"	"no"	387
+"N fixation"	"yes"	17

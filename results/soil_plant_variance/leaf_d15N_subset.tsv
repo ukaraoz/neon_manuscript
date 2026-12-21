@@ -1,0 +1,14 @@
+variable	label	n	adj_r2_without_d15N	adj_r2_with_d15N	adj_r2_d15N_alone	p_d15N_alone
+"bd"	"Bulk density"	303	0.031	0.04	0.013	0.0247
+"vwc"	"Water content"	299	-0.008	-0.002	0.007	0.0735
+"mbc"	"Microbial C"	305	0.02	0.037	0.015	0.0171
+"mbn"	"Microbial N"	305	0	0.005	0.002	0.212
+"doc"	"Extractable org. C"	305	0.017	0.015	-0.002	0.486
+"tn_ext"	"Total extractable N"	305	0.058	0.055	-0.001	0.453
+"no3"	"Nitrate"	305	0.231	0.361	0.202	9.32e-17
+"nh4"	"Ammonium"	305	0.018	0.034	0.025	0.00318
+"don"	"Dissolved org. N"	305	0.052	0.051	-0.002	0.569
+"ph"	"pH"	295	0.071	0.133	0.071	2.07e-06
+"toc"	"TOC"	300	0.034	0.032	0.002	0.195
+"tic"	"TIC"	300	0.015	0.011	-0.002	0.564
+"n"	"Total N"	299	-0.001	0.002	0.004	0.14
