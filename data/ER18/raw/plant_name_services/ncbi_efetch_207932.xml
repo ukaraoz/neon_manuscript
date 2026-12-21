@@ -1,0 +1,127 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>207932</TaxId>
+    <ScientificName>Iris missouriensis</ScientificName>
+    <OtherNames>
+        <Name>
+            <ClassCDE>authority</ClassCDE>
+            <DispName>Iris missouriensis Nutt., 1834</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>26378</ParentTaxId>
+    <Rank>species</Rank>
+    <Division>Plants and Fungi</Division>
+    <GeneticCode>
+        <GCId>1</GCId>
+        <GCName>Standard</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>1</MGCId>
+        <MGCName>Standard</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Eukaryota; Viridiplantae; Streptophyta; Streptophytina; Embryophyta; Tracheophyta; Euphyllophyta; Spermatophyta; Magnoliopsida; Mesangiospermae; Liliopsida; Petrosaviidae; Asparagales; Iridaceae; Iridoideae; Irideae; Iris</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2759</TaxId>
+            <ScientificName>Eukaryota</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>33090</TaxId>
+            <ScientificName>Viridiplantae</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>35493</TaxId>
+            <ScientificName>Streptophyta</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>131221</TaxId>
+            <ScientificName>Streptophytina</ScientificName>
+            <Rank>subphylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3193</TaxId>
+            <ScientificName>Embryophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58023</TaxId>
+            <ScientificName>Tracheophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>78536</TaxId>
+            <ScientificName>Euphyllophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58024</TaxId>
+            <ScientificName>Spermatophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3398</TaxId>
+            <ScientificName>Magnoliopsida</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1437183</TaxId>
+            <ScientificName>Mesangiospermae</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>4447</TaxId>
+            <ScientificName>Liliopsida</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1437197</TaxId>
+            <ScientificName>Petrosaviidae</ScientificName>
+            <Rank>subclass</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>73496</TaxId>
+            <ScientificName>Asparagales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>26339</TaxId>
+            <ScientificName>Iridaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2507920</TaxId>
+            <ScientificName>Iridoideae</ScientificName>
+            <Rank>subfamily</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2508073</TaxId>
+            <ScientificName>Irideae</ScientificName>
+            <Rank>tribe</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>26378</TaxId>
+            <ScientificName>Iris</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+    </LineageEx>
+    <Properties>
+        <Property>
+            <PropName>pgcode</PropName>
+            <PropValueInt>11</PropValueInt>
+        </Property>
+    </Properties>
+    <CreateDate>2002/05/08 12:00:00</CreateDate>
+    <UpdateDate>2016/08/18 15:04:54</UpdateDate>
+    <PubDate>2003/12/31 18:03:26</PubDate>
+</Taxon>
+
+</TaxaSet>

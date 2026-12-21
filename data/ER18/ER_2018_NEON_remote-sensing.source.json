@@ -1,0 +1,26 @@
+{
+  "raw_dir": "data/ER18/raw",
+  "copied_from": "/Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote",
+  "inputs": {
+    "rs": {
+      "file": "NEON_RS_master_updated_11.28.2023.csv",
+      "md5": "dff7abf74700a42bbde869a7ed9bc9ed"
+    },
+    "sites": {
+      "file": "NEON_Plots_metadata.csv",
+      "md5": "e0ab5418f9ad83b180aa2b8ed8ac599f"
+    }
+  },
+  "built_utc": "2026-12-20T22:37:58Z",
+  "n_sites": 438,
+  "n_columns": 33,
+  "dropped_site_columns": ["Sampling.Area", "Site_Name", "Latitude", "Longitude"],
+  "changes": {
+    "Lidar_TWI_x5_Inf_to_NA": 1,
+    "Lidar_TWI_x5_Inf_sites": "312-ER18"
+  },
+  "output": {
+    "file": "data/ER18/ER_2018_NEON_remote-sensing.csv",
+    "md5": "75c71e9b760dbfb09d2f71c35c1d138a"
+  }
+}

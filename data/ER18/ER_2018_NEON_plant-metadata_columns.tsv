@@ -1,0 +1,53 @@
+column	description	source
+plant_id	join key: Vegetation.Type:PlantCode:Genus Species as recorded (Artemisia trailing space removed)	leaf traits file
+vegetation_type	Meadow, Shrubs or Trees: the vegetation type of the sites	leaf traits file (Vegetation.Type)
+plant_code	field code recorded with the leaf sample	leaf traits file (PlantCode)
+recorded_family	family as recorded	leaf traits file (Family)
+recorded_genus	genus as recorded	leaf traits file (Genus)
+recorded_species	species as recorded	leaf traits file (Species)
+n_sites	number of the 438 sites whose leaf sample is this plant_id	counted in the leaf traits file
+field_code	cover code of the plant in the field species list	species_list.csv (CoverCode/AltFieldCode); for codes not in it, the sites' records in fractional_cover.csv
+field_code_source	species_list or fractional_cover: how field_code was found	this script
+n_sites_cover_confirmed	sites whose cover record carries field_code	fractional_cover.csv
+n_sites_cover_conflict	sites whose matching cover record carries another code	fractional_cover.csv
+cover_conflict_sites	those sites, with the code in the cover record	fractional_cover.csv
+notes	how a cover conflict was resolved (the leaf file's plant is kept) and why	this script (site_notes), from the leaf traits and fractional_cover.csv
+field_family	family in the field species list	species_list.csv (Family)
+field_genus	genus in the field species list	species_list.csv (Genus)
+field_species	species in the field species list	species_list.csv (Species)
+field_notes	identification notes (synonyms, revised determinations)	species_list.csv (Notes; C.F. Rick Williams)
+cover_class	for non-plant cover classes: what the code means	species_list.csv (Notes)
+names_tried	names looked up in USDA PLANTS and NCBI, in order (field-list name, then the recorded names of all plant_ids with this field code; epithets lower case, sp/spp -> genus; Fragaria virgiana corrected to virginiana)	this script
+usda_matched_name	the name that matched a PLANTS name: the first of names_tried that PLANTS accepts, else the first that is a PLANTS synonym	USDA PLANTS PlantSearch
+ncbi_matched_name	the name that matched an NCBI scientific name: the USDA accepted name, names_tried, their binomials, then the genus (so ncbi_rank can be above the plant's rank)	NCBI Taxonomy esearch
+usda_symbol	PLANTS symbol of the accepted taxon	USDA PLANTS PlantProfile
+usda_synonym_symbol	PLANTS symbol of the matched name when it is a synonym	USDA PLANTS PlantProfile
+usda_accepted_name	accepted scientific name, without authors	USDA PLANTS PlantProfile
+usda_rank	rank of the accepted taxon (Species, Variety, Genus)	USDA PLANTS PlantProfile
+usda_common_name	PLANTS common name of the accepted taxon	USDA PLANTS PlantProfile
+common_name_alt	alternative common name, often better recognized than the PLANTS name (e.g. osha, monument plant, corn lily); cover_class for non-plant classes	hand-picked in this script (common_name_alt), from names in common use in Rocky Mountain field guides and ecology; not from a database, not checked against a reference
+usda_family	family	USDA PLANTS PlantProfile (Ancestors)
+usda_order	order	USDA PLANTS PlantProfile (Ancestors)
+usda_group	Dicot, Monocot or Gymnosperm	USDA PLANTS PlantProfile
+usda_growth_habit	PLANTS growth habits	USDA PLANTS PlantProfile
+usda_duration	Perennial, Annual, Biennial	USDA PLANTS PlantProfile
+usda_native_status_L48	native or introduced in the lower 48 states	USDA PLANTS PlantProfile
+ncbi_taxid	NCBI Taxonomy id	NCBI Taxonomy (esearch on the USDA accepted name, else names_tried)
+ncbi_name	NCBI scientific name	NCBI Taxonomy (efetch)
+ncbi_rank	NCBI rank	NCBI Taxonomy (efetch)
+ncbi_class	class	NCBI Taxonomy (efetch, LineageEx)
+ncbi_order	order	NCBI Taxonomy (efetch, LineageEx)
+ncbi_family	family	NCBI Taxonomy (efetch, LineageEx)
+ncbi_lineage	lineage from Spermatophyta to the taxon	NCBI Taxonomy (efetch, LineageEx)
+growth_form	one growth form: the first of Graminoid, Forb/herb, Shrub, Subshrub, Tree found in usda_growth_habit (PLANTS lists several in alphabetical order, e.g. Shrub, Tree for sagebrush)	derived from usda_growth_habit
+taxon	usda_accepted_name, or cover_class for non-plant classes	derived
+name_differs_from_recorded	TRUE when the accepted name differs from the recorded genus and species	derived
+vegetation_types_sampled	vegetation types (M, S, T) where this taxon was sampled, over all plant_ids	derived from the leaf traits file
+n_sites_taxon	sites with this taxon, over all plant_ids	derived from the leaf traits file
+display_name	taxon (M/S/T of this plant_id's vegetation type)	derived
+display_common_name	common_name_alt (M/S/T of this plant_id's vegetation type)	derived
+vegetation_class	Meadow, Shrubs or Trees by what the plant is: Forb/herb and Graminoid -> Meadow, Shrub and Subshrub -> Shrubs, Tree -> Trees; cover classes take their vegetation_type. Differs from vegetation_type when a plant was sampled in another vegetation type (e.g. subalpine fir in a shrub site)	derived from growth_form
+plot_group	group for figures: a taxon with >= 5 sites over all its plant_ids keeps its own group (named by common_name_alt); rarer taxa of one genus that together have >= 5 sites form '<genus> (other species)'; the rest are pooled as other forb / other graminoid / other shrub / other tree, and bare soil and litter as 'bare soil or litter'	derived from n_sites_taxon, growth_form, common_name_alt
+plot_group_rank	rank of plot_group: Meadow groups, then Shrubs, then Trees; within each, by number of sites (most first), pooled groups last	derived
+plot_group_sites	number of sites in plot_group	derived from n_sites
+sort_order	row order 1..n for listing plants: vegetation_class (Meadow, Shrubs, Trees), growth_form (Tree, Shrub, Subshrub, Forb/herb, Graminoid), ncbi_lineage (keeps families and orders together), taxon, plant_id; cover classes last in their class	derived

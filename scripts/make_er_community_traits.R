@@ -2,9 +2,9 @@
 ### prediction tasks; github.com/NicolaFalco/AlphaSubsurface pulls the output from here)
 ### Input:  data/sample2traits_countpermbp.txt (default) or data/sample2traits.txt (--version=raw): sample x trait, column
 ###           sample, then 236 microTrait traits, one row per metagenome sample (904); written by make_fastq2traits.R
-###         data/ER_2018_NEON_soil-physical-chemical-measurements.csv: the ER 2018 soil table (ESS-DIVE submission, 438
-###           soil samples keyed by SampleSiteCode and IGSN; copied from
-###           /Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote/ESSDIVE-submission/, MD5 edf0449b0cb2383c4b9e2493c8ea8009)
+###         data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.csv: the ER 2018 soil table (438 soil samples keyed
+###           by SampleSiteCode and IGSN), built from the raw files by make_er18_soil_table.R; same values as the ESS-DIVE
+###           submission (biogeo_remote/ESSDIVE-submission/, which has CRLF line endings)
 ###         /Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx (sheet ersynthesis_metadata: sample -> IGSN,
 ###           latitude, longitude)
 ###         data/microtrait_pooled_bins_comp50cont25_wneoncoassembly/trait_matrixatgranularity1.txt: per-genome microTrait
@@ -41,7 +41,7 @@ suppressPackageStartupMessages({ library(data.table); library(readxl); library(j
 
 script = sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE))
 repo = if (length(script)) dirname(dirname(normalizePath(script))) else "/Users/ukaraoz/Work/EastRiver/synthesis/scripts/neon_manuscript"
-soil_csv = "data/ER_2018_NEON_soil-physical-chemical-measurements.csv"   # relative to the repo
+soil_csv = "data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.csv"   # relative to the repo
 metadata_xlsx = "/Users/ukaraoz/Work/EastRiver/synthesis/ersynthesis_metadata.xlsx"
 version = "countpermbp"
 args = commandArgs(trailingOnly = TRUE)

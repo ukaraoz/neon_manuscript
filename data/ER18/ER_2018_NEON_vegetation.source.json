@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "leaf": {
+      "file": "data/ER18/raw/NEON_LeafTraits_master_11.28.2023.csv",
+      "md5": "c6f207873dc598d7e8ad211f4194117c"
+    },
+    "plants": {
+      "file": "data/ER18/ER_2018_NEON_plant-metadata.tsv",
+      "md5": "f8e41b13f701698369f63b1f0ffea5a7"
+    }
+  },
+  "built_utc": "2026-12-20T22:29:02Z",
+  "n_sites": 438,
+  "n_columns": 53,
+  "n_plants": 78,
+  "artemisia_genus_fixed": 3,
+  "output": {
+    "file": "data/ER18/ER_2018_NEON_vegetation.csv",
+    "md5": "196157dce168a134bcc2b1027a987077"
+  }
+}

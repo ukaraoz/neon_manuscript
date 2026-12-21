@@ -1,0 +1,123 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>3339</TaxId>
+    <ScientificName>Pinus contorta</ScientificName>
+    <OtherNames>
+        <GenbankCommonName>lodgepole pine</GenbankCommonName>
+        <Name>
+            <ClassCDE>authority</ClassCDE>
+            <DispName>Pinus contorta Douglas ex Loudon, 1838</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>139271</ParentTaxId>
+    <Rank>species</Rank>
+    <Division>Plants and Fungi</Division>
+    <GeneticCode>
+        <GCId>1</GCId>
+        <GCName>Standard</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>1</MGCId>
+        <MGCName>Standard</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Eukaryota; Viridiplantae; Streptophyta; Streptophytina; Embryophyta; Tracheophyta; Euphyllophyta; Spermatophyta; Acrogymnospermae; Pinopsida; Pinidae; Conifers I; Pinales; Pinaceae; Pinus; Pinus subgen. Pinus</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2759</TaxId>
+            <ScientificName>Eukaryota</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>33090</TaxId>
+            <ScientificName>Viridiplantae</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>35493</TaxId>
+            <ScientificName>Streptophyta</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>131221</TaxId>
+            <ScientificName>Streptophytina</ScientificName>
+            <Rank>subphylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3193</TaxId>
+            <ScientificName>Embryophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58023</TaxId>
+            <ScientificName>Tracheophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>78536</TaxId>
+            <ScientificName>Euphyllophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58024</TaxId>
+            <ScientificName>Spermatophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1437180</TaxId>
+            <ScientificName>Acrogymnospermae</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58019</TaxId>
+            <ScientificName>Pinopsida</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3313</TaxId>
+            <ScientificName>Pinidae</ScientificName>
+            <Rank>subclass</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2821352</TaxId>
+            <ScientificName>Conifers I</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1446380</TaxId>
+            <ScientificName>Pinales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3318</TaxId>
+            <ScientificName>Pinaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3337</TaxId>
+            <ScientificName>Pinus</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>139271</TaxId>
+            <ScientificName>Pinus subgen. Pinus</ScientificName>
+            <Rank>subgenus</Rank>
+        </Taxon>
+    </LineageEx>
+    <Properties>
+        <Property>
+            <PropName>pgcode</PropName>
+            <PropValueInt>11</PropValueInt>
+        </Property>
+    </Properties>
+    <CreateDate>1995/02/27 09:24:00</CreateDate>
+    <UpdateDate>2017/06/14 10:56:24</UpdateDate>
+    <PubDate>1993/04/27 01:00:00</PubDate>
+</Taxon>
+
+</TaxaSet>

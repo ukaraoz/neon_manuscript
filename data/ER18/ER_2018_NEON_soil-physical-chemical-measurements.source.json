@@ -1,0 +1,53 @@
+{
+  "raw_dir": "data/ER18/raw",
+  "copied_from": "/Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote",
+  "inputs": {
+    "sites": {
+      "file": "NEON_Plots_metadata.csv",
+      "md5": "e0ab5418f9ad83b180aa2b8ed8ac599f"
+    },
+    "soil": {
+      "file": "NEON_soil_bgc_master_11.28.2023.csv",
+      "md5": "ddec530e687d1923435bc994b81a5833"
+    },
+    "loi": {
+      "file": "NEON_master.bgc_RS_11.18.2022.csv",
+      "md5": "0d0741e124e3261c8d8ffd672795da8f"
+    }
+  },
+  "columns": {
+    "SampleSiteCode": "soil:SampleSiteCode",
+    "IGSN": "sites:IGSN-NEON-soil-2018",
+    "Sampling Area": "sites:Sampling.Area",
+    "Site Name": "sites:Site_Name",
+    "Latitude": "soil:Latitude",
+    "Longitude": "soil:Longitude",
+    "Soil Bulk Density": "soil:Dry.Soil.Bulk.Density",
+    "Soil Volumetric Water Content": "soil:Soil.Water.Content..vol.vol.",
+    "Soil Microbial Biomass C": "soil:Microbial.Biomass.C..ug.C.per.gram.soil.",
+    "Soil Microbial Biomass N": "soil:Microbial.Biomass.N..ug.N.per.gram.soil.",
+    "Soil Microbial Biomass C:N": "soil:Microbial.Biomass.C.N",
+    "Soil DNA Yield": "soil:DNA_Yield..ng.per.ul.",
+    "Soil Total Extractable Organic C": "soil:Total.Extractable.Organic.C..ug.C.per.gram.soil.",
+    "Soil Total Extractable N": "soil:Total.Extractable.Nitrogen..ug.N.per.gram.soil.",
+    "Soil Extractable Nitrate": "soil:Extractable.Nitrate..ug.NO3.N.per.gram.soil.",
+    "Soil Extractable Ammonium": "soil:Extractable.Ammonium..ug.NH4.N.per.gram.soil.",
+    "Soil Dissolved Inorganic N": "soil:Dissolved.Inorganic.Nitrogen..ug.N.per.gram.soil.",
+    "Soil Dissolved Organic N": "soil:Dissolved.Organic.Nitrogen..ug.N.per.gram.soil.",
+    "Soil pH": "soil:Soil_pH",
+    "Soil TOC400": "soil:TOC400",
+    "Soil ROC": "soil:ROC",
+    "Soil TIC": "soil:TIC",
+    "Soil TOC": "soil:TOC",
+    "Soil TC": "soil:TC",
+    "Soil N": "soil:N",
+    "Soil OM loss on ignition": "loi:x_LOI"
+  },
+  "built_utc": "2026-12-20T05:39:22Z",
+  "n_sites": 438,
+  "n_sites_with_loi_row": 427,
+  "output": {
+    "file": "data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.csv",
+    "md5": "7bd3b38baad1b13a55e792c4a42d0652"
+  }
+}

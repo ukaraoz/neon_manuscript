@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "NEON_LeafTraits_master_11.28.2023.csv": "c6f207873dc598d7e8ad211f4194117c",
+    "species_list.csv": "0fe9a007330ef051b0e4d63eb3d6ed76",
+    "fractional_cover.csv": "5781adc741126e9d92bde9567835e887"
+  },
+  "field_package": {
+    "title": "Locations, metadata, and species cover from field sampling survey associated with NEON AOP survey, East River, CO 2018",
+    "authors": "Chadwick KD et al.",
+    "year": 2020,
+    "project": "Watershed Function SFA"
+  },
+  "name_services": {
+    "usda": "https://plantsservices.sc.egov.usda.gov/api",
+    "ncbi": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+    "cache": "data/ER18/raw/plant_name_services",
+    "retrieved_utc": "2026-12-20T22:02:09Z"
+  },
+  "corrections": {
+    "Fragaria virgiana": "Fragaria virginiana"
+  },
+  "site_notes": {
+    "352-ER18": "352-ER18: leaf file records Engelmann spruce, field cover record says SubFir (subalpine fir) 100%; kept as Engelmann spruce: the leaf traits are spruce-like (LMA 432 g/m2, leaf N 0.72%, C:N 81; spruce sites median 382, 0.83%, 65; subalpine fir sites 310, 1.09%, 51) and the neighbouring sites 351-ER18 and 353-ER18 are 100% Engelmann spruce"
+  },
+  "built_utc": "2026-12-20T22:24:31Z",
+  "n_plants": 78,
+  "n_usda_matched": 75,
+  "n_ncbi_matched": 75,
+  "n_cover_conflict_sites": 1
+}

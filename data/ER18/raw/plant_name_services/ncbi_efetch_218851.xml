@@ -1,0 +1,114 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>218851</TaxId>
+    <ScientificName>Aquilegia coerulea</ScientificName>
+    <OtherNames>
+        <Synonym>Aquilegia caerulea</Synonym>
+        <CommonName>Rocky Mountain columbine</CommonName>
+        <Name>
+            <ClassCDE>authority</ClassCDE>
+            <DispName>Aquilegia coerulea E.James, 1823</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>3450</ParentTaxId>
+    <Rank>species</Rank>
+    <Division>Plants and Fungi</Division>
+    <GeneticCode>
+        <GCId>1</GCId>
+        <GCName>Standard</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>1</MGCId>
+        <MGCName>Standard</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Eukaryota; Viridiplantae; Streptophyta; Streptophytina; Embryophyta; Tracheophyta; Euphyllophyta; Spermatophyta; Magnoliopsida; Mesangiospermae; Ranunculales; Ranunculaceae; Thalictroideae; Aquilegia</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2759</TaxId>
+            <ScientificName>Eukaryota</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>33090</TaxId>
+            <ScientificName>Viridiplantae</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>35493</TaxId>
+            <ScientificName>Streptophyta</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>131221</TaxId>
+            <ScientificName>Streptophytina</ScientificName>
+            <Rank>subphylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3193</TaxId>
+            <ScientificName>Embryophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58023</TaxId>
+            <ScientificName>Tracheophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>78536</TaxId>
+            <ScientificName>Euphyllophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>58024</TaxId>
+            <ScientificName>Spermatophyta</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3398</TaxId>
+            <ScientificName>Magnoliopsida</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1437183</TaxId>
+            <ScientificName>Mesangiospermae</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>41768</TaxId>
+            <ScientificName>Ranunculales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3440</TaxId>
+            <ScientificName>Ranunculaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1463137</TaxId>
+            <ScientificName>Thalictroideae</ScientificName>
+            <Rank>subfamily</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3450</TaxId>
+            <ScientificName>Aquilegia</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+    </LineageEx>
+    <Properties>
+        <Property>
+            <PropName>pgcode</PropName>
+            <PropValueInt>11</PropValueInt>
+        </Property>
+    </Properties>
+    <CreateDate>2002/05/08 12:00:00</CreateDate>
+    <UpdateDate>2017/10/31 10:48:44</UpdateDate>
+    <PubDate>2003/01/30 18:01:00</PubDate>
+</Taxon>
+
+</TaxaSet>

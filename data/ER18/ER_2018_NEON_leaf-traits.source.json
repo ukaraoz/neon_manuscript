@@ -1,0 +1,25 @@
+{
+  "raw_dir": "data/ER18/raw",
+  "copied_from": "/Users/ukaraoz/Work/EastRiver/synthesis/data/biogeo_remote",
+  "inputs": {
+    "leaf": {
+      "file": "NEON_LeafTraits_master_11.28.2023.csv",
+      "md5": "c6f207873dc598d7e8ad211f4194117c"
+    },
+    "sites": {
+      "file": "NEON_Plots_metadata.csv",
+      "md5": "e0ab5418f9ad83b180aa2b8ed8ac599f"
+    }
+  },
+  "built_utc": "2026-12-20T21:28:58Z",
+  "n_sites": 438,
+  "n_columns": 22,
+  "dropped_site_columns": ["Sampling.Area", "Site_Name", "Latitude", "Longitude"],
+  "changes": {
+    "Artemisia_trailing_space_fixed": 3
+  },
+  "output": {
+    "file": "data/ER18/ER_2018_NEON_leaf-traits.csv",
+    "md5": "c79cb6c078dd7b4875696a1ba0852de1"
+  }
+}
