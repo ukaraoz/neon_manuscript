@@ -58,9 +58,84 @@ Figure: `01_data_availability`; table: `data_availability.tsv`.
   trees 038, 039 and 041; Rock 292 and 293).
 - Conclusion: missingness looks like lost samples or lab packages at individual sites, unrelated to the design
   factors, so complete-case analysis is unlikely to bias the area and vegetation comparisons. The imputation check
-  (section 6) agrees.
+  (section 8) agrees.
 
-## 4. How much soil variation do sampling area and vegetation type explain?
+## 4. How many samples, and how many have the full set of variables?
+
+Figure: `01_data_availability`; table: `data_availability.tsv`.
+
+- The soil table has 438 samples (sites); 436 have at least one soil value (304 and 305 have none).
+
+| Variable set | Full set, before QC | Full set, after QC |
+|---|---|---|
+| All 20 soil variables | 385 (88.3 % of 436) | 381 (87.4 %) |
+| 13 PCA variables | 398 (91.3 % of 436) | 393 (90.1 %) |
+
+- QC removes the full set from 4 sites for the 20 variables (342, 345, 368 water content; 436 total N) and from 5
+  for the 13 PCA variables (also 203, whose water content was removed while the site already lacked loss on
+  ignition and DNA yield, which are not PCA variables).
+- Percentages of all 438 samples: 87.9 % and 87.0 % (20 variables), 90.9 % and 89.7 % (13 variables).
+
+## 5. How do the soil variables correlate, and does that match known soil relationships?
+
+Figure: `03_correlations`; table: `correlations_spearman.tsv` (Spearman rho, 13 analysis variables, pairwise
+complete). Expected relationships are from general soil science; "matches" means the sign and rough strength agree.
+
+**Relationships that match expectations**
+
+- **Bulk density falls as organic C rises (rho = -0.61).** Organic matter has a low particle density and builds
+  porous aggregates, which is why pedotransfer functions predict bulk density from organic C. Bulk density is also
+  negatively related to microbial C and N, extractable C and N (all about -0.38) and water content (-0.29): dense,
+  mineral soils hold less organic matter, less biomass and less water.
+- **Microbial biomass C and N go together (rho = 0.60).** They come from the same fumigation extraction, and
+  microbial C:N is fairly constrained (typically 5 to 10). The correlation is lower than usual because of the 14
+  sites with impossible C:N below 2 (section 1).
+- **Microbial biomass rises with water content (0.45 to 0.49) and organic C (0.27 to 0.32).** Moisture and substrate
+  are the main controls on biomass. The link with organic C is weaker than in most surveys (often 0.6 to 0.8),
+  again partly because of the failed biomass measurements.
+- **Extractable organic C scales with total organic C (rho = 0.51).** The dissolved pool is a small, roughly
+  constant share of soil organic C (always below 2 % here). It also goes with ammonium (0.29): both are released
+  as organic matter decomposes.
+- **Nitrate and ammonium are positively related (rho = 0.32), and nitrate rises with pH (0.26).** Ammonium is the
+  substrate for nitrification, and nitrifiers are inhibited in acidic soils, so nitrate accumulates where ammonium
+  supply and pH allow it.
+- **Nitrate is negatively related to dissolved organic N (-0.20).** This matches the model of a shift from an
+  organic-N-dominated cycle (N-poor sites, microbes take up organic N directly) to one where mineralization
+  outruns demand and nitrate accumulates.
+- **pH is nearly independent of everything else (|rho| below 0.27).** pH is set mostly by parent material and
+  location (41 % explained by sampling area, section 6), not by organic matter or nutrients at these sites.
+
+**Relationships that are built in, not soil processes**
+
+- **Total extractable N and dissolved organic N (rho = 0.86).** Dissolved organic N is computed as total
+  extractable N minus nitrate and ammonium, and the inorganic part is small, so the two are nearly the same
+  variable. Both also carry the high extractable-N batch (section 1).
+- **Water content with total extractable N and dissolved organic N (0.45).** Plausible biologically (wet soils
+  accumulate dissolved organic N), but water content also enters the per-gram calculation of extractions done on
+  field-moist soil, so part of this may be arithmetic.
+
+**Relationships that contradict expectations: total N looks unreliable**
+
+- **Total N barely tracks organic C (rho = 0.39; 0.32 with loss on ignition).** In soils, organic C and total N
+  normally correlate above 0.9, because almost all soil N is organic and C:N varies within a narrow range (about
+  10 to 25 in mineral soils). TOC, by contrast, tracks loss on ignition well (0.77), a separate method on a separate
+  subsample, so TOC behaves as expected and total N does not.
+- **The implied C:N ratios are often implausible:** TOC/N is below 8 at 21 sites, above 30 at 67 and above 50 at
+  27. The 12 organic soils (TOC 20 to 55 %) mostly have total N of only 0.25 to 0.3 %, the same as ordinary
+  mineral soils, giving C:N of 70 to 200. Organic horizons are typically 1 to 2 % N with C:N of 20 to 40.
+- **Total N instead tracks TIC (rho = 0.70) and ROC (0.51),** the fractions released at high temperature, with
+  TIC about 1.3 x total N at most sites (interquartile range 1.1 to 1.8). The link holds within low, medium and
+  high TOC sites (0.55 to 0.72), so it is not driven by organic matter. TIC also does not behave like carbonate
+  (section 1).
+- **Interpretation:** total N, TIC and probably ROC appear to share a measurement artefact (instrument run,
+  calibration or the combustion step that releases them) rather than reflect soil N and carbonate. This matters for
+  the analysis: PC3 is essentially a "TIC + total N" axis (section 7) and may be measurement structure, not soil
+  variation. Microbial N also tracks organic C (0.32) better than total N (0.18), consistent with total N being the
+  odd one out.
+- **Recommendation:** ask the data providers how total N was measured (instrument, combustion temperature,
+  standards) before using it or C:N ratios; meanwhile consider running the PCA without total N and TIC as a check.
+
+## 6. How much soil variation do sampling area and vegetation type explain?
 
 Figure: `04_variance_partition`; tables: `variance_partition_*.tsv`, `permanova.tsv`.
 
@@ -71,7 +146,7 @@ Figure: `04_variance_partition`; tables: `variance_partition_*.tsv`, `permanova.
   matters most for nitrate (14 %), bulk density (13 %), extractable organic C (11 %), TOC (9 %) and water
   content (9 %). Microbial C, ammonium and extractable N are almost unexplained by either (85 to 89 %).
 
-## 5. What are the main axes of soil variation (PCA)?
+## 7. What are the main axes of soil variation (PCA)?
 
 Figures: `05_pca_scree`, `06_pca_biplot`, `07_pca_by_sampling_area`; tables: `pca_variance.tsv`, `pca_loadings.tsv`.
 
@@ -82,7 +157,7 @@ Figures: `05_pca_scree`, `06_pca_biplot`, `07_pca_by_sampling_area`; tables: `pc
   extractable C. PC3 is total N and TIC against the extractable-N variables. PC2 and PC3 have nearly equal
   eigenvalues, so they are best read as a plane rather than as two separate axes.
 
-## 6. Do the conclusions hold under robustness checks?
+## 8. Do the conclusions hold under robustness checks?
 
 Figures: `08_pca_ext_N_high_group`, `09_pca_robust_vs_classical`, `10_tsne`, `11_ext_N_high_group_prediction`;
 tables: `organic_soils_check.tsv`, `ext_N_high_group_tests.tsv`, `sensitivity_imputation.tsv`.
@@ -100,6 +175,8 @@ tables: `organic_soils_check.tsv`, `ext_N_high_group_tests.tsv`, `sensitivity_im
   substance: PC1 congruence 0.998, variance partition and PERMANOVA within 0.5 percentage points.
 
 ## Open questions
+
+- Total N: how was it measured, and should it (with TIC) stay in the analysis? (section 5)
 
 - Keep dissolved organic N in the PCA, or drop it as derived?
 - Add a comparison PCA without total extractable N and dissolved organic N?

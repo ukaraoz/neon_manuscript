@@ -31,7 +31,8 @@
 ###    triangles) and removed (crosses) values are coloured by the reason, which the panel legend lists with counts;
 ###    dashed lines are the QC thresholds. Skewed variables are on a log axis (zeros drawn at half the smallest
 ###    positive value, noted in the panel title). The issue found for each variable is listed in qc_issues.tsv.
-###    Figures are numbered in the order they are made: 01 data availability, 02 QC boxplots, 03 onward the analysis.
+###    Figures are numbered in the order they are made: 01 data availability, 02 QC boxplots, 02b histograms of every
+###    soil variable (raw values before QC, linear axes), 03 onward the analysis.
 ### 2. Variables (13 measured or not derived from other analysed ones):
 ###      bulk density, water content, microbial biomass C and N, extractable organic C, total extractable N,
 ###      nitrate, ammonium, dissolved organic N, pH, TOC, TIC, total N.
@@ -300,6 +301,24 @@ p_qc = patchwork::wrap_plots(pl, nrow = 1, widths = wd) +
 qc_w = 2.7 * length(levels(L$panel)) + 0.25 * (length(cls) - 1); qc_h = 10
 ggsave(file.path(out_dir, "02_qc_boxplots.pdf"), p_qc, width = qc_w, height = qc_h, limitsize = FALSE)
 ggsave(file.path(out_dir, "02_qc_boxplots.png"), p_qc, width = qc_w, height = qc_h, dpi = 150, bg = "white", limitsize = FALSE)
+
+# ---- QC figure 02b: distribution of every soil variable, raw values on linear axes (before QC, original ranges) -----
+Dn = do.call(rbind, lapply(allv, function(v) {
+  x = V(v)[has_any]; x = x[!is.na(x)]; u = unit_of[[v]]
+  data.frame(panel = paste(strwrap(paste0(if (v == "Soil N") "Total N" else sub("^Soil ", "", v),
+                                          if (!is.na(u) && nzchar(u)) paste0(" (", u, ")") else ""), 30), collapse = "\n"),
+             value = x)
+}))
+Dn$panel = factor(Dn$panel, unique(Dn$panel))
+p = ggplot(Dn, aes(value)) +
+  geom_histogram(bins = 40, fill = "#8c8c8c", colour = "white", linewidth = 0.15) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  facet_wrap(~ panel, ncol = 5, scales = "free") +
+  labs(x = NULL, y = "Sites") +
+  theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
+        strip.text = element_text(size = 9, hjust = 0, face = "bold", lineheight = 0.95), axis.text = element_text(size = 8),
+        axis.title = element_text(size = 10), panel.spacing = unit(10, "pt"))
+save_fig(p, "02b_distributions", 12, 8.5)
 
 # ---- 2. transform ----------------------------------------------------------------------------------------------
 logged = setdiff(names(vars), c("bd", "ph"))
