@@ -1,0 +1,15 @@
+quantity	complete_cases	imputed
+"PC1 % variance"	28.23	28.7
+"PC2 % variance"	13.96	13.66
+"PC3 % variance"	13.18	13.1
+"PC1 loadings, Tucker congruence with complete-case PCA"	1	0.998
+"PC2 loadings, Tucker congruence with complete-case PCA"	1	0.942
+"PC3 loadings, Tucker congruence with complete-case PCA"	1	0.944
+"varpart adj R2: sampling area only"	0.1701	0.1669
+"varpart adj R2: vegetation type only"	0.0492	0.0505
+"varpart adj R2: shared"	-3e-04	0.0016
+"varpart adj R2: unexplained"	0.7811	0.781
+"PERMANOVA R2 (margin): area"	0.1931	0.1886
+"PERMANOVA R2 (margin): veg"	0.0517	0.0528
+"sites"	393	418
+"values imputed"	0	34

@@ -1,0 +1,21 @@
+variable	n_sites	n_flagged	n_removed	reasons	thresholds	issue
+Soil Bulk Density	423	4	0	bulk density < 0.2 (organic soil): 4	0.2	Plausible. Sites below 0.2 g/cm3 are organic soils (loss on ignition 49-72 %); density falls as organic matter rises.
+Soil Volumetric Water Content	424	0	4	water content < 0: 2; water content > 1: 1; water content > porosity (1 - BD/2.65): 1	0, 1	Below 0, above 1, or above total porosity (1 - BD/2.65) is impossible: 4 values removed.
+Soil Microbial Biomass C	428	14	0	microbial C:N < 2 (biomass C likely failed): 14	""	Range normal, but where microbial C:N < 2 biomass C is probably a failed measurement (flagged, kept).
+Soil Microbial Biomass N	428	0	0	""	""	Plausible.
+Soil Microbial Biomass C:N	428	14	0	microbial C:N < 2: 14	2, 3	Derived (C / N). Below 3 (32 sites) is unlikely and below 2 (flagged) impossible for microbial cells.
+Soil DNA Yield	426	10	0	DNA yield < 0.7 (possible failed extraction): 10	0.7	Lab extraction yield; left out of the analysis. Sites below 0.7 ng/ul may be failed extractions.
+Soil Total Extractable Organic C	428	0	0	""	""	Plausible; always below 2 % of soil organic C.
+Soil Total Extractable N	428	67	0	total extractable N > 45 ug/g (high group): 67	45	Two groups with a gap at 30-50: the high group (> 45, flagged) is not explained by the other variables and clusters by date - likely a lab batch.
+Soil Extractable Nitrate	428	16	0	zero (below detection): 16	""	Plausible. Zeros are below detection (flagged; drawn at half the smallest positive value).
+Soil Extractable Ammonium	428	6	0	ammonium > 20 ug/g: 1; zero (below detection): 5	20	Plausible. Zeros below detection; one spike (322-ER18, 51 ug/g, ~25x the median) flagged and kept.
+Soil Dissolved Inorganic N	428	0	0	""	""	Derived (nitrate + ammonium); carries the ammonium spike at 322-ER18.
+Soil Dissolved Organic N	428	67	0	total extractable N > 45 (high group): 67	45	Derived (total extractable N - inorganic N); carries the high extractable-N group (flagged).
+Soil pH	417	0	0	""	""	Plausible for montane soils.
+Soil TOC400	427	0	0	""	""	Plausible; part of TOC, not analysed separately.
+Soil ROC	427	10	0	ROC = 0: 10	""	Plausible; zeros at 10 sites (flagged). Part of TOC, not analysed separately.
+Soil TIC	427	94	0	TIC > 0.5 % at pH < 6 (unlikely carbonate): 94	0.5	Probably not carbonate: does not follow pH; above 0.5 % at pH < 6 (flagged) carbonate cannot persist. Kept under its own name.
+Soil TOC	427	47	0	TOC / loss on ignition < 0.2: 2; TOC / loss on ignition > 1 (TOC above OM): 45	20	Derived (TOC400 + ROC). Flagged where TOC / loss on ignition < 0.2 or > 1 (organic matter is ~50 % C); above 20 % are organic soils.
+Soil TC	427	0	0	""	""	Derived (TOC + TIC); not analysed.
+Soil N	427	0	1	total N < 0.05 %: 1	0.05	Plausible except 436-ER18 (0.016 %, TOC/N 177; next lowest 0.11 %): removed.
+Soil OM loss on ignition	414	47	0	TOC / loss on ignition < 0.2: 2; TOC / loss on ignition > 1 (TOC above OM): 45	""	Not analysed: separate 2022 subsample; disagrees with TOC (flagged where TOC / LOI < 0.2 or > 1).

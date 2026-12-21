@@ -1,0 +1,394 @@
+SampleSiteCode	area	veg	robust_distance	outlying
+"001-ER18"	"RMBL - RM"	"Meadow"	3.847	FALSE
+"002-ER18"	"RMBL - RM"	"Meadow"	3.329	FALSE
+"003-ER18"	"RMBL - RM"	"Meadow"	3.669	FALSE
+"004-ER18"	"RMBL - RM"	"Meadow"	8.249	TRUE
+"005-ER18"	"RMBL - RM"	"Meadow"	3.068	FALSE
+"006-ER18"	"RMBL - RM"	"Meadow"	9.206	TRUE
+"007-ER18"	"RMBL - RM"	"Meadow"	4.604	FALSE
+"008-ER18"	"RMBL - RM"	"Meadow"	2.649	FALSE
+"009-ER18"	"RMBL - RM"	"Meadow"	6.473	TRUE
+"010-ER18"	"PH"	"Meadow"	3.345	FALSE
+"011-ER18"	"PH"	"Meadow"	2.13	FALSE
+"012-ER18"	"PH"	"Meadow"	3.421	FALSE
+"013-ER18"	"PH"	"Meadow"	3.93	FALSE
+"014-ER18"	"PH"	"Meadow"	2.928	FALSE
+"015-ER18"	"PH"	"Meadow"	3.325	FALSE
+"017-ER18"	"PH"	"Meadow"	5.777	TRUE
+"018-ER18"	"PH"	"Meadow"	3.31	FALSE
+"019-ER18"	"PH"	"Meadow"	4.118	FALSE
+"021-ER18"	"RMBL - RM"	"Shrubs"	2.667	FALSE
+"022-ER18"	"RMBL - RM"	"Shrubs"	5.511	TRUE
+"023-ER18"	"RMBL - RM"	"Shrubs"	2.435	FALSE
+"024-ER18"	"RMBL - RM"	"Shrubs"	5.237	TRUE
+"026-ER18"	"RMBL - RM"	"Shrubs"	2.41	FALSE
+"027-ER18"	"RMBL - RM"	"Shrubs"	4.363	FALSE
+"028-ER18"	"RMBL - RM"	"Shrubs"	4.058	FALSE
+"029-ER18"	"RMBL - RM"	"Shrubs"	5.351	TRUE
+"030-ER18"	"RMBL - RM"	"Shrubs"	2.94	FALSE
+"031-ER18"	"RMBL - RM"	"Trees"	10.075	TRUE
+"032-ER18"	"RMBL - RM"	"Trees"	11.861	TRUE
+"033-ER18"	"PH"	"Trees"	2.927	FALSE
+"034-ER18"	"PH"	"Trees"	3.672	FALSE
+"035-ER18"	"PH"	"Trees"	3.039	FALSE
+"036-ER18"	"PH"	"Trees"	7.212	TRUE
+"037-ER18"	"PH"	"Trees"	3.503	FALSE
+"040-ER18"	"PH"	"Trees"	7.101	TRUE
+"042-ER18"	"PH"	"Trees"	11.214	TRUE
+"043-ER18"	"SG"	"Trees"	5.814	TRUE
+"044-ER18"	"PH"	"Meadow"	8.808	TRUE
+"045-ER18"	"PH"	"Meadow"	8.036	TRUE
+"046-ER18"	"PH"	"Meadow"	4.858	FALSE
+"047-ER18"	"PH"	"Meadow"	4.338	FALSE
+"048-ER18"	"PH"	"Meadow"	3.425	FALSE
+"049-ER18"	"PH"	"Meadow"	3.181	FALSE
+"050-ER18"	"PH"	"Meadow"	2.736	FALSE
+"051-ER18"	"PH"	"Meadow"	3.109	FALSE
+"052-ER18"	"PH"	"Meadow"	9.798	TRUE
+"053-ER18"	"PH"	"Meadow"	3.37	FALSE
+"054-ER18"	"PH"	"Meadow"	8.255	TRUE
+"055-ER18"	"PH"	"Shrubs"	5.001	TRUE
+"056-ER18"	"PH"	"Shrubs"	12.201	TRUE
+"057-ER18"	"PH"	"Shrubs"	6.849	TRUE
+"058-ER18"	"PH"	"Shrubs"	9.957	TRUE
+"060-ER18"	"PH"	"Shrubs"	2.881	FALSE
+"062-ER18"	"PH"	"Shrubs"	4.492	FALSE
+"063-ER18"	"PH"	"Shrubs"	2.237	FALSE
+"064-ER18"	"PH"	"Shrubs"	5.6	TRUE
+"065-ER18"	"SG"	"Meadow"	5.677	TRUE
+"066-ER18"	"SG"	"Meadow"	4.581	FALSE
+"067-ER18"	"SG"	"Meadow"	5.171	TRUE
+"068-ER18"	"SG"	"Meadow"	6.583	TRUE
+"069-ER18"	"SG"	"Meadow"	5.411	TRUE
+"070-ER18"	"SG"	"Meadow"	5.705	TRUE
+"071-ER18"	"SG"	"Meadow"	2.4	FALSE
+"072-ER18"	"SG"	"Meadow"	2.455	FALSE
+"073-ER18"	"SG"	"Meadow"	10.237	TRUE
+"074-ER18"	"SG"	"Meadow"	2.71	FALSE
+"075-ER18"	"SG"	"Meadow"	3.44	FALSE
+"076-ER18"	"SG"	"Meadow"	3.527	FALSE
+"077-ER18"	"SG"	"Meadow"	2.951	FALSE
+"078-ER18"	"SG"	"Meadow"	2.827	FALSE
+"079-ER18"	"SG"	"Meadow"	3.697	FALSE
+"080-ER18"	"SG"	"Meadow"	4.284	FALSE
+"081-ER18"	"SG"	"Meadow"	2.608	FALSE
+"082-ER18"	"SG"	"Meadow"	4.806	FALSE
+"083-ER18"	"SG"	"Meadow"	2.461	FALSE
+"084-ER18"	"SG"	"Meadow"	3.737	FALSE
+"085-ER18"	"SG"	"Shrubs"	6.86	TRUE
+"086-ER18"	"SG"	"Shrubs"	7.732	TRUE
+"087-ER18"	"SG"	"Shrubs"	6.122	TRUE
+"089-ER18"	"SG"	"Shrubs"	4.559	FALSE
+"090-ER18"	"SG"	"Shrubs"	4.566	FALSE
+"091-ER18"	"SG"	"Shrubs"	10.265	TRUE
+"092-ER18"	"SG"	"Shrubs"	8.369	TRUE
+"093-ER18"	"SG"	"Shrubs"	4.347	FALSE
+"094-ER18"	"SG"	"Shrubs"	7.956	TRUE
+"095-ER18"	"SG"	"Trees"	8.861	TRUE
+"096-ER18"	"SG"	"Trees"	4.722	FALSE
+"097-ER18"	"SG"	"Trees"	4.882	FALSE
+"098-ER18"	"SG"	"Trees"	4.422	FALSE
+"099-ER18"	"SG"	"Trees"	7.668	TRUE
+"100-ER18"	"SG"	"Trees"	9.544	TRUE
+"101-ER18"	"SG"	"Trees"	10.406	TRUE
+"102-ER18"	"SG"	"Trees"	7.197	TRUE
+"103-ER18"	"SG"	"Trees"	2.981	FALSE
+"104-ER18"	"Bradley"	"Shrubs"	5.005	TRUE
+"105-ER18"	"Bradley"	"Shrubs"	2.876	FALSE
+"106-ER18"	"Bradley"	"Shrubs"	3.549	FALSE
+"107-ER18"	"Bradley"	"Shrubs"	3.642	FALSE
+"108-ER18"	"Bradley"	"Shrubs"	2.993	FALSE
+"109-ER18"	"Bradley"	"Shrubs"	7.12	TRUE
+"110-ER18"	"Bradley"	"Shrubs"	8.535	TRUE
+"111-ER18"	"Bradley"	"Shrubs"	4.146	FALSE
+"112-ER18"	"Bradley"	"Shrubs"	5.471	TRUE
+"113-ER18"	"Bradley"	"Shrubs"	3.426	FALSE
+"114-ER18"	"Bradley"	"Trees"	5.703	TRUE
+"115-ER18"	"Bradley"	"Trees"	10.183	TRUE
+"116-ER18"	"Bradley"	"Trees"	14.254	TRUE
+"117-ER18"	"Bradley"	"Trees"	14.679	TRUE
+"118-ER18"	"Bradley"	"Trees"	2.795	FALSE
+"119-ER18"	"Bradley"	"Trees"	3.774	FALSE
+"120-ER18"	"Bradley"	"Trees"	14.71	TRUE
+"121-ER18"	"Bradley"	"Trees"	9.71	TRUE
+"122-ER18"	"Bradley"	"Trees"	3.604	FALSE
+"126-ER18"	"WGM"	"Trees"	21.125	TRUE
+"128-ER18"	"WGM"	"Trees"	3.329	FALSE
+"129-ER18"	"WGM"	"Trees"	2.613	FALSE
+"130-ER18"	"WGM"	"Trees"	10.73	TRUE
+"131-ER18"	"WGM"	"Trees"	11.213	TRUE
+"132-ER18"	"WGM"	"Trees"	9.916	TRUE
+"133-ER18"	"WGM"	"Trees"	11.013	TRUE
+"134-ER18"	"WGM"	"Shrubs"	10.254	TRUE
+"135-ER18"	"WGM"	"Shrubs"	5.848	TRUE
+"136-ER18"	"WGM"	"Shrubs"	12.972	TRUE
+"137-ER18"	"WGM"	"Shrubs"	2.823	FALSE
+"138-ER18"	"WGM"	"Shrubs"	11.874	TRUE
+"139-ER18"	"WGM"	"Shrubs"	12.795	TRUE
+"140-ER18"	"WGM"	"Shrubs"	13.158	TRUE
+"141-ER18"	"WGM"	"Shrubs"	3.101	FALSE
+"142-ER18"	"WGM"	"Shrubs"	4.898	FALSE
+"143-ER18"	"WGM"	"Shrubs"	3.461	FALSE
+"144-ER18"	"Bradley"	"Meadow"	2.514	FALSE
+"145-ER18"	"Bradley"	"Meadow"	3.076	FALSE
+"146-ER18"	"Bradley"	"Meadow"	9.895	TRUE
+"147-ER18"	"Bradley"	"Meadow"	10.442	TRUE
+"148-ER18"	"Bradley"	"Meadow"	23.644	TRUE
+"149-ER18"	"Bradley"	"Meadow"	2.69	FALSE
+"150-ER18"	"Bradley"	"Meadow"	2.813	FALSE
+"151-ER18"	"Bradley"	"Meadow"	10.887	TRUE
+"152-ER18"	"Bradley"	"Meadow"	9.367	TRUE
+"153-ER18"	"Bradley"	"Meadow"	10.353	TRUE
+"154-ER18"	"T403"	"Meadow"	4.259	FALSE
+"155-ER18"	"Bradley"	"Meadow"	2.175	FALSE
+"156-ER18"	"T403"	"Meadow"	2.435	FALSE
+"157-ER18"	"T403"	"Meadow"	1.989	FALSE
+"158-ER18"	"T403"	"Meadow"	3.722	FALSE
+"159-ER18"	"T403"	"Meadow"	3.99	FALSE
+"160-ER18"	"T403"	"Meadow"	10.355	TRUE
+"161-ER18"	"T403"	"Meadow"	9.794	TRUE
+"162-ER18"	"T403"	"Meadow"	2.26	FALSE
+"163-ER18"	"T403"	"Meadow"	2.953	FALSE
+"164-ER18"	"WGM"	"Meadow"	10.231	TRUE
+"165-ER18"	"WGM"	"Meadow"	2.598	FALSE
+"166-ER18"	"WGM"	"Meadow"	3.023	FALSE
+"167-ER18"	"WGM"	"Meadow"	3.429	FALSE
+"168-ER18"	"WGM"	"Meadow"	10.143	TRUE
+"169-ER18"	"WGM"	"Meadow"	3.072	FALSE
+"170-ER18"	"WGM"	"Meadow"	7.088	TRUE
+"172-ER18"	"WGM"	"Meadow"	4.1	FALSE
+"173-ER18"	"WGM"	"Meadow"	3.107	FALSE
+"174-ER18"	"WGM"	"Meadow"	3.393	FALSE
+"175-ER18"	"WGM"	"Meadow"	3.486	FALSE
+"176-ER18"	"WGM"	"Meadow"	2.492	FALSE
+"177-ER18"	"UC"	"Trees"	5.985	TRUE
+"178-ER18"	"UC"	"Trees"	3.009	FALSE
+"179-ER18"	"UC"	"Trees"	4.131	FALSE
+"180-ER18"	"WGM"	"Meadow"	14.994	TRUE
+"181-ER18"	"UC"	"Trees"	10.387	TRUE
+"182-ER18"	"WGM"	"Meadow"	4.757	FALSE
+"183-ER18"	"UC"	"Trees"	5.233	TRUE
+"184-ER18"	"UC"	"Trees"	13.158	TRUE
+"185-ER18"	"UC"	"Trees"	12.152	TRUE
+"186-ER18"	"UC"	"Trees"	3.389	FALSE
+"187-ER18"	"UC"	"Trees"	9.896	TRUE
+"188-ER18"	"UC"	"Trees"	10.95	TRUE
+"189-ER18"	"UC"	"Shrubs"	3.925	FALSE
+"190-ER18"	"UC"	"Shrubs"	4.073	FALSE
+"191-ER18"	"UC"	"Shrubs"	12.003	TRUE
+"192-ER18"	"UC"	"Shrubs"	3.777	FALSE
+"193-ER18"	"UC"	"Shrubs"	23.806	TRUE
+"194-ER18"	"UC"	"Shrubs"	5.674	TRUE
+"195-ER18"	"UC"	"Shrubs"	4.179	FALSE
+"196-ER18"	"UC"	"Shrubs"	3.033	FALSE
+"197-ER18"	"UC"	"Shrubs"	10.779	TRUE
+"198-ER18"	"UC"	"Shrubs"	2.557	FALSE
+"199-ER18"	"UC"	"Meadow"	4.758	FALSE
+"200-ER18"	"UC"	"Meadow"	2.457	FALSE
+"201-ER18"	"UC"	"Meadow"	2.346	FALSE
+"202-ER18"	"UC"	"Meadow"	3.534	FALSE
+"204-ER18"	"UC"	"Meadow"	23.246	TRUE
+"205-ER18"	"UC"	"Meadow"	2.901	FALSE
+"206-ER18"	"UC"	"Meadow"	9.845	TRUE
+"207-ER18"	"UC"	"Meadow"	4.735	FALSE
+"208-ER18"	"UC"	"Meadow"	3.619	FALSE
+"209-ER18"	"UC"	"Meadow"	24.102	TRUE
+"210-ER18"	"UC"	"Meadow"	6.849	TRUE
+"211-ER18"	"UC"	"Meadow"	3.192	FALSE
+"212-ER18"	"UC"	"Meadow"	3.099	FALSE
+"213-ER18"	"UC"	"Meadow"	3.865	FALSE
+"214-ER18"	"UC"	"Meadow"	11.157	TRUE
+"215-ER18"	"UC"	"Meadow"	5.958	TRUE
+"216-ER18"	"UC"	"Meadow"	21.532	TRUE
+"217-ER18"	"UC"	"Meadow"	8.574	TRUE
+"218-ER18"	"UC"	"Meadow"	10.928	TRUE
+"219-ER18"	"WGU"	"Meadow"	2.998	FALSE
+"220-ER18"	"WGU"	"Meadow"	3.025	FALSE
+"221-ER18"	"WGU"	"Meadow"	2.378	FALSE
+"222-ER18"	"WGU"	"Meadow"	2.985	FALSE
+"223-ER18"	"WGU"	"Meadow"	2.937	FALSE
+"224-ER18"	"WGU"	"Meadow"	9.777	TRUE
+"225-ER18"	"WGU"	"Meadow"	4.277	FALSE
+"226-ER18"	"WGU"	"Meadow"	2.973	FALSE
+"227-ER18"	"WGU"	"Meadow"	9.978	TRUE
+"228-ER18"	"WGU"	"Meadow"	2.972	FALSE
+"229-ER18"	"WGU"	"Meadow"	3.168	FALSE
+"230-ER18"	"WGU"	"Meadow"	2.458	FALSE
+"231-ER18"	"WGU"	"Meadow"	3.227	FALSE
+"232-ER18"	"WGU"	"Meadow"	2.664	FALSE
+"233-ER18"	"WGU"	"Meadow"	3.846	FALSE
+"234-ER18"	"WGU"	"Meadow"	2.76	FALSE
+"235-ER18"	"WGU"	"Meadow"	3.399	FALSE
+"236-ER18"	"WGU"	"Meadow"	3.342	FALSE
+"237-ER18"	"WGU"	"Meadow"	3.846	FALSE
+"239-ER18"	"WGU"	"Shrubs"	4.116	FALSE
+"240-ER18"	"WGU"	"Shrubs"	3.857	FALSE
+"241-ER18"	"WGU"	"Shrubs"	3.195	FALSE
+"242-ER18"	"WGU"	"Shrubs"	4.636	FALSE
+"243-ER18"	"WGU"	"Shrubs"	2.993	FALSE
+"244-ER18"	"WGU"	"Shrubs"	11.474	TRUE
+"245-ER18"	"WGU"	"Shrubs"	11.108	TRUE
+"246-ER18"	"WGU"	"Shrubs"	13.664	TRUE
+"247-ER18"	"WGU"	"Shrubs"	5.93	TRUE
+"248-ER18"	"WGU"	"Shrubs"	3.431	FALSE
+"249-ER18"	"WGU"	"Trees"	2.694	FALSE
+"250-ER18"	"WGU"	"Trees"	3.891	FALSE
+"251-ER18"	"WGU"	"Trees"	2.631	FALSE
+"252-ER18"	"WGU"	"Trees"	11.165	TRUE
+"253-ER18"	"WGU"	"Trees"	2.807	FALSE
+"254-ER18"	"WGU"	"Trees"	2.268	FALSE
+"255-ER18"	"WGU"	"Trees"	11.352	TRUE
+"256-ER18"	"WGU"	"Trees"	6.004	TRUE
+"257-ER18"	"WGU"	"Trees"	3.8	FALSE
+"258-ER18"	"WGU"	"Trees"	3.756	FALSE
+"259-ER18"	"Rock"	"Meadow"	3.914	FALSE
+"260-ER18"	"Rock"	"Meadow"	2.451	FALSE
+"261-ER18"	"Rock"	"Meadow"	5.573	TRUE
+"262-ER18"	"Rock"	"Meadow"	2.914	FALSE
+"263-ER18"	"Rock"	"Meadow"	3.752	FALSE
+"264-ER18"	"Rock"	"Meadow"	2.828	FALSE
+"266-ER18"	"Rock"	"Meadow"	3.111	FALSE
+"268-ER18"	"Rock"	"Meadow"	2.534	FALSE
+"269-ER18"	"Rock"	"Meadow"	4.961	FALSE
+"271-ER18"	"Rock"	"Meadow"	6.944	TRUE
+"272-ER18"	"Rock"	"Meadow"	2.883	FALSE
+"273-ER18"	"Rock"	"Meadow"	3.22	FALSE
+"274-ER18"	"Rock"	"Meadow"	3.511	FALSE
+"275-ER18"	"Rock"	"Meadow"	4.049	FALSE
+"277-ER18"	"Rock"	"Meadow"	3.51	FALSE
+"278-ER18"	"Rock"	"Meadow"	3.459	FALSE
+"280-ER18"	"Rock"	"Shrubs"	4.458	FALSE
+"281-ER18"	"Rock"	"Shrubs"	3.055	FALSE
+"282-ER18"	"Rock"	"Shrubs"	3.862	FALSE
+"283-ER18"	"Rock"	"Shrubs"	3.365	FALSE
+"284-ER18"	"Rock"	"Shrubs"	3.856	FALSE
+"285-ER18"	"Rock"	"Shrubs"	4.81	FALSE
+"286-ER18"	"Rock"	"Shrubs"	4.032	FALSE
+"287-ER18"	"Rock"	"Shrubs"	10.732	TRUE
+"288-ER18"	"Rock"	"Shrubs"	4.122	FALSE
+"289-ER18"	"Rock"	"Trees"	12.666	TRUE
+"290-ER18"	"Rock"	"Trees"	2.597	FALSE
+"291-ER18"	"Rock"	"Trees"	8.895	TRUE
+"294-ER18"	"Rock"	"Trees"	5.2	TRUE
+"295-ER18"	"Rock"	"Trees"	13.826	TRUE
+"296-ER18"	"Rock"	"Trees"	9.594	TRUE
+"297-ER18"	"Rock"	"Trees"	3.633	FALSE
+"298-ER18"	"Rock"	"Trees"	4.89	FALSE
+"299-ER18"	"LS"	"Trees"	9.84	TRUE
+"300-ER18"	"LS"	"Trees"	5.389	TRUE
+"301-ER18"	"LS"	"Trees"	11.562	TRUE
+"303-ER18"	"LS"	"Trees"	5.122	TRUE
+"306-ER18"	"LS"	"Trees"	5.238	TRUE
+"307-ER18"	"LS"	"Trees"	6.294	TRUE
+"308-ER18"	"LS"	"Trees"	5.519	TRUE
+"309-ER18"	"LS"	"Shrubs"	3.426	FALSE
+"310-ER18"	"LS"	"Shrubs"	3.533	FALSE
+"311-ER18"	"LS"	"Shrubs"	3.947	FALSE
+"312-ER18"	"LS"	"Shrubs"	2.574	FALSE
+"313-ER18"	"LS"	"Shrubs"	3.426	FALSE
+"314-ER18"	"LS"	"Shrubs"	8.432	TRUE
+"315-ER18"	"LS"	"Shrubs"	3.731	FALSE
+"316-ER18"	"LS"	"Shrubs"	10.943	TRUE
+"317-ER18"	"LS"	"Shrubs"	3.529	FALSE
+"318-ER18"	"LS"	"Shrubs"	3.9	FALSE
+"319-ER18"	"PG"	"Trees"	3.737	FALSE
+"320-ER18"	"PG"	"Trees"	5.128	TRUE
+"321-ER18"	"PG"	"Trees"	6.736	TRUE
+"322-ER18"	"PG"	"Trees"	17.484	TRUE
+"323-ER18"	"PG"	"Trees"	9.178	TRUE
+"324-ER18"	"RMBL - RM"	"Trees"	2.447	FALSE
+"325-ER18"	"RMBL - RM"	"Trees"	3.364	FALSE
+"326-ER18"	"RMBL - RM"	"Trees"	2.916	FALSE
+"327-ER18"	"RMBL - RM"	"Trees"	10.834	TRUE
+"328-ER18"	"PG"	"Trees"	10.016	TRUE
+"329-ER18"	"PG"	"Trees"	16.871	TRUE
+"330-ER18"	"PG"	"Trees"	3.97	FALSE
+"331-ER18"	"PG"	"Trees"	13.79	TRUE
+"332-ER18"	"PG"	"Trees"	2.864	FALSE
+"334-ER18"	"PG"	"Meadow"	3.114	FALSE
+"335-ER18"	"PG"	"Meadow"	3.048	FALSE
+"336-ER18"	"PG"	"Meadow"	3.708	FALSE
+"337-ER18"	"PG"	"Meadow"	2.247	FALSE
+"338-ER18"	"PG"	"Meadow"	3.241	FALSE
+"339-ER18"	"PG"	"Meadow"	3.261	FALSE
+"340-ER18"	"PG"	"Meadow"	6.87	TRUE
+"341-ER18"	"PG"	"Meadow"	2.26	FALSE
+"343-ER18"	"PG"	"Meadow"	2.653	FALSE
+"344-ER18"	"PG"	"Meadow"	2.514	FALSE
+"346-ER18"	"PG"	"Meadow"	2.92	FALSE
+"347-ER18"	"PG"	"Meadow"	4.319	FALSE
+"348-ER18"	"PG"	"Meadow"	4.38	FALSE
+"349-ER18"	"PG"	"Meadow"	11.504	TRUE
+"351-ER18"	"Mt. Cinn"	"Trees"	12.192	TRUE
+"352-ER18"	"Mt. Cinn"	"Trees"	3.81	FALSE
+"353-ER18"	"Mt. Cinn"	"Trees"	6.378	TRUE
+"354-ER18"	"PG"	"Shrubs"	3.369	FALSE
+"355-ER18"	"PG"	"Shrubs"	4.487	FALSE
+"356-ER18"	"PG"	"Shrubs"	3.532	FALSE
+"357-ER18"	"PG"	"Shrubs"	3.959	FALSE
+"358-ER18"	"PG"	"Shrubs"	4.34	FALSE
+"359-ER18"	"PG"	"Shrubs"	3.599	FALSE
+"360-ER18"	"PG"	"Shrubs"	2.634	FALSE
+"361-ER18"	"PG"	"Shrubs"	3.78	FALSE
+"362-ER18"	"PG"	"Shrubs"	6.35	TRUE
+"363-ER18"	"PG"	"Shrubs"	2.954	FALSE
+"364-ER18"	"Mt. Cinn"	"Meadow"	3.406	FALSE
+"365-ER18"	"Mt. Cinn"	"Meadow"	22.931	TRUE
+"366-ER18"	"Mt. Cinn"	"Meadow"	18.52	TRUE
+"367-ER18"	"Mt. Cinn"	"Meadow"	3.929	FALSE
+"369-ER18"	"Mt. Cinn"	"Meadow"	3.683	FALSE
+"370-ER18"	"Mt. Cinn"	"Meadow"	3.497	FALSE
+"371-ER18"	"Mt. Cinn"	"Meadow"	3.201	FALSE
+"372-ER18"	"Mt. Cinn"	"Meadow"	8.935	TRUE
+"374-ER18"	"Mt. Cinn"	"Meadow"	3.16	FALSE
+"375-ER18"	"Mt. Cinn"	"Meadow"	14.152	TRUE
+"377-ER18"	"Mt. Cinn"	"Meadow"	4.138	FALSE
+"378-ER18"	"Mt. Cinn"	"Meadow"	6.261	TRUE
+"379-ER18"	"Mt. Cinn"	"Meadow"	3.161	FALSE
+"380-ER18"	"Mt. Cinn"	"Meadow"	9.232	TRUE
+"381-ER18"	"Mt. Cinn"	"Meadow"	4.061	FALSE
+"382-ER18"	"Mt. Cinn"	"Meadow"	2.955	FALSE
+"383-ER18"	"Mt. Cinn"	"Meadow"	2.702	FALSE
+"384-ER18"	"Mt. Cinn"	"Shrubs"	8.033	TRUE
+"385-ER18"	"Mt. Cinn"	"Shrubs"	9.137	TRUE
+"386-ER18"	"Mt. Cinn"	"Shrubs"	12.975	TRUE
+"387-ER18"	"Mt. Cinn"	"Shrubs"	3.521	FALSE
+"388-ER18"	"Mt. Cinn"	"Shrubs"	12.887	TRUE
+"391-ER18"	"Mt. Cinn"	"Shrubs"	3.467	FALSE
+"392-ER18"	"Mt. Cinn"	"Shrubs"	4.71	FALSE
+"393-ER18"	"Mt. Cinn"	"Shrubs"	4.183	FALSE
+"395-ER18"	"Mt. Cinn"	"Trees"	6.702	TRUE
+"396-ER18"	"Mt. Cinn"	"Trees"	5.494	TRUE
+"397-ER18"	"Mt. Cinn"	"Trees"	10.526	TRUE
+"398-ER18"	"Mt. Cinn"	"Trees"	8.105	TRUE
+"399-ER18"	"Mt. Cinn"	"Trees"	7.201	TRUE
+"400-ER18"	"US"	"Trees"	4.267	FALSE
+"402-ER18"	"US"	"Trees"	3.453	FALSE
+"403-ER18"	"US"	"Trees"	2.658	FALSE
+"404-ER18"	"US"	"Meadow"	10.385	TRUE
+"405-ER18"	"US"	"Meadow"	3.098	FALSE
+"406-ER18"	"US"	"Meadow"	3.391	FALSE
+"407-ER18"	"US"	"Meadow"	4.217	FALSE
+"408-ER18"	"US"	"Meadow"	3.329	FALSE
+"409-ER18"	"US"	"Meadow"	3.302	FALSE
+"410-ER18"	"US"	"Meadow"	10.18	TRUE
+"411-ER18"	"US"	"Meadow"	3.044	FALSE
+"412-ER18"	"US"	"Meadow"	4.5	FALSE
+"414-ER18"	"US"	"Meadow"	4.944	FALSE
+"415-ER18"	"US"	"Meadow"	2.577	FALSE
+"417-ER18"	"US"	"Meadow"	3.214	FALSE
+"418-ER18"	"US"	"Meadow"	11.697	TRUE
+"420-ER18"	"US"	"Meadow"	3.57	FALSE
+"421-ER18"	"US"	"Meadow"	11.199	TRUE
+"423-ER18"	"US"	"Meadow"	3.299	FALSE
+"424-ER18"	"US"	"Shrubs"	4.221	FALSE
+"425-ER18"	"US"	"Shrubs"	3.298	FALSE
+"427-ER18"	"US"	"Shrubs"	3.828	FALSE
+"428-ER18"	"US"	"Shrubs"	4.333	FALSE
+"429-ER18"	"US"	"Shrubs"	5.95	TRUE
+"430-ER18"	"US"	"Shrubs"	3.098	FALSE
+"431-ER18"	"US"	"Shrubs"	11.584	TRUE
+"433-ER18"	"US"	"Shrubs"	8.576	TRUE
+"434-ER18"	"US"	"Trees"	4.731	FALSE
+"435-ER18"	"US"	"Trees"	4.342	FALSE
+"438-ER18"	"US"	"Trees"	11.799	TRUE

@@ -1,0 +1,14 @@
+key	variable	label	n	area_only	veg_only	shared	unexplained	p_area	p_veg
+"bd"	"Soil Bulk Density"	"Bulk density"	423	0.083	0.131	-0.008	0.794	4.37e-07	9.87e-15
+"vwc"	"Soil Volumetric Water Content"	"Water content"	420	0.181	0.093	0.004	0.723	1.25e-16	8.97e-12
+"mbc"	"Soil Microbial Biomass C"	"Microbial C"	428	0.097	0.005	0.004	0.894	1.94e-07	0.106
+"mbn"	"Soil Microbial Biomass N"	"Microbial N"	428	0.266	0.002	-0.002	0.734	3.23e-24	0.242
+"doc"	"Soil Total Extractable Organic C"	"Extractable org. C"	428	0.06	0.114	0.003	0.823	4.47e-05	8.24e-13
+"tn_ext"	"Soil Total Extractable N"	"Total extractable N"	428	0.087	0.026	-0.001	0.888	8.64e-07	0.00105
+"no3"	"Soil Extractable Nitrate"	"Nitrate"	428	0.098	0.141	0.01	0.751	5.9e-09	1.24e-16
+"nh4"	"Soil Extractable Ammonium"	"Ammonium"	428	0.106	0.002	0.001	0.892	3.87e-08	0.237
+"don"	"Soil Dissolved Organic N"	"Dissolved org. N"	428	0.078	0.045	0.001	0.875	3.64e-06	1.11e-05
+"ph"	"Soil pH"	"pH"	417	0.413	-0.003	-0.002	0.592	6.99e-42	0.911
+"toc"	"Soil TOC"	"TOC"	427	0.166	0.094	0.008	0.733	1.98e-15	6.14e-12
+"tic"	"Soil TIC"	"TIC"	427	0.33	0	0.002	0.668	6.1e-32	0.319
+"n"	"Soil N"	"Total N"	426	0.193	0.006	-0.001	0.802	2.64e-16	0.0798

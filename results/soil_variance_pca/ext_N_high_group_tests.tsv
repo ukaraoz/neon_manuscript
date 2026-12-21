@@ -1,0 +1,8 @@
+test	statistic	p
+"association with collection date (Fisher, simulated)"	NA	0.000369996300037
+"association with sampling area (Fisher, simulated)"	NA	0.000279997200028
+"fewer runs along site number than by chance (permutation)"	96	0.001
+"high group: median residual of log10 total extractable N under the normal-group model (in model SDs)"	6.29	NA
+"share of the normal-group model R2 (how well the other variables predict total extractable N)"	0.121	NA
+"PERMANOVA, high group after area and vegetation (all 13 variables): R2"	0.1316	0.001
+"PERMANOVA, high group after area and vegetation (without the 2 extractable-N variables): R2"	0.0192	0.001

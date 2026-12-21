@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "soil": {
+      "file": "data/ER18/ER_2018_NEON_soil-physical-chemical-measurements.csv",
+      "md5": "7bd3b38baad1b13a55e792c4a42d0652"
+    },
+    "leaf": {
+      "file": "data/ER18/ER_2018_NEON_leaf-traits.csv",
+      "md5": "c79cb6c078dd7b4875696a1ba0852de1"
+    },
+    "dictionary": {
+      "file": "data/ER18/ER_2018_NEON_variables.tsv",
+      "md5": "4c4728ad2c387657dea47d6ebaec87ee"
+    }
+  },
+  "variables": ["Soil Bulk Density", "Soil Volumetric Water Content", "Soil Microbial Biomass C", "Soil Microbial Biomass N", "Soil Total Extractable Organic C", "Soil Total Extractable N", "Soil Extractable Nitrate", "Soil Extractable Ammonium", "Soil Dissolved Organic N", "Soil pH", "Soil TOC", "Soil TIC", "Soil N"],
+  "complete_cases": 393,
+  "sites": 438,
+  "qc_flags": 249,
+  "values_set_na": 5,
+  "pcs_retained": 4,
+  "notes": ["TIC kept under its own name; at many acid sites it is unlikely to be carbonate (see qc_flags.tsv)", "loss on ignition left out: separate subsample and pretreatment; TOC > 0.75 x LOI at 110 sites", "DNA yield left out (lab yield; 10 sites near zero)", "total extractable N and dissolved organic N kept; their high group is tested in ext_N_high_group_tests.tsv"],
+  "r_version": "R version 4.4.0 (2024-04-24)",
+  "built_utc": "2026-12-21T04:06:47Z"
+}

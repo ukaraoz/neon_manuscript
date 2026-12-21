@@ -1,0 +1,14 @@
+key	variable	label	transform	n	skew_raw	skew_transformed
+"bd"	"Soil Bulk Density"	"Bulk density"	"none"	423	-0.74	-0.74
+"vwc"	"Soil Volumetric Water Content"	"Water content"	"log10"	420	2.04	0.66
+"mbc"	"Soil Microbial Biomass C"	"Microbial C"	"log10"	428	3.7	-0.43
+"mbn"	"Soil Microbial Biomass N"	"Microbial N"	"log10"	428	2.71	-0.13
+"doc"	"Soil Total Extractable Organic C"	"Extractable org. C"	"log10"	428	2.96	-0.44
+"tn_ext"	"Soil Total Extractable N"	"Total extractable N"	"log10"	428	2.51	1.51
+"no3"	"Soil Extractable Nitrate"	"Nitrate"	"log10(x + 0.01)"	428	2.07	-0.94
+"nh4"	"Soil Extractable Ammonium"	"Ammonium"	"log10(x + 0.005)"	428	10.99	-3.06
+"don"	"Soil Dissolved Organic N"	"Dissolved org. N"	"log10"	428	2.56	1.31
+"ph"	"Soil pH"	"pH"	"none"	417	-0.25	-0.25
+"toc"	"Soil TOC"	"TOC"	"log10"	427	4.2	0.67
+"tic"	"Soil TIC"	"TIC"	"log10"	427	1.54	0.37
+"n"	"Soil N"	"Total N"	"log10"	426	2.55	0.74
