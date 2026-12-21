@@ -15,7 +15,9 @@
 ###   units filled in or corrected from the data in data/ER18/raw/ (see `fixes`); display names that carry a unit are
 ###   updated to match, and display names whose bracketed unit differed from variable-unit are made to match;
 ###   ROC renamed residual oxidizable carbon (description and long name); descriptions written for the kept variables
-###   that had none (`descriptions`); notes on duplicate variables, on variables missing from the raw files, on the land-cover map codes, and on
+###   that had none (`descriptions`); soil variable classes regrouped (`soil_class`); a new last column, variable-derived,
+###   gives the formula of the 8 variables computed from others (`derived`); notes on duplicate variables, on variables
+###   missing from the raw files, on the land-cover map codes, and on
 ###   implausible values in the data (the data themselves are not changed here).
 ### Usage: Rscript scripts/make_er18_variables.R
 suppressPackageStartupMessages({ library(jsonlite) })   # also uses readxl and xml2; the zip command
@@ -114,6 +116,25 @@ for (v in names(descriptions)) {
   fixes[[v]]$description = unname(descriptions[v])
 }
 
+# soil variable classes (all source "biogeochemical"): the original physical / biological / geochemical put loss on
+# ignition under biological and mixed the small extractable C and N pools (ug/g, fast turnover) with the bulk soil C
+# and N stocks (%) under "geochemical"
+soil_class = list(
+  "soil physical" = c("Dry.Soil.Bulk.Density", "Soil.Water.Content..vol.vol."),
+  "soil microbial" = c("Microbial.Biomass.C..ug.C.per.gram.soil.", "Microbial.Biomass.N..ug.N.per.gram.soil.",
+                       "Microbial.Biomass.C.N", "DNA_Yield..ng.per.ul."),
+  "extractable C and N" = c("Total.Extractable.Organic.C..ug.C.per.gram.soil.", "Total.Extractable.Nitrogen..ug.N.per.gram.soil.",
+                            "Extractable.Nitrate..ug.NO3.N.per.gram.soil.", "Extractable.Ammonium..ug.NH4.N.per.gram.soil.",
+                            "Dissolved.Inorganic.Nitrogen..ug.N.per.gram.soil.", "Dissolved.Organic.Nitrogen..ug.N.per.gram.soil."),
+  "soil organic matter, C and N" = c("TOC400", "ROC", "TIC", "TOC", "TC", "N", "x_LOI"),
+  "soil acidity" = "Soil_pH")
+for (cl in names(soil_class)) for (v in soil_class[[cl]]) {
+  why = paste0("class set to '", cl, "' (soil variables regrouped: physical, microbial, extractable C and N pools, ",
+               "bulk organic matter C and N stocks, acidity)")
+  if (is.null(fixes[[v]])) fixes[[v]] = list(note = why) else fixes[[v]]$note = paste0(fixes[[v]]$note, "; ", why)
+  fixes[[v]]$class = cl
+}
+
 x = as.data.frame(readxl::read_excel(inp, col_types = "text"), check.names = FALSE)
 key = gsub("[^ -~]", "u", x[["variable-original"]])   # the micro sign in some names, as in the raw-file readers
 miss = setdiff(names(fixes), key); if (length(miss)) stop("variables not in the dictionary: ", paste(miss, collapse = ", "))
@@ -123,7 +144,7 @@ for (v in names(fixes)) {
   old = list(unit = x[["variable-unit"]][i], display = x[["variable-display"]][i], notes = x[["variable-notes"]][i])
   if ("unit" %in% names(f)) { x[["variable-unit"]][i] = f$unit; edits[[length(edits) + 1]] = list(r, "variable-unit", f$unit) }
   if (!is.null(f$display)) { x[["variable-display"]][i] = f$display; edits[[length(edits) + 1]] = list(r, "variable-display", f$display) }
-  for (fld in c("long", "description")) if (!is.null(f[[fld]])) {
+  for (fld in c("long", "description", "class")) if (!is.null(f[[fld]])) {
     k = paste0("variable-", fld); old[[fld]] = x[[k]][i]
     if (fld == "description" && v %in% names(descriptions) && !is.na(x[[k]][i])) stop(v, " already has a description")
     x[[k]][i] = f[[fld]]; edits[[length(edits) + 1]] = list(r, k, f[[fld]]) }
@@ -131,8 +152,25 @@ for (v in names(fixes)) {
   x[["variable-notes"]][i] = if (is.na(old$notes) || !nzchar(old$notes)) note else paste(old$notes, note, sep = " | ")
   edits[[length(edits) + 1]] = list(r, "variable-notes", x[["variable-notes"]][i])
   log[[v]] = list(old = old, new = list(unit = x[["variable-unit"]][i], display = x[["variable-display"]][i],
-                                         long = x[["variable-long"]][i], description = x[["variable-description"]][i]), note = note)
+                                         long = x[["variable-long"]][i], description = x[["variable-description"]][i],
+                                         class = x[["variable-class"]][i]), note = note)
 }
+
+# new column variable-derived: how a variable is computed from others (checked in the raw data: exact, or to the
+# rounding of the inputs, at every site with values); empty for measured variables
+derived = c(
+  "Dissolved.Inorganic.Nitrogen..ug.N.per.gram.soil." = "= Soil Extractable Nitrate + Soil Extractable Ammonium (exact at all 428 sites)",
+  "Dissolved.Organic.Nitrogen..ug.N.per.gram.soil." = "= Soil Total Extractable N - Soil Dissolved Inorganic N (exact at all 428 sites)",
+  "Microbial.Biomass.C.N" = "= Soil Microbial Biomass C / Soil Microbial Biomass N, mass ratio (all 428 sites, to 0.005)",
+  "TOC" = "= Soil TOC400 + Soil ROC (all 427 sites, to 0.001)",
+  "TC" = "= Soil TOC + Soil TIC (all 427 sites, to 0.001)",
+  "CN" = "= Leaf C / Leaf N x 14/12, molar ratio (all 434 sites, to 0.05 %)",
+  "Lidar_UPslope_x5" = "= Lidar_FlowAcc_x5 (identical at all 427 sites)",
+  "Lidar_UPslope_x9" = "= Lidar_FlowAcc_x9 (identical at all 427 sites)")
+stopifnot(all(names(derived) %in% key), !"variable-derived" %in% names(x))
+x[["variable-derived"]] = NA_character_; x[["variable-derived"]][match(names(derived), key)] = unname(derived)
+edits[[length(edits) + 1]] = list(1, "variable-derived", "variable-derived")
+for (v in names(derived)) edits[[length(edits) + 1]] = list(match(v, key) + 1, "variable-derived", unname(derived[v]))
 
 # Write the workbook by editing only the changed cells in its sheet XML: a spreadsheet library would rewrite styles and
 # drop row formats (openxlsx did: it moved fills and dropped row styles). Every other part of the file is copied as is.
@@ -158,6 +196,12 @@ for (e in edits) {
   xml2::xml_set_attr(cell, "t", "inlineStr")
   t = xml2::xml_add_child(xml2::xml_add_child(cell, "is"), "t", val); xml2::xml_set_attr(t, "xml:space", "preserve")
 }
+last_col = LETTERS[ncol(x)]                                   # widen the sheet's dimension and filter to the new column
+for (node in c("//m:dimension", "//m:autoFilter")) { nd = xml2::xml_find_first(doc, node, ns)
+  if (!inherits(nd, "xml_missing")) xml2::xml_set_attr(nd, "ref", sub(":[A-Z]+([0-9]+)$", paste0(":", last_col, "\\1"), xml2::xml_attr(nd, "ref"))) }
+for (rw in xml2::xml_find_all(doc, "//m:sheetData/m:row[@spans]", ns)) {        # row span hints include the new column
+  sp = as.integer(strsplit(xml2::xml_attr(rw, "spans"), ":")[[1]])
+  if (sp[2] < ncol(x)) xml2::xml_set_attr(rw, "spans", paste0(sp[1], ":", ncol(x))) }
 xml2::write_xml(doc, sheet_xml, options = "as_xml")
 invisible(file.copy(inp, file.path(repo, out), overwrite = TRUE))
 owd = setwd(tmp); st = system2("zip", c("-q", shQuote(file.path(repo, out)), "xl/worksheets/sheet1.xml")); setwd(owd)
@@ -171,7 +215,7 @@ stopifnot(!any(sapply(flat, function(v) any(grepl("\t", v)))))
 write.table(flat, file.path(repo, sub("\\.xlsx$", ".tsv", out)), sep = "\t", quote = FALSE, row.names = FALSE, na = "",
             fileEncoding = "UTF-8")
 
-meta = list(input = list(file = inp, md5 = unname(tools::md5sum(inp))), changes = log,
+meta = list(input = list(file = inp, md5 = unname(tools::md5sum(inp))), changes = log, derived = as.list(derived),
             built_utc = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"))
 write_json(meta, file.path(repo, sub("\\.xlsx$", ".source.json", out)), auto_unbox = TRUE, pretty = TRUE, na = "null")
 cat(sprintf("%d variables changed\nWrote %s\n", length(fixes), out))

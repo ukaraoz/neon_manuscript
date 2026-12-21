@@ -14,7 +14,8 @@
         "unit": "Wh.m-2",
         "display": "LiDAR Solar Radiation (Wh.m-2)",
         "long": "Irradiance",
-        "description": "solar radiation"
+        "description": "solar radiation",
+        "class": "topographical"
       },
       "note": "2026-12-20: unit was kW.m-2; values 170,700-1,250,000 cannot be an irradiance in kW m-2 (peak about 1 kW m-2): they are an insolation total over a period, Wh m-2 (period not documented)"
     },
@@ -29,7 +30,8 @@
         "unit": null,
         "display": "Spectral LWC",
         "long": "Spectral Leaf water content",
-        "description": "canopy leaf water content estimated from imaging spectroscopy; unit not documented (not percent, see notes)"
+        "description": "canopy leaf water content estimated from imaging spectroscopy; unit not documented (not percent, see notes)",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: unit was %; values 173-5,260 are not a percentage (probably canopy water content, e.g. g m-2, or a scaled value); unit unknown until the product documentation is found; description added"
     },
@@ -43,7 +45,8 @@
         "unit": "molar ratio",
         "display": "Leaf C:N",
         "long": "Plant Leaf C:N ratio",
-        "description": "plant leaf carbon to nitrogen ratio"
+        "description": "plant leaf carbon to nitrogen ratio",
+        "class": "vegetation"
       },
       "note": "2026-12-20: unit added: CN = (Leaf_C_weight_percent / Leaf_N_weight_percent) x 14/12 at every site, i.e. a molar C:N, like Spectr_CN"
     },
@@ -58,7 +61,8 @@
         "unit": "permil",
         "display": "Leaf d15N (permil)",
         "long": null,
-        "description": "leaf nitrogen stable isotope ratio, delta 15N relative to atmospheric N2; per mil"
+        "description": "leaf nitrogen stable isotope ratio, delta 15N relative to atmospheric N2; per mil",
+        "class": "vegetation"
       },
       "note": "2026-12-20: unit added: delta 15N in per mil (values -4.6 to 6.0); description added"
     },
@@ -73,7 +77,8 @@
         "unit": "permil",
         "display": "Leaf d13C (permil)",
         "long": null,
-        "description": "leaf carbon stable isotope ratio, delta 13C relative to VPDB; per mil"
+        "description": "leaf carbon stable isotope ratio, delta 13C relative to VPDB; per mil",
+        "class": "vegetation"
       },
       "note": "2026-12-20: unit added: delta 13C in per mil (values -28.9 to -23.1); description added"
     },
@@ -88,7 +93,8 @@
         "unit": "%",
         "display": "Plant Fractional Cover (%)",
         "long": "Fractional Cover",
-        "description": "cover of the dominant plant (PlantCode) in the sampled plot; percent"
+        "description": "cover of the dominant plant (PlantCode) in the sampled plot; percent",
+        "class": "vegetation"
       },
       "note": "2026-12-20: unit added: percent cover of the sampled plant (20-100); description added"
     },
@@ -103,7 +109,8 @@
         "unit": "m",
         "display": "LiDAR Elevation (m)",
         "long": "Elevation",
-        "description": "ground elevation from the LiDAR digital terrain model; meters above sea level"
+        "description": "ground elevation from the LiDAR digital terrain model; meters above sea level",
+        "class": "topographical"
       },
       "note": "2026-12-20: unit added: metres above sea level (2,726-3,506; matches Elevation); description added"
     },
@@ -118,7 +125,8 @@
         "unit": "m",
         "display": "LiDAR Canopy Height Model Mosaic (m)",
         "long": "Canopy Height Model Mosaic",
-        "description": "vegetation canopy height from the 2018 LiDAR canopy height model mosaic; meters"
+        "description": "vegetation canopy height from the 2018 LiDAR canopy height model mosaic; meters",
+        "class": "vegetation"
       },
       "note": "2026-12-20: unit added: canopy height in metres (0-28.3); description added"
     },
@@ -132,7 +140,8 @@
         "unit": "degree",
         "display": "LiDAR Aspect x5 (degree)",
         "long": "Aspect x5",
-        "description": "aspect"
+        "description": "aspect",
+        "class": "topographical"
       },
       "note": "2026-12-20: unit added: degrees from north (1-358)"
     },
@@ -146,7 +155,8 @@
         "unit": "degree",
         "display": "LiDAR Aspect x9 (degree)",
         "long": "Aspect x9",
-        "description": "aspect"
+        "description": "aspect",
+        "class": "topographical"
       },
       "note": "2026-12-20: unit added: degrees from north (1-353)"
     },
@@ -161,7 +171,8 @@
         "unit": "cells",
         "display": "LiDAR Flow Accumulation x5 (cells)",
         "long": "Flow Accumulation x5",
-        "description": "flow accumulation: number of upslope cells that drain through the cell, 5 x 5 cell window; cells"
+        "description": "flow accumulation: number of upslope cells that drain through the cell, 5 x 5 cell window; cells",
+        "class": "topographical"
       },
       "note": "2026-12-20: unit added: number of upslope cells; identical to Lidar_UPslope_x5 at every site (duplicate variable); description added"
     },
@@ -176,7 +187,8 @@
         "unit": "cells",
         "display": "LiDAR Flow Accumulation x9 (cells)",
         "long": "Flow Accumulation x9",
-        "description": "flow accumulation: number of upslope cells that drain through the cell, 9 x 9 cell window; cells"
+        "description": "flow accumulation: number of upslope cells that drain through the cell, 9 x 9 cell window; cells",
+        "class": "topographical"
       },
       "note": "2026-12-20: unit added: number of upslope cells; identical to Lidar_UPslope_x9 at every site (duplicate variable); description added"
     },
@@ -191,7 +203,8 @@
         "unit": "cells",
         "display": "LiDAR UPslope x5 (cells)",
         "long": "UPslope x5",
-        "description": "upslope contributing area, 5 x 5 cell window; cells (identical to Lidar_FlowAcc_x5 in these data)"
+        "description": "upslope contributing area, 5 x 5 cell window; cells (identical to Lidar_FlowAcc_x5 in these data)",
+        "class": "topographical"
       },
       "note": "2026-12-20: identical to Lidar_FlowAcc_x5 at every site: not a separate variable; description added"
     },
@@ -206,7 +219,8 @@
         "unit": "cells",
         "display": "LiDAR Upslope x9 (cells)",
         "long": "Upslope x9",
-        "description": "upslope contributing area, 9 x 9 cell window; cells (identical to Lidar_FlowAcc_x9 in these data)"
+        "description": "upslope contributing area, 9 x 9 cell window; cells (identical to Lidar_FlowAcc_x9 in these data)",
+        "class": "topographical"
       },
       "note": "2026-12-20: identical to Lidar_FlowAcc_x9 at every site: not a separate variable; description added"
     },
@@ -221,7 +235,8 @@
         "unit": null,
         "display": "Spectral LC",
         "long": "Spectral LC",
-        "description": "vegetation class from the classified hyperspectral and LiDAR map; class codes as Class_genus in neon_classes_reference_hyper_lidar.csv"
+        "description": "vegetation class from the classified hyperspectral and LiDAR map; class codes as Class_genus in neon_classes_reference_hyper_lidar.csv",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: class codes of the classified vegetation map: 41-73 are the Class_genus codes of neon_classes_reference_hyper_lidar.csv (e.g. 41 aspen, 46 Engelmann spruce, 51 willow, 60 meadow); 0 and 30 are not in that file (probably no class and non-vegetation); description added"
     },
@@ -235,7 +250,8 @@
         "unit": null,
         "display": "Drought Sensitivity",
         "long": "Drought Sensitivity",
-        "description": "drought sensitivity"
+        "description": "drought sensitivity",
+        "class": "aggregate"
       },
       "note": "2026-12-20: not in the ER18 raw files (NEON_RS_master, NEON_soil_bgc_master, NEON_LeafTraits_master); source to be found"
     },
@@ -250,7 +266,8 @@
         "unit": null,
         "display": "Soil Cluster",
         "long": "Soil Cluster",
-        "description": "soil cluster of the site; method and source not documented (not in the ER18 raw files)"
+        "description": "soil cluster of the site; method and source not documented (not in the ER18 raw files)",
+        "class": "aggregate"
       },
       "note": "2026-12-20: not in the ER18 raw files; source to be found; description added"
     },
@@ -265,7 +282,8 @@
         "unit": null,
         "display": "Watershed Func. Zone",
         "long": "Watershed Functional Zone",
-        "description": "watershed functional zone of the site; method and source not documented (not in the ER18 raw files)"
+        "description": "watershed functional zone of the site; method and source not documented (not in the ER18 raw files)",
+        "class": "aggregate"
       },
       "note": "2026-12-20: not in the ER18 raw files; source to be found; description added"
     },
@@ -273,43 +291,49 @@
       "old": {
         "unit": "vol/vol",
         "display": "Soil Volumetric Water Content (vol/vol)",
-        "notes": null
+        "notes": null,
+        "class": "physical"
       },
       "new": {
         "unit": "vol/vol",
         "display": "Soil Volumetric Water Content (vol/vol)",
         "long": "Soil Volumetric Water Content",
-        "description": "volumetric soil water content; volume water per volume soil (vol/vol)"
+        "description": "volumetric soil water content; volume water per volume soil (vol/vol)",
+        "class": "soil physical"
       },
-      "note": "2026-12-20: data check: negative at 2 sites and above 1 vol/vol at 1 site (physically impossible); values left unchanged"
+      "note": "2026-12-20: data check: negative at 2 sites and above 1 vol/vol at 1 site (physically impossible); values left unchanged; class set to 'soil physical' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
     },
     "Microbial.Biomass.C.N": {
       "old": {
         "unit": null,
         "display": "Soil Microbial Biomass C:N",
-        "notes": null
+        "notes": null,
+        "class": "biological"
       },
       "new": {
         "unit": "mass ratio",
         "display": "Soil Microbial Biomass C:N",
         "long": "Soil Microbial Biomass C:N",
-        "description": "ratio of microbial biomass carbon to microbial biomass nitrogen; unitless"
+        "description": "ratio of microbial biomass carbon to microbial biomass nitrogen; unitless",
+        "class": "soil microbial"
       },
-      "note": "2026-12-20: unit added: = microbial biomass C / microbial biomass N (ug/ug) at every site, i.e. a mass ratio, unlike leaf CN and Spectr_CN (molar); data check: below 2 at 14 sites (down to 0.26; typical 3-15), probably low or failed biomass C; values left unchanged"
+      "note": "2026-12-20: unit added: = microbial biomass C / microbial biomass N (ug/ug) at every site, i.e. a mass ratio, unlike leaf CN and Spectr_CN (molar); data check: below 2 at 14 sites (down to 0.26; typical 3-15), probably low or failed biomass C; values left unchanged; class set to 'soil microbial' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
     },
     "N": {
       "old": {
         "unit": "%",
         "display": "Soil N (%)",
-        "notes": null
+        "notes": null,
+        "class": "geochemical"
       },
       "new": {
         "unit": "%",
         "display": "Soil N (%)",
         "long": "Soil Nitrogen",
-        "description": "Total Soil Nitrogen; percent"
+        "description": "Total Soil Nitrogen; percent",
+        "class": "soil organic matter, C and N"
       },
-      "note": "2026-12-20: total soil nitrogen (read.me_biogeochem.txt wrongly calls it total soil carbon)"
+      "note": "2026-12-20: total soil nitrogen (read.me_biogeochem.txt wrongly calls it total soil carbon); class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
     },
     "Latitude": {
       "old": {
@@ -321,7 +345,8 @@
         "unit": "degree",
         "display": "Latitude (degree)",
         "long": null,
-        "description": "Latitude; degrees"
+        "description": "Latitude; degrees",
+        "class": "topographical"
       },
       "note": "2026-12-20: display unit (deg) changed to match variable-unit"
     },
@@ -335,7 +360,8 @@
         "unit": "degree",
         "display": "Longitude (degree)",
         "long": null,
-        "description": "Longitude; degrees"
+        "description": "Longitude; degrees",
+        "class": "topographical"
       },
       "note": "2026-12-20: display unit (deg) changed to match variable-unit"
     },
@@ -350,7 +376,8 @@
         "unit": "% weight",
         "display": "Leaf N (% weight)",
         "long": null,
-        "description": "leaf nitrogen content of the dominant plant; percent of dry weight"
+        "description": "leaf nitrogen content of the dominant plant; percent of dry weight",
+        "class": "vegetation"
       },
       "note": "2026-12-20: display unit (%) changed to match variable-unit; description added"
     },
@@ -365,7 +392,8 @@
         "unit": "% weight",
         "display": "Leaf C (% weight)",
         "long": null,
-        "description": "leaf carbon content of the dominant plant; percent of dry weight"
+        "description": "leaf carbon content of the dominant plant; percent of dry weight",
+        "class": "vegetation"
       },
       "note": "2026-12-20: display unit (%) changed to match variable-unit; description added"
     },
@@ -380,7 +408,8 @@
         "unit": "% weight",
         "display": "Spectral C (% weight)",
         "long": "Spectral C",
-        "description": "canopy leaf carbon content estimated from 2018 NEON AOP imaging spectroscopy; percent of dry weight"
+        "description": "canopy leaf carbon content estimated from 2018 NEON AOP imaging spectroscopy; percent of dry weight",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: display unit added, as for Leaf C; description added"
     },
@@ -395,7 +424,8 @@
         "unit": "% weight",
         "display": "Spectral Leaf N (% weight)",
         "long": "Spectral Leaf Nitrogen",
-        "description": "canopy leaf nitrogen content estimated from imaging spectroscopy; percent of dry weight"
+        "description": "canopy leaf nitrogen content estimated from imaging spectroscopy; percent of dry weight",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: display unit added, as for Leaf N; description added"
     },
@@ -405,15 +435,17 @@
         "display": "Soil ROC (%)",
         "notes": null,
         "long": "Soil Reactive Organic Carbon",
-        "description": "Reactive Organic Carbon; percent"
+        "description": "Reactive Organic Carbon; percent",
+        "class": "geochemical"
       },
       "new": {
         "unit": "%",
         "display": "Soil ROC (%)",
         "long": "Soil Residual Oxidizable Carbon",
-        "description": "Residual Oxidizable Carbon; percent"
+        "description": "Residual Oxidizable Carbon; percent",
+        "class": "soil organic matter, C and N"
       },
-      "note": "2026-12-20: was 'Reactive Organic Carbon': in the DIN 19539 temperature-ramp method that gives TOC400, ROC and TIC (Elementar soliTOC), ROC is the residual oxidizable carbon, burnt between 400 and 600 C; TOC = TOC400 + ROC in these data (to rounding, within 0.001)"
+      "note": "2026-12-20: was 'Reactive Organic Carbon': in the DIN 19539 temperature-ramp method that gives TOC400, ROC and TIC (Elementar soliTOC), ROC is the residual oxidizable carbon, burnt between 400 and 600 C; TOC = TOC400 + ROC in these data (to rounding, within 0.001); class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
     },
     "Lidar_Curv_x5": {
       "old": {
@@ -426,7 +458,8 @@
         "unit": null,
         "display": "LiDAR Curvature x5",
         "long": "Curvature x5",
-        "description": "terrain curvature from the LiDAR digital terrain model, 5 x 5 cell window (positive convex, negative concave); unit not documented"
+        "description": "terrain curvature from the LiDAR digital terrain model, 5 x 5 cell window (positive convex, negative concave); unit not documented",
+        "class": "topographical"
       },
       "note": "2026-12-20: description added"
     },
@@ -441,7 +474,8 @@
         "unit": null,
         "display": "LiDAR Curvature x9",
         "long": "Curvature x9",
-        "description": "terrain curvature from the LiDAR digital terrain model, 9 x 9 cell window (positive convex, negative concave); unit not documented"
+        "description": "terrain curvature from the LiDAR digital terrain model, 9 x 9 cell window (positive convex, negative concave); unit not documented",
+        "class": "topographical"
       },
       "note": "2026-12-20: description added"
     },
@@ -456,7 +490,8 @@
         "unit": "degree",
         "display": "LiDAR Slope x5 (degree)",
         "long": "Slope x5",
-        "description": "terrain slope from the LiDAR digital terrain model, 5 x 5 cell window; degrees"
+        "description": "terrain slope from the LiDAR digital terrain model, 5 x 5 cell window; degrees",
+        "class": "topographical"
       },
       "note": "2026-12-20: description added"
     },
@@ -471,7 +506,8 @@
         "unit": "degree",
         "display": "LiDAR Slope x9 (degree)",
         "long": "Slope x9",
-        "description": "terrain slope from the LiDAR digital terrain model, 9 x 9 cell window; degrees"
+        "description": "terrain slope from the LiDAR digital terrain model, 9 x 9 cell window; degrees",
+        "class": "topographical"
       },
       "note": "2026-12-20: description added"
     },
@@ -486,7 +522,8 @@
         "unit": null,
         "display": "LiDAR TPI x5",
         "long": "Topographic Position Index x5",
-        "description": "topographic position index: elevation of the cell minus the mean elevation around it, 5 x 5 cell window (positive ridges, negative hollows); unit not documented"
+        "description": "topographic position index: elevation of the cell minus the mean elevation around it, 5 x 5 cell window (positive ridges, negative hollows); unit not documented",
+        "class": "topographical"
       },
       "note": "2026-12-20: description added"
     },
@@ -501,7 +538,8 @@
         "unit": null,
         "display": "LiDAR TPI x9",
         "long": "Topographic Position Index x9",
-        "description": "topographic position index: elevation of the cell minus the mean elevation around it, 9 x 9 cell window (positive ridges, negative hollows); unit not documented"
+        "description": "topographic position index: elevation of the cell minus the mean elevation around it, 9 x 9 cell window (positive ridges, negative hollows); unit not documented",
+        "class": "topographical"
       },
       "note": "2026-12-20: description added"
     },
@@ -516,7 +554,8 @@
         "unit": null,
         "display": "Plant Code",
         "long": "Plant Code",
-        "description": "field code of the dominant plant at the site, the plant sampled for leaf traits (CoverCode of the field survey species list)"
+        "description": "field code of the dominant plant at the site, the plant sampled for leaf traits (CoverCode of the field survey species list)",
+        "class": "vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -531,7 +570,8 @@
         "unit": null,
         "display": "Plant Genus",
         "long": "Genus",
-        "description": "genus of the dominant plant sampled at the site"
+        "description": "genus of the dominant plant sampled at the site",
+        "class": "vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -546,7 +586,8 @@
         "unit": null,
         "display": "Plant Family",
         "long": "Family",
-        "description": "family of the dominant plant sampled at the site"
+        "description": "family of the dominant plant sampled at the site",
+        "class": "vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -561,7 +602,8 @@
         "unit": null,
         "display": "Plant Species",
         "long": "Species",
-        "description": "species epithet of the dominant plant sampled at the site"
+        "description": "species epithet of the dominant plant sampled at the site",
+        "class": "vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -576,7 +618,8 @@
         "unit": "molar ratio",
         "display": "Spectral C:N",
         "long": "Spectral C:N ratio",
-        "description": "canopy leaf carbon to nitrogen ratio estimated from imaging spectroscopy; molar ratio"
+        "description": "canopy leaf carbon to nitrogen ratio estimated from imaging spectroscopy; molar ratio",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -591,7 +634,8 @@
         "unit": "g.m-2",
         "display": "Spectral LMA (g.m-2)",
         "long": "Spectral Leaf mass per area",
-        "description": "canopy leaf mass per area estimated from imaging spectroscopy; grams per square meter (g m-2)"
+        "description": "canopy leaf mass per area estimated from imaging spectroscopy; grams per square meter (g m-2)",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -606,7 +650,8 @@
         "unit": null,
         "display": "Spectral NDNI",
         "long": "Spectral Normalized Difference Nitrogen Index",
-        "description": "normalized difference nitrogen index from the reflectance spectrum (1510 and 1680 nm bands); unitless"
+        "description": "normalized difference nitrogen index from the reflectance spectrum (1510 and 1680 nm bands); unitless",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -621,7 +666,8 @@
         "unit": null,
         "display": "Spectral NDVI",
         "long": "Spectral Normalized Difference Vegetation Index",
-        "description": "normalized difference vegetation index from the reflectance spectrum (near-infrared and red bands); unitless"
+        "description": "normalized difference vegetation index from the reflectance spectrum (near-infrared and red bands); unitless",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: description added"
     },
@@ -636,10 +682,277 @@
         "unit": null,
         "display": "Spectral RENDVI",
         "long": "Spectral Red edge Normalized Difference Vegetation Index",
-        "description": "red edge normalized difference vegetation index from the reflectance spectrum; unitless (values are mostly negative, so its band order is not the usual (R750 - R705) / (R750 + R705); formula not documented)"
+        "description": "red edge normalized difference vegetation index from the reflectance spectrum; unitless (values are mostly negative, so its band order is not the usual (R750 - R705) / (R750 + R705); formula not documented)",
+        "class": "hyperspectral vegetation"
       },
       "note": "2026-12-20: description added"
+    },
+    "Dry.Soil.Bulk.Density": {
+      "old": {
+        "unit": "g.cm-3",
+        "display": "Soil Bulk Density (g.cm-3)",
+        "notes": null,
+        "class": "physical"
+      },
+      "new": {
+        "unit": "g.cm-3",
+        "display": "Soil Bulk Density (g.cm-3)",
+        "long": "Soil Bulk Density",
+        "description": "oven dried soil bulk density; grams per cubic centimeter (g cm-3)",
+        "class": "soil physical"
+      },
+      "note": "2026-12-20: class set to 'soil physical' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Microbial.Biomass.C..ug.C.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Microbial Biomass C (µg.g-1)",
+        "notes": null,
+        "class": "biological"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Microbial Biomass C (µg.g-1)",
+        "long": "Soil Microbial Biomass C",
+        "description": "microbial biomass carbon; micrograms C per gram oven dry soil (µg C per gram soil)",
+        "class": "soil microbial"
+      },
+      "note": "2026-12-20: class set to 'soil microbial' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Microbial.Biomass.N..ug.N.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Microbial Biomass N (µg.g-1)",
+        "notes": null,
+        "class": "biological"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Microbial Biomass N (µg.g-1)",
+        "long": "Soil Microbial Biomass N",
+        "description": "microbial biomass nitrogen; micrograms nitrogen per gram oven dry soil (µg N per gram soil)",
+        "class": "soil microbial"
+      },
+      "note": "2026-12-20: class set to 'soil microbial' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "DNA_Yield..ng.per.ul.": {
+      "old": {
+        "unit": "ng.µl-1",
+        "display": "Soil DNA Yield (ng.µl-1)",
+        "notes": null,
+        "class": "biological"
+      },
+      "new": {
+        "unit": "ng.µl-1",
+        "display": "Soil DNA Yield (ng.µl-1)",
+        "long": "Soil DNA Yield",
+        "description": "amount of DNA extracted from soil sample; nanograms per microliter (ng µl-1)",
+        "class": "soil microbial"
+      },
+      "note": "2026-12-20: class set to 'soil microbial' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Total.Extractable.Organic.C..ug.C.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Total Extractable Organic C (µg.g-1)",
+        "notes": "Measurement of organic C in *aqueous* phase in the soil. Similar to N measurement, normalized for mass of \"dried\" soil.\r\nAnalytical technique: you add permanganate + other chemicals to liquid sample as a strong oxidizer to oxidize organic C, once oxidized can detect by color signal, quantified by spectrometry.\r\nHow does it relate to the \"burning method\"? They measure C in different phases. When you do the burning, you have to dry the soil, losing volatiles. In the extrable, you expect source to be more associated with plant tissue, animal tissue. The portion in the aqueous phase is lower molecular weight, that can be dissolved.\r\nCompare/contrast: coal vs. unsaturated lipid vs. pure sugar",
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Total Extractable Organic C (µg.g-1)",
+        "long": "Soil Total Extractable Organic C",
+        "description": "dissolved organic carbon measured in soil extractions; micrograms organic C per gram oven dry soil (µg C per gram soil)",
+        "class": "extractable C and N"
+      },
+      "note": "2026-12-20: class set to 'extractable C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Total.Extractable.Nitrogen..ug.N.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Total Extractable N (µg.g-1)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Total Extractable N (µg.g-1)",
+        "long": "Total Extractable N",
+        "description": "total dissolved nitrogen measured in persulfate digests; micrograms nitrogen per gram oven dry soil (µg N per gram soil)",
+        "class": "extractable C and N"
+      },
+      "note": "2026-12-20: class set to 'extractable C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Extractable.Nitrate..ug.NO3.N.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Extractable Nitrate (µg.g-1)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Extractable Nitrate (µg.g-1)",
+        "long": "Extractable Nitrate",
+        "description": "nitrate measured in soil extractions; micrograms N-NO3- per gram oven dry soil (µg N-NO3- per gram soil)",
+        "class": "extractable C and N"
+      },
+      "note": "2026-12-20: class set to 'extractable C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Extractable.Ammonium..ug.NH4.N.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Extractable Ammonium (µg.g-1)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Extractable Ammonium (µg.g-1)",
+        "long": "Extractable Ammonium",
+        "description": "ammonia measured in soil extractions; micrograms N-NH4+) per gram oven dry soil (µg N-NH4+ per gram soil)",
+        "class": "extractable C and N"
+      },
+      "note": "2026-12-20: class set to 'extractable C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Dissolved.Inorganic.Nitrogen..ug.N.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Dissolved Inorganic N (µg.g-1)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Dissolved Inorganic N (µg.g-1)",
+        "long": "Dissolved Inorganic N",
+        "description": "sum of extractable nitrate plus ammonia; micrograms nitrogen per gram oven dry soil (µg N per gram soil)",
+        "class": "extractable C and N"
+      },
+      "note": "2026-12-20: class set to 'extractable C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Dissolved.Organic.Nitrogen..ug.N.per.gram.soil.": {
+      "old": {
+        "unit": "µg.g-1",
+        "display": "Soil Dissolved Organic N (µg.g-1)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "µg.g-1",
+        "display": "Soil Dissolved Organic N (µg.g-1)",
+        "long": "Dissolved Organic N",
+        "description": "difference between total dissolved nitrogen and inorganic nitrogen; micrograms nitrogen per gram oven dry soil (µg N per gram soil)",
+        "class": "extractable C and N"
+      },
+      "note": "2026-12-20: class set to 'extractable C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "TOC400": {
+      "old": {
+        "unit": "%",
+        "display": "Soil TOC400 (%)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "%",
+        "display": "Soil TOC400 (%)",
+        "long": "Soil Total Organic Carbon @400C",
+        "description": "TOC400; percent",
+        "class": "soil organic matter, C and N"
+      },
+      "note": "2026-12-20: class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "TIC": {
+      "old": {
+        "unit": "%",
+        "display": "Soil TIC (%)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "%",
+        "display": "Soil TIC (%)",
+        "long": "Soil Total Inorganic Carbon",
+        "description": "Total Inorganic Carbon; percent",
+        "class": "soil organic matter, C and N"
+      },
+      "note": "2026-12-20: class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "TOC": {
+      "old": {
+        "unit": "%",
+        "display": "Soil TOC (%)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "%",
+        "display": "Soil TOC (%)",
+        "long": "Soil Total Organic Carbon",
+        "description": "Total Organic Carbon; percent",
+        "class": "soil organic matter, C and N"
+      },
+      "note": "2026-12-20: class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "TC": {
+      "old": {
+        "unit": "%",
+        "display": "Soil TC (%)",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": "%",
+        "display": "Soil TC (%)",
+        "long": "Soil Total Carbon",
+        "description": "Total Soil Carbon; percent",
+        "class": "soil organic matter, C and N"
+      },
+      "note": "2026-12-20: class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "x_LOI": {
+      "old": {
+        "unit": "%",
+        "display": "Soil OM loss on ignition (%)",
+        "notes": "(1) soil organic matter measured via LOI; \r\n(2) I remember Dana saying to be careful to use LOI to estimate SOC due to the pre-treatment; \r\n(3) If LOI is an issue then organic matter proxies could come from extractable DOM data that Pat has",
+        "class": "biological"
+      },
+      "new": {
+        "unit": "%",
+        "display": "Soil OM loss on ignition (%)",
+        "long": "Soil loss on ignition",
+        "description": "soil organic matter loss on ignition; percent",
+        "class": "soil organic matter, C and N"
+      },
+      "note": "2026-12-20: class set to 'soil organic matter, C and N' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
+    },
+    "Soil_pH": {
+      "old": {
+        "unit": null,
+        "display": "Soil pH",
+        "notes": null,
+        "class": "geochemical"
+      },
+      "new": {
+        "unit": null,
+        "display": "Soil pH",
+        "long": "Soil pH",
+        "description": "soil pH measured in 1:1 w/vol slurry; unitless",
+        "class": "soil acidity"
+      },
+      "note": "2026-12-20: class set to 'soil acidity' (soil variables regrouped: physical, microbial, extractable C and N pools, bulk organic matter C and N stocks, acidity)"
     }
   },
-  "built_utc": "2026-12-21T01:17:04Z"
+  "derived": {
+    "Dissolved.Inorganic.Nitrogen..ug.N.per.gram.soil.": "= Soil Extractable Nitrate + Soil Extractable Ammonium (exact at all 428 sites)",
+    "Dissolved.Organic.Nitrogen..ug.N.per.gram.soil.": "= Soil Total Extractable N - Soil Dissolved Inorganic N (exact at all 428 sites)",
+    "Microbial.Biomass.C.N": "= Soil Microbial Biomass C / Soil Microbial Biomass N, mass ratio (all 428 sites, to 0.005)",
+    "TOC": "= Soil TOC400 + Soil ROC (all 427 sites, to 0.001)",
+    "TC": "= Soil TOC + Soil TIC (all 427 sites, to 0.001)",
+    "CN": "= Leaf C / Leaf N x 14/12, molar ratio (all 434 sites, to 0.05 %)",
+    "Lidar_UPslope_x5": "= Lidar_FlowAcc_x5 (identical at all 427 sites)",
+    "Lidar_UPslope_x9": "= Lidar_FlowAcc_x9 (identical at all 427 sites)"
+  },
+  "built_utc": "2026-12-21T02:38:10Z"
 }
