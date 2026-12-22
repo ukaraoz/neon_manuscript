@@ -1,0 +1,40 @@
+leaf_set	set	variable	label	coinertia_r	lo	hi	axis2_r	rcca_r	scca_weight	scca_freq
+"Leaf traits (6), all sites"	"Leaf traits"	"leaf_C"	"Leaf C"	-0.33	-0.444	-0.197	0.12	-0.419	0	0
+"Leaf traits (6), all sites"	"Leaf traits"	"leaf_N"	"Leaf N"	0.919	0.9	0.936	-0.053	0.921	0.252	0.968
+"Leaf traits (6), all sites"	"Leaf traits"	"leaf_CN"	"Leaf C:N"	-0.966	-0.973	-0.955	-0.074	-0.856	-0.102	0.99
+"Leaf traits (6), all sites"	"Leaf traits"	"d13C"	"Leaf d13C"	-0.132	-0.265	0.011	-0.975	0.067	0	0
+"Leaf traits (6), all sites"	"Leaf traits"	"LMA"	"Leaf mass per area"	-0.953	-0.963	-0.938	-0.147	-0.846	-0.678	0.994
+"Leaf traits (6), all sites"	"Leaf traits"	"LWC"	"Leaf water content"	0.921	0.893	0.94	0.032	0.909	0.683	0.98
+"Leaf traits (6), all sites"	"Soil"	"bd"	"Bulk density"	0.75	0.561	0.826	0.296	0.478	0.452	1
+"Leaf traits (6), all sites"	"Soil"	"vwc"	"Water content"	-0.117	-0.317	0.155	-0.089	0.157	0.095	0.852
+"Leaf traits (6), all sites"	"Soil"	"mbc"	"Microbial C"	-0.128	-0.393	0.198	-0.145	0.102	0	0.446
+"Leaf traits (6), all sites"	"Soil"	"mbn"	"Microbial N"	-0.333	-0.53	-0.003	-0.271	-0.049	-0.032	0.674
+"Leaf traits (6), all sites"	"Soil"	"doc"	"Extractable org. C"	-0.696	-0.771	-0.572	-0.429	-0.496	-0.463	1
+"Leaf traits (6), all sites"	"Soil"	"tn_ext"	"Total extractable N"	-0.48	-0.667	-0.115	-0.732	-0.121	-0.105	0.848
+"Leaf traits (6), all sites"	"Soil"	"no3"	"Nitrate"	0.518	0.326	0.688	-0.538	0.681	0.504	1
+"Leaf traits (6), all sites"	"Soil"	"nh4"	"Ammonium"	-0.107	-0.26	0.094	-0.633	0.007	0	0.382
+"Leaf traits (6), all sites"	"Soil"	"don"	"Dissolved org. N"	-0.515	-0.683	-0.2	-0.592	-0.224	-0.17	0.976
+"Leaf traits (6), all sites"	"Soil"	"ph"	"pH"	0.132	-0.091	0.383	-0.309	0.068	0.02	0.654
+"Leaf traits (6), all sites"	"Soil"	"toc"	"TOC"	-0.76	-0.844	-0.543	-0.459	-0.542	-0.504	1
+"Leaf traits (6), all sites"	"Soil"	"tic"	"TIC"	-0.168	-0.379	0.089	-0.177	-0.118	-0.03	0.59
+"Leaf traits (6), all sites"	"Soil"	"n"	"Total N"	-0.072	-0.295	0.23	-0.34	0.247	0.15	0.94
+"Leaf traits (7), d15N sites"	"Leaf traits"	"leaf_C"	"Leaf C"	-0.267	-0.459	0.051	-0.504	-0.378	0	0.29
+"Leaf traits (7), d15N sites"	"Leaf traits"	"leaf_N"	"Leaf N"	0.792	0.68	0.848	0.153	0.667	0.349	0.984
+"Leaf traits (7), d15N sites"	"Leaf traits"	"leaf_CN"	"Leaf C:N"	-0.889	-0.939	-0.716	-0.355	-0.745	-0.46	0.998
+"Leaf traits (7), d15N sites"	"Leaf traits"	"d13C"	"Leaf d13C"	0.307	0.051	0.594	-0.543	0.414	0.234	0.604
+"Leaf traits (7), d15N sites"	"Leaf traits"	"LMA"	"Leaf mass per area"	-0.691	-0.82	-0.421	-0.486	-0.457	-0.014	0.536
+"Leaf traits (7), d15N sites"	"Leaf traits"	"LWC"	"Leaf water content"	0.703	0.43	0.809	0.552	0.58	0.014	0.678
+"Leaf traits (7), d15N sites"	"Leaf traits"	"d15N"	"Leaf d15N"	0.429	0.164	0.656	-0.55	0.629	0.782	0.882
+"Leaf traits (7), d15N sites"	"Soil"	"bd"	"Bulk density"	0.659	0.142	0.779	0.27	0.284	0.136	0.874
+"Leaf traits (7), d15N sites"	"Soil"	"vwc"	"Water content"	-0.535	-0.697	-0.064	0.059	-0.122	-0.064	0.512
+"Leaf traits (7), d15N sites"	"Soil"	"mbc"	"Microbial C"	-0.435	-0.631	0.091	0.052	-0.108	-0.072	0.566
+"Leaf traits (7), d15N sites"	"Soil"	"mbn"	"Microbial N"	-0.34	-0.568	0.147	0.109	-0.006	0	0.218
+"Leaf traits (7), d15N sites"	"Soil"	"doc"	"Extractable org. C"	-0.211	-0.466	0.209	-0.488	-0.087	0	0.34
+"Leaf traits (7), d15N sites"	"Soil"	"tn_ext"	"Total extractable N"	-0.385	-0.695	0.304	-0.703	0.004	0	0.474
+"Leaf traits (7), d15N sites"	"Soil"	"no3"	"Nitrate"	0.78	0.47	0.927	-0.316	0.904	0.918	0.996
+"Leaf traits (7), d15N sites"	"Soil"	"nh4"	"Ammonium"	0.267	-0.045	0.573	-0.482	0.19	0.194	0.67
+"Leaf traits (7), d15N sites"	"Soil"	"don"	"Dissolved org. N"	-0.495	-0.745	0.144	-0.611	-0.154	0	0.474
+"Leaf traits (7), d15N sites"	"Soil"	"ph"	"pH"	0.249	-0.081	0.545	-0.577	0.175	0.289	0.69
+"Leaf traits (7), d15N sites"	"Soil"	"toc"	"TOC"	-0.507	-0.758	0.102	-0.408	-0.204	-0.079	0.708
+"Leaf traits (7), d15N sites"	"Soil"	"tic"	"TIC"	-0.131	-0.401	0.292	-0.107	-0.109	0	0.314
+"Leaf traits (7), d15N sites"	"Soil"	"n"	"Total N"	-0.095	-0.369	0.423	-0.095	0.203	0.051	0.47

@@ -1,0 +1,35 @@
+predicted_class	field_vegetation	Freq	total
+"Picea engelmannii"	"Trees"	54	54
+"Populus tremuloides"	"Trees"	22	22
+"Abies lasiocarpa"	"Trees"	14	14
+"Pinus contorta"	"Trees"	11	11
+"Salix spp."	"Trees"	2	73
+"Salix spp."	"Shrubs"	69	73
+"Salix spp."	"Meadow"	2	73
+"Dasiphora fruticosa"	"Shrubs"	10	12
+"Dasiphora fruticosa"	"Meadow"	2	12
+"Shrub (general class)"	"Shrubs"	5	7
+"Shrub (general class)"	"Meadow"	2	7
+"Symphoricarpos rotundifolius"	"Shrubs"	5	5
+"Ribes montigenum"	"Shrubs"	5	5
+"Artemisia tridentata"	"Shrubs"	2	4
+"Artemisia tridentata"	"Meadow"	2	4
+"Sambucus microbotrys"	"Shrubs"	4	4
+"Meadow (general class)"	"Shrubs"	7	107
+"Meadow (general class)"	"Meadow"	100	107
+"Ligusticum porteri"	"Shrubs"	3	31
+"Ligusticum porteri"	"Meadow"	28	31
+"Veratrum tenuipetalum"	"Shrubs"	1	23
+"Veratrum tenuipetalum"	"Meadow"	22	23
+"Caltha leptosepala"	"Meadow"	9	9
+"Corydalis caseana"	"Shrubs"	3	7
+"Corydalis caseana"	"Meadow"	4	7
+"Potentilla pulcherrima"	"Meadow"	6	6
+"Lupinus argenteus"	"Meadow"	6	6
+"Frasera speciosa"	"Meadow"	4	4
+"Festuca thurberi"	"Shrubs"	1	4
+"Festuca thurberi"	"Meadow"	3	4
+"Wyethia amplexicaulis"	"Meadow"	1	1
+"Barren"	"Shrubs"	4	4
+"Unclassified"	"Trees"	9	10
+"Unclassified"	"Shrubs"	1	10

@@ -1,0 +1,1159 @@
+observed	predicted	sites	level	features
+Meadow	Meadow	293	PFT (3)	spectra
+Meadow	Shrub	65	PFT (3)	spectra
+Meadow	Tree	13	PFT (3)	spectra
+Shrub	Meadow	47	PFT (3)	spectra
+Shrub	Shrub	157	PFT (3)	spectra
+Shrub	Tree	13	PFT (3)	spectra
+Tree	Meadow	2	PFT (3)	spectra
+Tree	Shrub	0	PFT (3)	spectra
+Tree	Tree	121	PFT (3)	spectra
+Meadow	Meadow	295	PFT (3)	spectra + CHM
+Meadow	Shrub	66	PFT (3)	spectra + CHM
+Meadow	Tree	10	PFT (3)	spectra + CHM
+Shrub	Meadow	47	PFT (3)	spectra + CHM
+Shrub	Shrub	161	PFT (3)	spectra + CHM
+Shrub	Tree	9	PFT (3)	spectra + CHM
+Tree	Meadow	0	PFT (3)	spectra + CHM
+Tree	Shrub	0	PFT (3)	spectra + CHM
+Tree	Tree	123	PFT (3)	spectra + CHM
+Aspen	Aspen	25	Map PFT (5)	spectra
+Aspen	Conifers	2	Map PFT (5)	spectra
+Aspen	Meadow	2	Map PFT (5)	spectra
+Aspen	Other shrubs	0	Map PFT (5)	spectra
+Aspen	Salix	0	Map PFT (5)	spectra
+Conifers	Aspen	1	Map PFT (5)	spectra
+Conifers	Conifers	93	Map PFT (5)	spectra
+Conifers	Meadow	0	Map PFT (5)	spectra
+Conifers	Other shrubs	0	Map PFT (5)	spectra
+Conifers	Salix	0	Map PFT (5)	spectra
+Meadow	Aspen	9	Map PFT (5)	spectra
+Meadow	Conifers	5	Map PFT (5)	spectra
+Meadow	Meadow	291	Map PFT (5)	spectra
+Meadow	Other shrubs	30	Map PFT (5)	spectra
+Meadow	Salix	36	Map PFT (5)	spectra
+Other shrubs	Aspen	2	Map PFT (5)	spectra
+Other shrubs	Conifers	2	Map PFT (5)	spectra
+Other shrubs	Meadow	35	Map PFT (5)	spectra
+Other shrubs	Other shrubs	79	Map PFT (5)	spectra
+Other shrubs	Salix	8	Map PFT (5)	spectra
+Salix	Aspen	10	Map PFT (5)	spectra
+Salix	Conifers	4	Map PFT (5)	spectra
+Salix	Meadow	19	Map PFT (5)	spectra
+Salix	Other shrubs	2	Map PFT (5)	spectra
+Salix	Salix	56	Map PFT (5)	spectra
+Aspen	Aspen	27	Map PFT (5)	spectra + CHM
+Aspen	Conifers	2	Map PFT (5)	spectra + CHM
+Aspen	Meadow	0	Map PFT (5)	spectra + CHM
+Aspen	Other shrubs	0	Map PFT (5)	spectra + CHM
+Aspen	Salix	0	Map PFT (5)	spectra + CHM
+Conifers	Aspen	1	Map PFT (5)	spectra + CHM
+Conifers	Conifers	93	Map PFT (5)	spectra + CHM
+Conifers	Meadow	0	Map PFT (5)	spectra + CHM
+Conifers	Other shrubs	0	Map PFT (5)	spectra + CHM
+Conifers	Salix	0	Map PFT (5)	spectra + CHM
+Meadow	Aspen	6	Map PFT (5)	spectra + CHM
+Meadow	Conifers	3	Map PFT (5)	spectra + CHM
+Meadow	Meadow	300	Map PFT (5)	spectra + CHM
+Meadow	Other shrubs	29	Map PFT (5)	spectra + CHM
+Meadow	Salix	33	Map PFT (5)	spectra + CHM
+Other shrubs	Aspen	1	Map PFT (5)	spectra + CHM
+Other shrubs	Conifers	2	Map PFT (5)	spectra + CHM
+Other shrubs	Meadow	36	Map PFT (5)	spectra + CHM
+Other shrubs	Other shrubs	80	Map PFT (5)	spectra + CHM
+Other shrubs	Salix	7	Map PFT (5)	spectra + CHM
+Salix	Aspen	6	Map PFT (5)	spectra + CHM
+Salix	Conifers	3	Map PFT (5)	spectra + CHM
+Salix	Meadow	20	Map PFT (5)	spectra + CHM
+Salix	Other shrubs	2	Map PFT (5)	spectra + CHM
+Salix	Salix	60	Map PFT (5)	spectra + CHM
+Abies	Abies	9	Genus (23)	spectra
+Abies	Artemisia	0	Genus (23)	spectra
+Abies	Caltha	0	Genus (23)	spectra
+Abies	Corydalis	0	Genus (23)	spectra
+Abies	Dasiphora	0	Genus (23)	spectra
+Abies	Delphinium	0	Genus (23)	spectra
+Abies	Festuca	0	Genus (23)	spectra
+Abies	Frasera	0	Genus (23)	spectra
+Abies	Ligusticum	0	Genus (23)	spectra
+Abies	Lupinus	0	Genus (23)	spectra
+Abies	Meadow	0	Genus (23)	spectra
+Abies	Osmorhiza	0	Genus (23)	spectra
+Abies	Picea	5	Genus (23)	spectra
+Abies	Pinus	2	Genus (23)	spectra
+Abies	Populus	0	Genus (23)	spectra
+Abies	Potentilla	0	Genus (23)	spectra
+Abies	Ribes	0	Genus (23)	spectra
+Abies	Salix	0	Genus (23)	spectra
+Abies	Sambucus	0	Genus (23)	spectra
+Abies	Shrub	0	Genus (23)	spectra
+Abies	Symphoricarpos	0	Genus (23)	spectra
+Abies	Veratrum	0	Genus (23)	spectra
+Abies	Wyethia	0	Genus (23)	spectra
+Artemisia	Abies	1	Genus (23)	spectra
+Artemisia	Artemisia	68	Genus (23)	spectra
+Artemisia	Caltha	0	Genus (23)	spectra
+Artemisia	Corydalis	0	Genus (23)	spectra
+Artemisia	Dasiphora	2	Genus (23)	spectra
+Artemisia	Delphinium	0	Genus (23)	spectra
+Artemisia	Festuca	8	Genus (23)	spectra
+Artemisia	Frasera	0	Genus (23)	spectra
+Artemisia	Ligusticum	0	Genus (23)	spectra
+Artemisia	Lupinus	1	Genus (23)	spectra
+Artemisia	Meadow	0	Genus (23)	spectra
+Artemisia	Osmorhiza	0	Genus (23)	spectra
+Artemisia	Picea	0	Genus (23)	spectra
+Artemisia	Pinus	1	Genus (23)	spectra
+Artemisia	Populus	0	Genus (23)	spectra
+Artemisia	Potentilla	0	Genus (23)	spectra
+Artemisia	Ribes	0	Genus (23)	spectra
+Artemisia	Salix	0	Genus (23)	spectra
+Artemisia	Sambucus	0	Genus (23)	spectra
+Artemisia	Shrub	0	Genus (23)	spectra
+Artemisia	Symphoricarpos	1	Genus (23)	spectra
+Artemisia	Veratrum	0	Genus (23)	spectra
+Artemisia	Wyethia	0	Genus (23)	spectra
+Caltha	Abies	0	Genus (23)	spectra
+Caltha	Artemisia	0	Genus (23)	spectra
+Caltha	Caltha	1	Genus (23)	spectra
+Caltha	Corydalis	1	Genus (23)	spectra
+Caltha	Dasiphora	0	Genus (23)	spectra
+Caltha	Delphinium	0	Genus (23)	spectra
+Caltha	Festuca	0	Genus (23)	spectra
+Caltha	Frasera	0	Genus (23)	spectra
+Caltha	Ligusticum	2	Genus (23)	spectra
+Caltha	Lupinus	0	Genus (23)	spectra
+Caltha	Meadow	1	Genus (23)	spectra
+Caltha	Osmorhiza	0	Genus (23)	spectra
+Caltha	Picea	0	Genus (23)	spectra
+Caltha	Pinus	0	Genus (23)	spectra
+Caltha	Populus	0	Genus (23)	spectra
+Caltha	Potentilla	0	Genus (23)	spectra
+Caltha	Ribes	0	Genus (23)	spectra
+Caltha	Salix	2	Genus (23)	spectra
+Caltha	Sambucus	0	Genus (23)	spectra
+Caltha	Shrub	0	Genus (23)	spectra
+Caltha	Symphoricarpos	0	Genus (23)	spectra
+Caltha	Veratrum	2	Genus (23)	spectra
+Caltha	Wyethia	0	Genus (23)	spectra
+Corydalis	Abies	0	Genus (23)	spectra
+Corydalis	Artemisia	0	Genus (23)	spectra
+Corydalis	Caltha	1	Genus (23)	spectra
+Corydalis	Corydalis	0	Genus (23)	spectra
+Corydalis	Dasiphora	0	Genus (23)	spectra
+Corydalis	Delphinium	0	Genus (23)	spectra
+Corydalis	Festuca	0	Genus (23)	spectra
+Corydalis	Frasera	0	Genus (23)	spectra
+Corydalis	Ligusticum	2	Genus (23)	spectra
+Corydalis	Lupinus	0	Genus (23)	spectra
+Corydalis	Meadow	0	Genus (23)	spectra
+Corydalis	Osmorhiza	0	Genus (23)	spectra
+Corydalis	Picea	0	Genus (23)	spectra
+Corydalis	Pinus	0	Genus (23)	spectra
+Corydalis	Populus	0	Genus (23)	spectra
+Corydalis	Potentilla	0	Genus (23)	spectra
+Corydalis	Ribes	0	Genus (23)	spectra
+Corydalis	Salix	1	Genus (23)	spectra
+Corydalis	Sambucus	0	Genus (23)	spectra
+Corydalis	Shrub	0	Genus (23)	spectra
+Corydalis	Symphoricarpos	0	Genus (23)	spectra
+Corydalis	Veratrum	1	Genus (23)	spectra
+Corydalis	Wyethia	0	Genus (23)	spectra
+Dasiphora	Abies	0	Genus (23)	spectra
+Dasiphora	Artemisia	2	Genus (23)	spectra
+Dasiphora	Caltha	1	Genus (23)	spectra
+Dasiphora	Corydalis	0	Genus (23)	spectra
+Dasiphora	Dasiphora	1	Genus (23)	spectra
+Dasiphora	Delphinium	0	Genus (23)	spectra
+Dasiphora	Festuca	1	Genus (23)	spectra
+Dasiphora	Frasera	0	Genus (23)	spectra
+Dasiphora	Ligusticum	1	Genus (23)	spectra
+Dasiphora	Lupinus	0	Genus (23)	spectra
+Dasiphora	Meadow	3	Genus (23)	spectra
+Dasiphora	Osmorhiza	0	Genus (23)	spectra
+Dasiphora	Picea	0	Genus (23)	spectra
+Dasiphora	Pinus	0	Genus (23)	spectra
+Dasiphora	Populus	0	Genus (23)	spectra
+Dasiphora	Potentilla	0	Genus (23)	spectra
+Dasiphora	Ribes	0	Genus (23)	spectra
+Dasiphora	Salix	2	Genus (23)	spectra
+Dasiphora	Sambucus	0	Genus (23)	spectra
+Dasiphora	Shrub	0	Genus (23)	spectra
+Dasiphora	Symphoricarpos	3	Genus (23)	spectra
+Dasiphora	Veratrum	0	Genus (23)	spectra
+Dasiphora	Wyethia	0	Genus (23)	spectra
+Delphinium	Abies	0	Genus (23)	spectra
+Delphinium	Artemisia	0	Genus (23)	spectra
+Delphinium	Caltha	0	Genus (23)	spectra
+Delphinium	Corydalis	0	Genus (23)	spectra
+Delphinium	Dasiphora	0	Genus (23)	spectra
+Delphinium	Delphinium	0	Genus (23)	spectra
+Delphinium	Festuca	0	Genus (23)	spectra
+Delphinium	Frasera	0	Genus (23)	spectra
+Delphinium	Ligusticum	2	Genus (23)	spectra
+Delphinium	Lupinus	0	Genus (23)	spectra
+Delphinium	Meadow	3	Genus (23)	spectra
+Delphinium	Osmorhiza	0	Genus (23)	spectra
+Delphinium	Picea	0	Genus (23)	spectra
+Delphinium	Pinus	0	Genus (23)	spectra
+Delphinium	Populus	1	Genus (23)	spectra
+Delphinium	Potentilla	0	Genus (23)	spectra
+Delphinium	Ribes	0	Genus (23)	spectra
+Delphinium	Salix	1	Genus (23)	spectra
+Delphinium	Sambucus	0	Genus (23)	spectra
+Delphinium	Shrub	0	Genus (23)	spectra
+Delphinium	Symphoricarpos	0	Genus (23)	spectra
+Delphinium	Veratrum	1	Genus (23)	spectra
+Delphinium	Wyethia	0	Genus (23)	spectra
+Festuca	Abies	0	Genus (23)	spectra
+Festuca	Artemisia	11	Genus (23)	spectra
+Festuca	Caltha	0	Genus (23)	spectra
+Festuca	Corydalis	0	Genus (23)	spectra
+Festuca	Dasiphora	2	Genus (23)	spectra
+Festuca	Delphinium	0	Genus (23)	spectra
+Festuca	Festuca	53	Genus (23)	spectra
+Festuca	Frasera	0	Genus (23)	spectra
+Festuca	Ligusticum	0	Genus (23)	spectra
+Festuca	Lupinus	0	Genus (23)	spectra
+Festuca	Meadow	4	Genus (23)	spectra
+Festuca	Osmorhiza	2	Genus (23)	spectra
+Festuca	Picea	0	Genus (23)	spectra
+Festuca	Pinus	0	Genus (23)	spectra
+Festuca	Populus	0	Genus (23)	spectra
+Festuca	Potentilla	0	Genus (23)	spectra
+Festuca	Ribes	0	Genus (23)	spectra
+Festuca	Salix	0	Genus (23)	spectra
+Festuca	Sambucus	0	Genus (23)	spectra
+Festuca	Shrub	0	Genus (23)	spectra
+Festuca	Symphoricarpos	1	Genus (23)	spectra
+Festuca	Veratrum	0	Genus (23)	spectra
+Festuca	Wyethia	0	Genus (23)	spectra
+Frasera	Abies	0	Genus (23)	spectra
+Frasera	Artemisia	0	Genus (23)	spectra
+Frasera	Caltha	0	Genus (23)	spectra
+Frasera	Corydalis	0	Genus (23)	spectra
+Frasera	Dasiphora	0	Genus (23)	spectra
+Frasera	Delphinium	0	Genus (23)	spectra
+Frasera	Festuca	0	Genus (23)	spectra
+Frasera	Frasera	11	Genus (23)	spectra
+Frasera	Ligusticum	0	Genus (23)	spectra
+Frasera	Lupinus	4	Genus (23)	spectra
+Frasera	Meadow	4	Genus (23)	spectra
+Frasera	Osmorhiza	0	Genus (23)	spectra
+Frasera	Picea	1	Genus (23)	spectra
+Frasera	Pinus	0	Genus (23)	spectra
+Frasera	Populus	0	Genus (23)	spectra
+Frasera	Potentilla	0	Genus (23)	spectra
+Frasera	Ribes	0	Genus (23)	spectra
+Frasera	Salix	1	Genus (23)	spectra
+Frasera	Sambucus	0	Genus (23)	spectra
+Frasera	Shrub	1	Genus (23)	spectra
+Frasera	Symphoricarpos	0	Genus (23)	spectra
+Frasera	Veratrum	0	Genus (23)	spectra
+Frasera	Wyethia	0	Genus (23)	spectra
+Ligusticum	Abies	0	Genus (23)	spectra
+Ligusticum	Artemisia	0	Genus (23)	spectra
+Ligusticum	Caltha	1	Genus (23)	spectra
+Ligusticum	Corydalis	1	Genus (23)	spectra
+Ligusticum	Dasiphora	1	Genus (23)	spectra
+Ligusticum	Delphinium	2	Genus (23)	spectra
+Ligusticum	Festuca	1	Genus (23)	spectra
+Ligusticum	Frasera	1	Genus (23)	spectra
+Ligusticum	Ligusticum	6	Genus (23)	spectra
+Ligusticum	Lupinus	1	Genus (23)	spectra
+Ligusticum	Meadow	7	Genus (23)	spectra
+Ligusticum	Osmorhiza	0	Genus (23)	spectra
+Ligusticum	Picea	0	Genus (23)	spectra
+Ligusticum	Pinus	0	Genus (23)	spectra
+Ligusticum	Populus	1	Genus (23)	spectra
+Ligusticum	Potentilla	1	Genus (23)	spectra
+Ligusticum	Ribes	0	Genus (23)	spectra
+Ligusticum	Salix	2	Genus (23)	spectra
+Ligusticum	Sambucus	0	Genus (23)	spectra
+Ligusticum	Shrub	0	Genus (23)	spectra
+Ligusticum	Symphoricarpos	0	Genus (23)	spectra
+Ligusticum	Veratrum	1	Genus (23)	spectra
+Ligusticum	Wyethia	1	Genus (23)	spectra
+Lupinus	Abies	0	Genus (23)	spectra
+Lupinus	Artemisia	2	Genus (23)	spectra
+Lupinus	Caltha	0	Genus (23)	spectra
+Lupinus	Corydalis	0	Genus (23)	spectra
+Lupinus	Dasiphora	0	Genus (23)	spectra
+Lupinus	Delphinium	1	Genus (23)	spectra
+Lupinus	Festuca	1	Genus (23)	spectra
+Lupinus	Frasera	2	Genus (23)	spectra
+Lupinus	Ligusticum	0	Genus (23)	spectra
+Lupinus	Lupinus	33	Genus (23)	spectra
+Lupinus	Meadow	18	Genus (23)	spectra
+Lupinus	Osmorhiza	0	Genus (23)	spectra
+Lupinus	Picea	0	Genus (23)	spectra
+Lupinus	Pinus	0	Genus (23)	spectra
+Lupinus	Populus	0	Genus (23)	spectra
+Lupinus	Potentilla	0	Genus (23)	spectra
+Lupinus	Ribes	0	Genus (23)	spectra
+Lupinus	Salix	2	Genus (23)	spectra
+Lupinus	Sambucus	2	Genus (23)	spectra
+Lupinus	Shrub	0	Genus (23)	spectra
+Lupinus	Symphoricarpos	0	Genus (23)	spectra
+Lupinus	Veratrum	0	Genus (23)	spectra
+Lupinus	Wyethia	4	Genus (23)	spectra
+Meadow	Abies	0	Genus (23)	spectra
+Meadow	Artemisia	3	Genus (23)	spectra
+Meadow	Caltha	2	Genus (23)	spectra
+Meadow	Corydalis	1	Genus (23)	spectra
+Meadow	Dasiphora	6	Genus (23)	spectra
+Meadow	Delphinium	2	Genus (23)	spectra
+Meadow	Festuca	3	Genus (23)	spectra
+Meadow	Frasera	5	Genus (23)	spectra
+Meadow	Ligusticum	5	Genus (23)	spectra
+Meadow	Lupinus	13	Genus (23)	spectra
+Meadow	Meadow	38	Genus (23)	spectra
+Meadow	Osmorhiza	1	Genus (23)	spectra
+Meadow	Picea	1	Genus (23)	spectra
+Meadow	Pinus	1	Genus (23)	spectra
+Meadow	Populus	0	Genus (23)	spectra
+Meadow	Potentilla	1	Genus (23)	spectra
+Meadow	Ribes	0	Genus (23)	spectra
+Meadow	Salix	7	Genus (23)	spectra
+Meadow	Sambucus	1	Genus (23)	spectra
+Meadow	Shrub	1	Genus (23)	spectra
+Meadow	Symphoricarpos	2	Genus (23)	spectra
+Meadow	Veratrum	2	Genus (23)	spectra
+Meadow	Wyethia	1	Genus (23)	spectra
+Osmorhiza	Abies	0	Genus (23)	spectra
+Osmorhiza	Artemisia	0	Genus (23)	spectra
+Osmorhiza	Caltha	0	Genus (23)	spectra
+Osmorhiza	Corydalis	0	Genus (23)	spectra
+Osmorhiza	Dasiphora	0	Genus (23)	spectra
+Osmorhiza	Delphinium	0	Genus (23)	spectra
+Osmorhiza	Festuca	0	Genus (23)	spectra
+Osmorhiza	Frasera	0	Genus (23)	spectra
+Osmorhiza	Ligusticum	0	Genus (23)	spectra
+Osmorhiza	Lupinus	1	Genus (23)	spectra
+Osmorhiza	Meadow	3	Genus (23)	spectra
+Osmorhiza	Osmorhiza	0	Genus (23)	spectra
+Osmorhiza	Picea	0	Genus (23)	spectra
+Osmorhiza	Pinus	0	Genus (23)	spectra
+Osmorhiza	Populus	0	Genus (23)	spectra
+Osmorhiza	Potentilla	0	Genus (23)	spectra
+Osmorhiza	Ribes	1	Genus (23)	spectra
+Osmorhiza	Salix	1	Genus (23)	spectra
+Osmorhiza	Sambucus	0	Genus (23)	spectra
+Osmorhiza	Shrub	0	Genus (23)	spectra
+Osmorhiza	Symphoricarpos	1	Genus (23)	spectra
+Osmorhiza	Veratrum	0	Genus (23)	spectra
+Osmorhiza	Wyethia	0	Genus (23)	spectra
+Picea	Abies	7	Genus (23)	spectra
+Picea	Artemisia	0	Genus (23)	spectra
+Picea	Caltha	0	Genus (23)	spectra
+Picea	Corydalis	0	Genus (23)	spectra
+Picea	Dasiphora	0	Genus (23)	spectra
+Picea	Delphinium	0	Genus (23)	spectra
+Picea	Festuca	0	Genus (23)	spectra
+Picea	Frasera	0	Genus (23)	spectra
+Picea	Ligusticum	0	Genus (23)	spectra
+Picea	Lupinus	0	Genus (23)	spectra
+Picea	Meadow	0	Genus (23)	spectra
+Picea	Osmorhiza	0	Genus (23)	spectra
+Picea	Picea	54	Genus (23)	spectra
+Picea	Pinus	1	Genus (23)	spectra
+Picea	Populus	1	Genus (23)	spectra
+Picea	Potentilla	0	Genus (23)	spectra
+Picea	Ribes	0	Genus (23)	spectra
+Picea	Salix	0	Genus (23)	spectra
+Picea	Sambucus	0	Genus (23)	spectra
+Picea	Shrub	0	Genus (23)	spectra
+Picea	Symphoricarpos	0	Genus (23)	spectra
+Picea	Veratrum	0	Genus (23)	spectra
+Picea	Wyethia	0	Genus (23)	spectra
+Pinus	Abies	1	Genus (23)	spectra
+Pinus	Artemisia	0	Genus (23)	spectra
+Pinus	Caltha	0	Genus (23)	spectra
+Pinus	Corydalis	0	Genus (23)	spectra
+Pinus	Dasiphora	0	Genus (23)	spectra
+Pinus	Delphinium	0	Genus (23)	spectra
+Pinus	Festuca	0	Genus (23)	spectra
+Pinus	Frasera	0	Genus (23)	spectra
+Pinus	Ligusticum	0	Genus (23)	spectra
+Pinus	Lupinus	0	Genus (23)	spectra
+Pinus	Meadow	0	Genus (23)	spectra
+Pinus	Osmorhiza	0	Genus (23)	spectra
+Pinus	Picea	3	Genus (23)	spectra
+Pinus	Pinus	11	Genus (23)	spectra
+Pinus	Populus	0	Genus (23)	spectra
+Pinus	Potentilla	0	Genus (23)	spectra
+Pinus	Ribes	0	Genus (23)	spectra
+Pinus	Salix	0	Genus (23)	spectra
+Pinus	Sambucus	0	Genus (23)	spectra
+Pinus	Shrub	0	Genus (23)	spectra
+Pinus	Symphoricarpos	0	Genus (23)	spectra
+Pinus	Veratrum	0	Genus (23)	spectra
+Pinus	Wyethia	0	Genus (23)	spectra
+Populus	Abies	1	Genus (23)	spectra
+Populus	Artemisia	0	Genus (23)	spectra
+Populus	Caltha	0	Genus (23)	spectra
+Populus	Corydalis	0	Genus (23)	spectra
+Populus	Dasiphora	0	Genus (23)	spectra
+Populus	Delphinium	0	Genus (23)	spectra
+Populus	Festuca	0	Genus (23)	spectra
+Populus	Frasera	0	Genus (23)	spectra
+Populus	Ligusticum	0	Genus (23)	spectra
+Populus	Lupinus	0	Genus (23)	spectra
+Populus	Meadow	0	Genus (23)	spectra
+Populus	Osmorhiza	0	Genus (23)	spectra
+Populus	Picea	0	Genus (23)	spectra
+Populus	Pinus	0	Genus (23)	spectra
+Populus	Populus	27	Genus (23)	spectra
+Populus	Potentilla	0	Genus (23)	spectra
+Populus	Ribes	0	Genus (23)	spectra
+Populus	Salix	1	Genus (23)	spectra
+Populus	Sambucus	0	Genus (23)	spectra
+Populus	Shrub	0	Genus (23)	spectra
+Populus	Symphoricarpos	0	Genus (23)	spectra
+Populus	Veratrum	0	Genus (23)	spectra
+Populus	Wyethia	0	Genus (23)	spectra
+Potentilla	Abies	0	Genus (23)	spectra
+Potentilla	Artemisia	0	Genus (23)	spectra
+Potentilla	Caltha	0	Genus (23)	spectra
+Potentilla	Corydalis	0	Genus (23)	spectra
+Potentilla	Dasiphora	0	Genus (23)	spectra
+Potentilla	Delphinium	0	Genus (23)	spectra
+Potentilla	Festuca	0	Genus (23)	spectra
+Potentilla	Frasera	0	Genus (23)	spectra
+Potentilla	Ligusticum	0	Genus (23)	spectra
+Potentilla	Lupinus	0	Genus (23)	spectra
+Potentilla	Meadow	2	Genus (23)	spectra
+Potentilla	Osmorhiza	0	Genus (23)	spectra
+Potentilla	Picea	0	Genus (23)	spectra
+Potentilla	Pinus	0	Genus (23)	spectra
+Potentilla	Populus	1	Genus (23)	spectra
+Potentilla	Potentilla	0	Genus (23)	spectra
+Potentilla	Ribes	0	Genus (23)	spectra
+Potentilla	Salix	2	Genus (23)	spectra
+Potentilla	Sambucus	0	Genus (23)	spectra
+Potentilla	Shrub	0	Genus (23)	spectra
+Potentilla	Symphoricarpos	1	Genus (23)	spectra
+Potentilla	Veratrum	0	Genus (23)	spectra
+Potentilla	Wyethia	0	Genus (23)	spectra
+Ribes	Abies	0	Genus (23)	spectra
+Ribes	Artemisia	0	Genus (23)	spectra
+Ribes	Caltha	0	Genus (23)	spectra
+Ribes	Corydalis	0	Genus (23)	spectra
+Ribes	Dasiphora	1	Genus (23)	spectra
+Ribes	Delphinium	0	Genus (23)	spectra
+Ribes	Festuca	0	Genus (23)	spectra
+Ribes	Frasera	0	Genus (23)	spectra
+Ribes	Ligusticum	1	Genus (23)	spectra
+Ribes	Lupinus	0	Genus (23)	spectra
+Ribes	Meadow	0	Genus (23)	spectra
+Ribes	Osmorhiza	0	Genus (23)	spectra
+Ribes	Picea	0	Genus (23)	spectra
+Ribes	Pinus	0	Genus (23)	spectra
+Ribes	Populus	0	Genus (23)	spectra
+Ribes	Potentilla	0	Genus (23)	spectra
+Ribes	Ribes	2	Genus (23)	spectra
+Ribes	Salix	1	Genus (23)	spectra
+Ribes	Sambucus	0	Genus (23)	spectra
+Ribes	Shrub	0	Genus (23)	spectra
+Ribes	Symphoricarpos	0	Genus (23)	spectra
+Ribes	Veratrum	0	Genus (23)	spectra
+Ribes	Wyethia	0	Genus (23)	spectra
+Salix	Abies	0	Genus (23)	spectra
+Salix	Artemisia	1	Genus (23)	spectra
+Salix	Caltha	1	Genus (23)	spectra
+Salix	Corydalis	0	Genus (23)	spectra
+Salix	Dasiphora	0	Genus (23)	spectra
+Salix	Delphinium	0	Genus (23)	spectra
+Salix	Festuca	2	Genus (23)	spectra
+Salix	Frasera	0	Genus (23)	spectra
+Salix	Ligusticum	1	Genus (23)	spectra
+Salix	Lupinus	3	Genus (23)	spectra
+Salix	Meadow	8	Genus (23)	spectra
+Salix	Osmorhiza	0	Genus (23)	spectra
+Salix	Picea	2	Genus (23)	spectra
+Salix	Pinus	3	Genus (23)	spectra
+Salix	Populus	9	Genus (23)	spectra
+Salix	Potentilla	0	Genus (23)	spectra
+Salix	Ribes	1	Genus (23)	spectra
+Salix	Salix	58	Genus (23)	spectra
+Salix	Sambucus	0	Genus (23)	spectra
+Salix	Shrub	0	Genus (23)	spectra
+Salix	Symphoricarpos	0	Genus (23)	spectra
+Salix	Veratrum	2	Genus (23)	spectra
+Salix	Wyethia	0	Genus (23)	spectra
+Sambucus	Abies	0	Genus (23)	spectra
+Sambucus	Artemisia	0	Genus (23)	spectra
+Sambucus	Caltha	0	Genus (23)	spectra
+Sambucus	Corydalis	0	Genus (23)	spectra
+Sambucus	Dasiphora	0	Genus (23)	spectra
+Sambucus	Delphinium	0	Genus (23)	spectra
+Sambucus	Festuca	0	Genus (23)	spectra
+Sambucus	Frasera	0	Genus (23)	spectra
+Sambucus	Ligusticum	1	Genus (23)	spectra
+Sambucus	Lupinus	0	Genus (23)	spectra
+Sambucus	Meadow	1	Genus (23)	spectra
+Sambucus	Osmorhiza	2	Genus (23)	spectra
+Sambucus	Picea	0	Genus (23)	spectra
+Sambucus	Pinus	0	Genus (23)	spectra
+Sambucus	Populus	1	Genus (23)	spectra
+Sambucus	Potentilla	0	Genus (23)	spectra
+Sambucus	Ribes	0	Genus (23)	spectra
+Sambucus	Salix	0	Genus (23)	spectra
+Sambucus	Sambucus	1	Genus (23)	spectra
+Sambucus	Shrub	0	Genus (23)	spectra
+Sambucus	Symphoricarpos	0	Genus (23)	spectra
+Sambucus	Veratrum	0	Genus (23)	spectra
+Sambucus	Wyethia	1	Genus (23)	spectra
+Shrub	Abies	0	Genus (23)	spectra
+Shrub	Artemisia	1	Genus (23)	spectra
+Shrub	Caltha	0	Genus (23)	spectra
+Shrub	Corydalis	0	Genus (23)	spectra
+Shrub	Dasiphora	0	Genus (23)	spectra
+Shrub	Delphinium	0	Genus (23)	spectra
+Shrub	Festuca	0	Genus (23)	spectra
+Shrub	Frasera	0	Genus (23)	spectra
+Shrub	Ligusticum	0	Genus (23)	spectra
+Shrub	Lupinus	1	Genus (23)	spectra
+Shrub	Meadow	1	Genus (23)	spectra
+Shrub	Osmorhiza	0	Genus (23)	spectra
+Shrub	Picea	0	Genus (23)	spectra
+Shrub	Pinus	0	Genus (23)	spectra
+Shrub	Populus	1	Genus (23)	spectra
+Shrub	Potentilla	0	Genus (23)	spectra
+Shrub	Ribes	0	Genus (23)	spectra
+Shrub	Salix	4	Genus (23)	spectra
+Shrub	Sambucus	1	Genus (23)	spectra
+Shrub	Shrub	2	Genus (23)	spectra
+Shrub	Symphoricarpos	0	Genus (23)	spectra
+Shrub	Veratrum	0	Genus (23)	spectra
+Shrub	Wyethia	0	Genus (23)	spectra
+Symphoricarpos	Abies	0	Genus (23)	spectra
+Symphoricarpos	Artemisia	1	Genus (23)	spectra
+Symphoricarpos	Caltha	0	Genus (23)	spectra
+Symphoricarpos	Corydalis	0	Genus (23)	spectra
+Symphoricarpos	Dasiphora	2	Genus (23)	spectra
+Symphoricarpos	Delphinium	0	Genus (23)	spectra
+Symphoricarpos	Festuca	0	Genus (23)	spectra
+Symphoricarpos	Frasera	0	Genus (23)	spectra
+Symphoricarpos	Ligusticum	0	Genus (23)	spectra
+Symphoricarpos	Lupinus	0	Genus (23)	spectra
+Symphoricarpos	Meadow	2	Genus (23)	spectra
+Symphoricarpos	Osmorhiza	0	Genus (23)	spectra
+Symphoricarpos	Picea	0	Genus (23)	spectra
+Symphoricarpos	Pinus	0	Genus (23)	spectra
+Symphoricarpos	Populus	0	Genus (23)	spectra
+Symphoricarpos	Potentilla	0	Genus (23)	spectra
+Symphoricarpos	Ribes	0	Genus (23)	spectra
+Symphoricarpos	Salix	1	Genus (23)	spectra
+Symphoricarpos	Sambucus	0	Genus (23)	spectra
+Symphoricarpos	Shrub	0	Genus (23)	spectra
+Symphoricarpos	Symphoricarpos	0	Genus (23)	spectra
+Symphoricarpos	Veratrum	0	Genus (23)	spectra
+Symphoricarpos	Wyethia	1	Genus (23)	spectra
+Veratrum	Abies	0	Genus (23)	spectra
+Veratrum	Artemisia	0	Genus (23)	spectra
+Veratrum	Caltha	2	Genus (23)	spectra
+Veratrum	Corydalis	2	Genus (23)	spectra
+Veratrum	Dasiphora	0	Genus (23)	spectra
+Veratrum	Delphinium	0	Genus (23)	spectra
+Veratrum	Festuca	0	Genus (23)	spectra
+Veratrum	Frasera	1	Genus (23)	spectra
+Veratrum	Ligusticum	3	Genus (23)	spectra
+Veratrum	Lupinus	0	Genus (23)	spectra
+Veratrum	Meadow	0	Genus (23)	spectra
+Veratrum	Osmorhiza	0	Genus (23)	spectra
+Veratrum	Picea	0	Genus (23)	spectra
+Veratrum	Pinus	0	Genus (23)	spectra
+Veratrum	Populus	2	Genus (23)	spectra
+Veratrum	Potentilla	0	Genus (23)	spectra
+Veratrum	Ribes	0	Genus (23)	spectra
+Veratrum	Salix	1	Genus (23)	spectra
+Veratrum	Sambucus	0	Genus (23)	spectra
+Veratrum	Shrub	2	Genus (23)	spectra
+Veratrum	Symphoricarpos	0	Genus (23)	spectra
+Veratrum	Veratrum	10	Genus (23)	spectra
+Veratrum	Wyethia	0	Genus (23)	spectra
+Wyethia	Abies	0	Genus (23)	spectra
+Wyethia	Artemisia	1	Genus (23)	spectra
+Wyethia	Caltha	0	Genus (23)	spectra
+Wyethia	Corydalis	0	Genus (23)	spectra
+Wyethia	Dasiphora	0	Genus (23)	spectra
+Wyethia	Delphinium	0	Genus (23)	spectra
+Wyethia	Festuca	0	Genus (23)	spectra
+Wyethia	Frasera	1	Genus (23)	spectra
+Wyethia	Ligusticum	2	Genus (23)	spectra
+Wyethia	Lupinus	7	Genus (23)	spectra
+Wyethia	Meadow	0	Genus (23)	spectra
+Wyethia	Osmorhiza	0	Genus (23)	spectra
+Wyethia	Picea	0	Genus (23)	spectra
+Wyethia	Pinus	0	Genus (23)	spectra
+Wyethia	Populus	3	Genus (23)	spectra
+Wyethia	Potentilla	0	Genus (23)	spectra
+Wyethia	Ribes	0	Genus (23)	spectra
+Wyethia	Salix	2	Genus (23)	spectra
+Wyethia	Sambucus	0	Genus (23)	spectra
+Wyethia	Shrub	0	Genus (23)	spectra
+Wyethia	Symphoricarpos	2	Genus (23)	spectra
+Wyethia	Veratrum	0	Genus (23)	spectra
+Wyethia	Wyethia	12	Genus (23)	spectra
+Abies	Abies	9	Genus (23)	spectra + CHM
+Abies	Artemisia	0	Genus (23)	spectra + CHM
+Abies	Caltha	0	Genus (23)	spectra + CHM
+Abies	Corydalis	0	Genus (23)	spectra + CHM
+Abies	Dasiphora	0	Genus (23)	spectra + CHM
+Abies	Delphinium	0	Genus (23)	spectra + CHM
+Abies	Festuca	0	Genus (23)	spectra + CHM
+Abies	Frasera	0	Genus (23)	spectra + CHM
+Abies	Ligusticum	0	Genus (23)	spectra + CHM
+Abies	Lupinus	0	Genus (23)	spectra + CHM
+Abies	Meadow	0	Genus (23)	spectra + CHM
+Abies	Osmorhiza	0	Genus (23)	spectra + CHM
+Abies	Picea	6	Genus (23)	spectra + CHM
+Abies	Pinus	1	Genus (23)	spectra + CHM
+Abies	Populus	0	Genus (23)	spectra + CHM
+Abies	Potentilla	0	Genus (23)	spectra + CHM
+Abies	Ribes	0	Genus (23)	spectra + CHM
+Abies	Salix	0	Genus (23)	spectra + CHM
+Abies	Sambucus	0	Genus (23)	spectra + CHM
+Abies	Shrub	0	Genus (23)	spectra + CHM
+Abies	Symphoricarpos	0	Genus (23)	spectra + CHM
+Abies	Veratrum	0	Genus (23)	spectra + CHM
+Abies	Wyethia	0	Genus (23)	spectra + CHM
+Artemisia	Abies	0	Genus (23)	spectra + CHM
+Artemisia	Artemisia	69	Genus (23)	spectra + CHM
+Artemisia	Caltha	0	Genus (23)	spectra + CHM
+Artemisia	Corydalis	0	Genus (23)	spectra + CHM
+Artemisia	Dasiphora	2	Genus (23)	spectra + CHM
+Artemisia	Delphinium	0	Genus (23)	spectra + CHM
+Artemisia	Festuca	8	Genus (23)	spectra + CHM
+Artemisia	Frasera	0	Genus (23)	spectra + CHM
+Artemisia	Ligusticum	0	Genus (23)	spectra + CHM
+Artemisia	Lupinus	1	Genus (23)	spectra + CHM
+Artemisia	Meadow	0	Genus (23)	spectra + CHM
+Artemisia	Osmorhiza	0	Genus (23)	spectra + CHM
+Artemisia	Picea	0	Genus (23)	spectra + CHM
+Artemisia	Pinus	1	Genus (23)	spectra + CHM
+Artemisia	Populus	0	Genus (23)	spectra + CHM
+Artemisia	Potentilla	0	Genus (23)	spectra + CHM
+Artemisia	Ribes	0	Genus (23)	spectra + CHM
+Artemisia	Salix	0	Genus (23)	spectra + CHM
+Artemisia	Sambucus	0	Genus (23)	spectra + CHM
+Artemisia	Shrub	0	Genus (23)	spectra + CHM
+Artemisia	Symphoricarpos	1	Genus (23)	spectra + CHM
+Artemisia	Veratrum	0	Genus (23)	spectra + CHM
+Artemisia	Wyethia	0	Genus (23)	spectra + CHM
+Caltha	Abies	0	Genus (23)	spectra + CHM
+Caltha	Artemisia	0	Genus (23)	spectra + CHM
+Caltha	Caltha	1	Genus (23)	spectra + CHM
+Caltha	Corydalis	1	Genus (23)	spectra + CHM
+Caltha	Dasiphora	0	Genus (23)	spectra + CHM
+Caltha	Delphinium	0	Genus (23)	spectra + CHM
+Caltha	Festuca	0	Genus (23)	spectra + CHM
+Caltha	Frasera	0	Genus (23)	spectra + CHM
+Caltha	Ligusticum	2	Genus (23)	spectra + CHM
+Caltha	Lupinus	0	Genus (23)	spectra + CHM
+Caltha	Meadow	1	Genus (23)	spectra + CHM
+Caltha	Osmorhiza	0	Genus (23)	spectra + CHM
+Caltha	Picea	0	Genus (23)	spectra + CHM
+Caltha	Pinus	0	Genus (23)	spectra + CHM
+Caltha	Populus	0	Genus (23)	spectra + CHM
+Caltha	Potentilla	0	Genus (23)	spectra + CHM
+Caltha	Ribes	0	Genus (23)	spectra + CHM
+Caltha	Salix	2	Genus (23)	spectra + CHM
+Caltha	Sambucus	0	Genus (23)	spectra + CHM
+Caltha	Shrub	0	Genus (23)	spectra + CHM
+Caltha	Symphoricarpos	0	Genus (23)	spectra + CHM
+Caltha	Veratrum	2	Genus (23)	spectra + CHM
+Caltha	Wyethia	0	Genus (23)	spectra + CHM
+Corydalis	Abies	0	Genus (23)	spectra + CHM
+Corydalis	Artemisia	0	Genus (23)	spectra + CHM
+Corydalis	Caltha	1	Genus (23)	spectra + CHM
+Corydalis	Corydalis	0	Genus (23)	spectra + CHM
+Corydalis	Dasiphora	0	Genus (23)	spectra + CHM
+Corydalis	Delphinium	0	Genus (23)	spectra + CHM
+Corydalis	Festuca	0	Genus (23)	spectra + CHM
+Corydalis	Frasera	0	Genus (23)	spectra + CHM
+Corydalis	Ligusticum	2	Genus (23)	spectra + CHM
+Corydalis	Lupinus	0	Genus (23)	spectra + CHM
+Corydalis	Meadow	0	Genus (23)	spectra + CHM
+Corydalis	Osmorhiza	0	Genus (23)	spectra + CHM
+Corydalis	Picea	0	Genus (23)	spectra + CHM
+Corydalis	Pinus	0	Genus (23)	spectra + CHM
+Corydalis	Populus	0	Genus (23)	spectra + CHM
+Corydalis	Potentilla	0	Genus (23)	spectra + CHM
+Corydalis	Ribes	0	Genus (23)	spectra + CHM
+Corydalis	Salix	1	Genus (23)	spectra + CHM
+Corydalis	Sambucus	0	Genus (23)	spectra + CHM
+Corydalis	Shrub	0	Genus (23)	spectra + CHM
+Corydalis	Symphoricarpos	0	Genus (23)	spectra + CHM
+Corydalis	Veratrum	1	Genus (23)	spectra + CHM
+Corydalis	Wyethia	0	Genus (23)	spectra + CHM
+Dasiphora	Abies	0	Genus (23)	spectra + CHM
+Dasiphora	Artemisia	2	Genus (23)	spectra + CHM
+Dasiphora	Caltha	1	Genus (23)	spectra + CHM
+Dasiphora	Corydalis	0	Genus (23)	spectra + CHM
+Dasiphora	Dasiphora	2	Genus (23)	spectra + CHM
+Dasiphora	Delphinium	0	Genus (23)	spectra + CHM
+Dasiphora	Festuca	0	Genus (23)	spectra + CHM
+Dasiphora	Frasera	0	Genus (23)	spectra + CHM
+Dasiphora	Ligusticum	1	Genus (23)	spectra + CHM
+Dasiphora	Lupinus	0	Genus (23)	spectra + CHM
+Dasiphora	Meadow	3	Genus (23)	spectra + CHM
+Dasiphora	Osmorhiza	0	Genus (23)	spectra + CHM
+Dasiphora	Picea	0	Genus (23)	spectra + CHM
+Dasiphora	Pinus	0	Genus (23)	spectra + CHM
+Dasiphora	Populus	0	Genus (23)	spectra + CHM
+Dasiphora	Potentilla	0	Genus (23)	spectra + CHM
+Dasiphora	Ribes	0	Genus (23)	spectra + CHM
+Dasiphora	Salix	2	Genus (23)	spectra + CHM
+Dasiphora	Sambucus	0	Genus (23)	spectra + CHM
+Dasiphora	Shrub	0	Genus (23)	spectra + CHM
+Dasiphora	Symphoricarpos	3	Genus (23)	spectra + CHM
+Dasiphora	Veratrum	0	Genus (23)	spectra + CHM
+Dasiphora	Wyethia	0	Genus (23)	spectra + CHM
+Delphinium	Abies	0	Genus (23)	spectra + CHM
+Delphinium	Artemisia	0	Genus (23)	spectra + CHM
+Delphinium	Caltha	0	Genus (23)	spectra + CHM
+Delphinium	Corydalis	0	Genus (23)	spectra + CHM
+Delphinium	Dasiphora	0	Genus (23)	spectra + CHM
+Delphinium	Delphinium	0	Genus (23)	spectra + CHM
+Delphinium	Festuca	0	Genus (23)	spectra + CHM
+Delphinium	Frasera	0	Genus (23)	spectra + CHM
+Delphinium	Ligusticum	2	Genus (23)	spectra + CHM
+Delphinium	Lupinus	0	Genus (23)	spectra + CHM
+Delphinium	Meadow	3	Genus (23)	spectra + CHM
+Delphinium	Osmorhiza	0	Genus (23)	spectra + CHM
+Delphinium	Picea	0	Genus (23)	spectra + CHM
+Delphinium	Pinus	0	Genus (23)	spectra + CHM
+Delphinium	Populus	1	Genus (23)	spectra + CHM
+Delphinium	Potentilla	0	Genus (23)	spectra + CHM
+Delphinium	Ribes	0	Genus (23)	spectra + CHM
+Delphinium	Salix	1	Genus (23)	spectra + CHM
+Delphinium	Sambucus	0	Genus (23)	spectra + CHM
+Delphinium	Shrub	0	Genus (23)	spectra + CHM
+Delphinium	Symphoricarpos	0	Genus (23)	spectra + CHM
+Delphinium	Veratrum	1	Genus (23)	spectra + CHM
+Delphinium	Wyethia	0	Genus (23)	spectra + CHM
+Festuca	Abies	0	Genus (23)	spectra + CHM
+Festuca	Artemisia	11	Genus (23)	spectra + CHM
+Festuca	Caltha	0	Genus (23)	spectra + CHM
+Festuca	Corydalis	0	Genus (23)	spectra + CHM
+Festuca	Dasiphora	2	Genus (23)	spectra + CHM
+Festuca	Delphinium	0	Genus (23)	spectra + CHM
+Festuca	Festuca	53	Genus (23)	spectra + CHM
+Festuca	Frasera	0	Genus (23)	spectra + CHM
+Festuca	Ligusticum	0	Genus (23)	spectra + CHM
+Festuca	Lupinus	0	Genus (23)	spectra + CHM
+Festuca	Meadow	4	Genus (23)	spectra + CHM
+Festuca	Osmorhiza	2	Genus (23)	spectra + CHM
+Festuca	Picea	0	Genus (23)	spectra + CHM
+Festuca	Pinus	0	Genus (23)	spectra + CHM
+Festuca	Populus	0	Genus (23)	spectra + CHM
+Festuca	Potentilla	0	Genus (23)	spectra + CHM
+Festuca	Ribes	0	Genus (23)	spectra + CHM
+Festuca	Salix	0	Genus (23)	spectra + CHM
+Festuca	Sambucus	0	Genus (23)	spectra + CHM
+Festuca	Shrub	0	Genus (23)	spectra + CHM
+Festuca	Symphoricarpos	1	Genus (23)	spectra + CHM
+Festuca	Veratrum	0	Genus (23)	spectra + CHM
+Festuca	Wyethia	0	Genus (23)	spectra + CHM
+Frasera	Abies	0	Genus (23)	spectra + CHM
+Frasera	Artemisia	0	Genus (23)	spectra + CHM
+Frasera	Caltha	0	Genus (23)	spectra + CHM
+Frasera	Corydalis	0	Genus (23)	spectra + CHM
+Frasera	Dasiphora	0	Genus (23)	spectra + CHM
+Frasera	Delphinium	0	Genus (23)	spectra + CHM
+Frasera	Festuca	0	Genus (23)	spectra + CHM
+Frasera	Frasera	11	Genus (23)	spectra + CHM
+Frasera	Ligusticum	0	Genus (23)	spectra + CHM
+Frasera	Lupinus	5	Genus (23)	spectra + CHM
+Frasera	Meadow	4	Genus (23)	spectra + CHM
+Frasera	Osmorhiza	0	Genus (23)	spectra + CHM
+Frasera	Picea	0	Genus (23)	spectra + CHM
+Frasera	Pinus	0	Genus (23)	spectra + CHM
+Frasera	Populus	0	Genus (23)	spectra + CHM
+Frasera	Potentilla	0	Genus (23)	spectra + CHM
+Frasera	Ribes	0	Genus (23)	spectra + CHM
+Frasera	Salix	1	Genus (23)	spectra + CHM
+Frasera	Sambucus	0	Genus (23)	spectra + CHM
+Frasera	Shrub	1	Genus (23)	spectra + CHM
+Frasera	Symphoricarpos	0	Genus (23)	spectra + CHM
+Frasera	Veratrum	0	Genus (23)	spectra + CHM
+Frasera	Wyethia	0	Genus (23)	spectra + CHM
+Ligusticum	Abies	0	Genus (23)	spectra + CHM
+Ligusticum	Artemisia	0	Genus (23)	spectra + CHM
+Ligusticum	Caltha	1	Genus (23)	spectra + CHM
+Ligusticum	Corydalis	1	Genus (23)	spectra + CHM
+Ligusticum	Dasiphora	3	Genus (23)	spectra + CHM
+Ligusticum	Delphinium	2	Genus (23)	spectra + CHM
+Ligusticum	Festuca	1	Genus (23)	spectra + CHM
+Ligusticum	Frasera	0	Genus (23)	spectra + CHM
+Ligusticum	Ligusticum	6	Genus (23)	spectra + CHM
+Ligusticum	Lupinus	1	Genus (23)	spectra + CHM
+Ligusticum	Meadow	6	Genus (23)	spectra + CHM
+Ligusticum	Osmorhiza	0	Genus (23)	spectra + CHM
+Ligusticum	Picea	0	Genus (23)	spectra + CHM
+Ligusticum	Pinus	0	Genus (23)	spectra + CHM
+Ligusticum	Populus	1	Genus (23)	spectra + CHM
+Ligusticum	Potentilla	1	Genus (23)	spectra + CHM
+Ligusticum	Ribes	0	Genus (23)	spectra + CHM
+Ligusticum	Salix	2	Genus (23)	spectra + CHM
+Ligusticum	Sambucus	0	Genus (23)	spectra + CHM
+Ligusticum	Shrub	0	Genus (23)	spectra + CHM
+Ligusticum	Symphoricarpos	0	Genus (23)	spectra + CHM
+Ligusticum	Veratrum	1	Genus (23)	spectra + CHM
+Ligusticum	Wyethia	1	Genus (23)	spectra + CHM
+Lupinus	Abies	0	Genus (23)	spectra + CHM
+Lupinus	Artemisia	2	Genus (23)	spectra + CHM
+Lupinus	Caltha	0	Genus (23)	spectra + CHM
+Lupinus	Corydalis	0	Genus (23)	spectra + CHM
+Lupinus	Dasiphora	0	Genus (23)	spectra + CHM
+Lupinus	Delphinium	1	Genus (23)	spectra + CHM
+Lupinus	Festuca	0	Genus (23)	spectra + CHM
+Lupinus	Frasera	2	Genus (23)	spectra + CHM
+Lupinus	Ligusticum	3	Genus (23)	spectra + CHM
+Lupinus	Lupinus	35	Genus (23)	spectra + CHM
+Lupinus	Meadow	17	Genus (23)	spectra + CHM
+Lupinus	Osmorhiza	0	Genus (23)	spectra + CHM
+Lupinus	Picea	0	Genus (23)	spectra + CHM
+Lupinus	Pinus	0	Genus (23)	spectra + CHM
+Lupinus	Populus	0	Genus (23)	spectra + CHM
+Lupinus	Potentilla	0	Genus (23)	spectra + CHM
+Lupinus	Ribes	0	Genus (23)	spectra + CHM
+Lupinus	Salix	2	Genus (23)	spectra + CHM
+Lupinus	Sambucus	1	Genus (23)	spectra + CHM
+Lupinus	Shrub	0	Genus (23)	spectra + CHM
+Lupinus	Symphoricarpos	0	Genus (23)	spectra + CHM
+Lupinus	Veratrum	0	Genus (23)	spectra + CHM
+Lupinus	Wyethia	2	Genus (23)	spectra + CHM
+Meadow	Abies	0	Genus (23)	spectra + CHM
+Meadow	Artemisia	3	Genus (23)	spectra + CHM
+Meadow	Caltha	2	Genus (23)	spectra + CHM
+Meadow	Corydalis	1	Genus (23)	spectra + CHM
+Meadow	Dasiphora	5	Genus (23)	spectra + CHM
+Meadow	Delphinium	2	Genus (23)	spectra + CHM
+Meadow	Festuca	3	Genus (23)	spectra + CHM
+Meadow	Frasera	5	Genus (23)	spectra + CHM
+Meadow	Ligusticum	7	Genus (23)	spectra + CHM
+Meadow	Lupinus	12	Genus (23)	spectra + CHM
+Meadow	Meadow	35	Genus (23)	spectra + CHM
+Meadow	Osmorhiza	1	Genus (23)	spectra + CHM
+Meadow	Picea	1	Genus (23)	spectra + CHM
+Meadow	Pinus	1	Genus (23)	spectra + CHM
+Meadow	Populus	0	Genus (23)	spectra + CHM
+Meadow	Potentilla	1	Genus (23)	spectra + CHM
+Meadow	Ribes	0	Genus (23)	spectra + CHM
+Meadow	Salix	7	Genus (23)	spectra + CHM
+Meadow	Sambucus	2	Genus (23)	spectra + CHM
+Meadow	Shrub	1	Genus (23)	spectra + CHM
+Meadow	Symphoricarpos	3	Genus (23)	spectra + CHM
+Meadow	Veratrum	3	Genus (23)	spectra + CHM
+Meadow	Wyethia	1	Genus (23)	spectra + CHM
+Osmorhiza	Abies	0	Genus (23)	spectra + CHM
+Osmorhiza	Artemisia	0	Genus (23)	spectra + CHM
+Osmorhiza	Caltha	0	Genus (23)	spectra + CHM
+Osmorhiza	Corydalis	0	Genus (23)	spectra + CHM
+Osmorhiza	Dasiphora	0	Genus (23)	spectra + CHM
+Osmorhiza	Delphinium	0	Genus (23)	spectra + CHM
+Osmorhiza	Festuca	0	Genus (23)	spectra + CHM
+Osmorhiza	Frasera	0	Genus (23)	spectra + CHM
+Osmorhiza	Ligusticum	0	Genus (23)	spectra + CHM
+Osmorhiza	Lupinus	1	Genus (23)	spectra + CHM
+Osmorhiza	Meadow	3	Genus (23)	spectra + CHM
+Osmorhiza	Osmorhiza	0	Genus (23)	spectra + CHM
+Osmorhiza	Picea	0	Genus (23)	spectra + CHM
+Osmorhiza	Pinus	0	Genus (23)	spectra + CHM
+Osmorhiza	Populus	0	Genus (23)	spectra + CHM
+Osmorhiza	Potentilla	0	Genus (23)	spectra + CHM
+Osmorhiza	Ribes	1	Genus (23)	spectra + CHM
+Osmorhiza	Salix	1	Genus (23)	spectra + CHM
+Osmorhiza	Sambucus	0	Genus (23)	spectra + CHM
+Osmorhiza	Shrub	0	Genus (23)	spectra + CHM
+Osmorhiza	Symphoricarpos	1	Genus (23)	spectra + CHM
+Osmorhiza	Veratrum	0	Genus (23)	spectra + CHM
+Osmorhiza	Wyethia	0	Genus (23)	spectra + CHM
+Picea	Abies	7	Genus (23)	spectra + CHM
+Picea	Artemisia	0	Genus (23)	spectra + CHM
+Picea	Caltha	0	Genus (23)	spectra + CHM
+Picea	Corydalis	0	Genus (23)	spectra + CHM
+Picea	Dasiphora	0	Genus (23)	spectra + CHM
+Picea	Delphinium	0	Genus (23)	spectra + CHM
+Picea	Festuca	0	Genus (23)	spectra + CHM
+Picea	Frasera	0	Genus (23)	spectra + CHM
+Picea	Ligusticum	0	Genus (23)	spectra + CHM
+Picea	Lupinus	0	Genus (23)	spectra + CHM
+Picea	Meadow	0	Genus (23)	spectra + CHM
+Picea	Osmorhiza	0	Genus (23)	spectra + CHM
+Picea	Picea	54	Genus (23)	spectra + CHM
+Picea	Pinus	1	Genus (23)	spectra + CHM
+Picea	Populus	1	Genus (23)	spectra + CHM
+Picea	Potentilla	0	Genus (23)	spectra + CHM
+Picea	Ribes	0	Genus (23)	spectra + CHM
+Picea	Salix	0	Genus (23)	spectra + CHM
+Picea	Sambucus	0	Genus (23)	spectra + CHM
+Picea	Shrub	0	Genus (23)	spectra + CHM
+Picea	Symphoricarpos	0	Genus (23)	spectra + CHM
+Picea	Veratrum	0	Genus (23)	spectra + CHM
+Picea	Wyethia	0	Genus (23)	spectra + CHM
+Pinus	Abies	1	Genus (23)	spectra + CHM
+Pinus	Artemisia	0	Genus (23)	spectra + CHM
+Pinus	Caltha	0	Genus (23)	spectra + CHM
+Pinus	Corydalis	0	Genus (23)	spectra + CHM
+Pinus	Dasiphora	0	Genus (23)	spectra + CHM
+Pinus	Delphinium	0	Genus (23)	spectra + CHM
+Pinus	Festuca	0	Genus (23)	spectra + CHM
+Pinus	Frasera	0	Genus (23)	spectra + CHM
+Pinus	Ligusticum	0	Genus (23)	spectra + CHM
+Pinus	Lupinus	0	Genus (23)	spectra + CHM
+Pinus	Meadow	0	Genus (23)	spectra + CHM
+Pinus	Osmorhiza	0	Genus (23)	spectra + CHM
+Pinus	Picea	3	Genus (23)	spectra + CHM
+Pinus	Pinus	11	Genus (23)	spectra + CHM
+Pinus	Populus	0	Genus (23)	spectra + CHM
+Pinus	Potentilla	0	Genus (23)	spectra + CHM
+Pinus	Ribes	0	Genus (23)	spectra + CHM
+Pinus	Salix	0	Genus (23)	spectra + CHM
+Pinus	Sambucus	0	Genus (23)	spectra + CHM
+Pinus	Shrub	0	Genus (23)	spectra + CHM
+Pinus	Symphoricarpos	0	Genus (23)	spectra + CHM
+Pinus	Veratrum	0	Genus (23)	spectra + CHM
+Pinus	Wyethia	0	Genus (23)	spectra + CHM
+Populus	Abies	1	Genus (23)	spectra + CHM
+Populus	Artemisia	0	Genus (23)	spectra + CHM
+Populus	Caltha	0	Genus (23)	spectra + CHM
+Populus	Corydalis	0	Genus (23)	spectra + CHM
+Populus	Dasiphora	0	Genus (23)	spectra + CHM
+Populus	Delphinium	0	Genus (23)	spectra + CHM
+Populus	Festuca	0	Genus (23)	spectra + CHM
+Populus	Frasera	0	Genus (23)	spectra + CHM
+Populus	Ligusticum	0	Genus (23)	spectra + CHM
+Populus	Lupinus	0	Genus (23)	spectra + CHM
+Populus	Meadow	0	Genus (23)	spectra + CHM
+Populus	Osmorhiza	0	Genus (23)	spectra + CHM
+Populus	Picea	0	Genus (23)	spectra + CHM
+Populus	Pinus	1	Genus (23)	spectra + CHM
+Populus	Populus	25	Genus (23)	spectra + CHM
+Populus	Potentilla	0	Genus (23)	spectra + CHM
+Populus	Ribes	0	Genus (23)	spectra + CHM
+Populus	Salix	2	Genus (23)	spectra + CHM
+Populus	Sambucus	0	Genus (23)	spectra + CHM
+Populus	Shrub	0	Genus (23)	spectra + CHM
+Populus	Symphoricarpos	0	Genus (23)	spectra + CHM
+Populus	Veratrum	0	Genus (23)	spectra + CHM
+Populus	Wyethia	0	Genus (23)	spectra + CHM
+Potentilla	Abies	0	Genus (23)	spectra + CHM
+Potentilla	Artemisia	0	Genus (23)	spectra + CHM
+Potentilla	Caltha	0	Genus (23)	spectra + CHM
+Potentilla	Corydalis	0	Genus (23)	spectra + CHM
+Potentilla	Dasiphora	0	Genus (23)	spectra + CHM
+Potentilla	Delphinium	0	Genus (23)	spectra + CHM
+Potentilla	Festuca	0	Genus (23)	spectra + CHM
+Potentilla	Frasera	0	Genus (23)	spectra + CHM
+Potentilla	Ligusticum	0	Genus (23)	spectra + CHM
+Potentilla	Lupinus	0	Genus (23)	spectra + CHM
+Potentilla	Meadow	2	Genus (23)	spectra + CHM
+Potentilla	Osmorhiza	0	Genus (23)	spectra + CHM
+Potentilla	Picea	0	Genus (23)	spectra + CHM
+Potentilla	Pinus	0	Genus (23)	spectra + CHM
+Potentilla	Populus	0	Genus (23)	spectra + CHM
+Potentilla	Potentilla	0	Genus (23)	spectra + CHM
+Potentilla	Ribes	0	Genus (23)	spectra + CHM
+Potentilla	Salix	2	Genus (23)	spectra + CHM
+Potentilla	Sambucus	0	Genus (23)	spectra + CHM
+Potentilla	Shrub	1	Genus (23)	spectra + CHM
+Potentilla	Symphoricarpos	1	Genus (23)	spectra + CHM
+Potentilla	Veratrum	0	Genus (23)	spectra + CHM
+Potentilla	Wyethia	0	Genus (23)	spectra + CHM
+Ribes	Abies	0	Genus (23)	spectra + CHM
+Ribes	Artemisia	0	Genus (23)	spectra + CHM
+Ribes	Caltha	0	Genus (23)	spectra + CHM
+Ribes	Corydalis	0	Genus (23)	spectra + CHM
+Ribes	Dasiphora	1	Genus (23)	spectra + CHM
+Ribes	Delphinium	0	Genus (23)	spectra + CHM
+Ribes	Festuca	0	Genus (23)	spectra + CHM
+Ribes	Frasera	0	Genus (23)	spectra + CHM
+Ribes	Ligusticum	1	Genus (23)	spectra + CHM
+Ribes	Lupinus	0	Genus (23)	spectra + CHM
+Ribes	Meadow	0	Genus (23)	spectra + CHM
+Ribes	Osmorhiza	0	Genus (23)	spectra + CHM
+Ribes	Picea	0	Genus (23)	spectra + CHM
+Ribes	Pinus	0	Genus (23)	spectra + CHM
+Ribes	Populus	0	Genus (23)	spectra + CHM
+Ribes	Potentilla	0	Genus (23)	spectra + CHM
+Ribes	Ribes	2	Genus (23)	spectra + CHM
+Ribes	Salix	1	Genus (23)	spectra + CHM
+Ribes	Sambucus	0	Genus (23)	spectra + CHM
+Ribes	Shrub	0	Genus (23)	spectra + CHM
+Ribes	Symphoricarpos	0	Genus (23)	spectra + CHM
+Ribes	Veratrum	0	Genus (23)	spectra + CHM
+Ribes	Wyethia	0	Genus (23)	spectra + CHM
+Salix	Abies	0	Genus (23)	spectra + CHM
+Salix	Artemisia	1	Genus (23)	spectra + CHM
+Salix	Caltha	3	Genus (23)	spectra + CHM
+Salix	Corydalis	0	Genus (23)	spectra + CHM
+Salix	Dasiphora	0	Genus (23)	spectra + CHM
+Salix	Delphinium	1	Genus (23)	spectra + CHM
+Salix	Festuca	1	Genus (23)	spectra + CHM
+Salix	Frasera	0	Genus (23)	spectra + CHM
+Salix	Ligusticum	1	Genus (23)	spectra + CHM
+Salix	Lupinus	3	Genus (23)	spectra + CHM
+Salix	Meadow	6	Genus (23)	spectra + CHM
+Salix	Osmorhiza	0	Genus (23)	spectra + CHM
+Salix	Picea	2	Genus (23)	spectra + CHM
+Salix	Pinus	2	Genus (23)	spectra + CHM
+Salix	Populus	8	Genus (23)	spectra + CHM
+Salix	Potentilla	0	Genus (23)	spectra + CHM
+Salix	Ribes	2	Genus (23)	spectra + CHM
+Salix	Salix	60	Genus (23)	spectra + CHM
+Salix	Sambucus	0	Genus (23)	spectra + CHM
+Salix	Shrub	0	Genus (23)	spectra + CHM
+Salix	Symphoricarpos	0	Genus (23)	spectra + CHM
+Salix	Veratrum	1	Genus (23)	spectra + CHM
+Salix	Wyethia	0	Genus (23)	spectra + CHM
+Sambucus	Abies	0	Genus (23)	spectra + CHM
+Sambucus	Artemisia	0	Genus (23)	spectra + CHM
+Sambucus	Caltha	0	Genus (23)	spectra + CHM
+Sambucus	Corydalis	0	Genus (23)	spectra + CHM
+Sambucus	Dasiphora	0	Genus (23)	spectra + CHM
+Sambucus	Delphinium	0	Genus (23)	spectra + CHM
+Sambucus	Festuca	0	Genus (23)	spectra + CHM
+Sambucus	Frasera	0	Genus (23)	spectra + CHM
+Sambucus	Ligusticum	1	Genus (23)	spectra + CHM
+Sambucus	Lupinus	0	Genus (23)	spectra + CHM
+Sambucus	Meadow	1	Genus (23)	spectra + CHM
+Sambucus	Osmorhiza	2	Genus (23)	spectra + CHM
+Sambucus	Picea	0	Genus (23)	spectra + CHM
+Sambucus	Pinus	0	Genus (23)	spectra + CHM
+Sambucus	Populus	1	Genus (23)	spectra + CHM
+Sambucus	Potentilla	0	Genus (23)	spectra + CHM
+Sambucus	Ribes	0	Genus (23)	spectra + CHM
+Sambucus	Salix	0	Genus (23)	spectra + CHM
+Sambucus	Sambucus	1	Genus (23)	spectra + CHM
+Sambucus	Shrub	0	Genus (23)	spectra + CHM
+Sambucus	Symphoricarpos	0	Genus (23)	spectra + CHM
+Sambucus	Veratrum	0	Genus (23)	spectra + CHM
+Sambucus	Wyethia	1	Genus (23)	spectra + CHM
+Shrub	Abies	0	Genus (23)	spectra + CHM
+Shrub	Artemisia	1	Genus (23)	spectra + CHM
+Shrub	Caltha	0	Genus (23)	spectra + CHM
+Shrub	Corydalis	0	Genus (23)	spectra + CHM
+Shrub	Dasiphora	0	Genus (23)	spectra + CHM
+Shrub	Delphinium	0	Genus (23)	spectra + CHM
+Shrub	Festuca	0	Genus (23)	spectra + CHM
+Shrub	Frasera	0	Genus (23)	spectra + CHM
+Shrub	Ligusticum	0	Genus (23)	spectra + CHM
+Shrub	Lupinus	1	Genus (23)	spectra + CHM
+Shrub	Meadow	1	Genus (23)	spectra + CHM
+Shrub	Osmorhiza	0	Genus (23)	spectra + CHM
+Shrub	Picea	0	Genus (23)	spectra + CHM
+Shrub	Pinus	0	Genus (23)	spectra + CHM
+Shrub	Populus	0	Genus (23)	spectra + CHM
+Shrub	Potentilla	0	Genus (23)	spectra + CHM
+Shrub	Ribes	0	Genus (23)	spectra + CHM
+Shrub	Salix	4	Genus (23)	spectra + CHM
+Shrub	Sambucus	1	Genus (23)	spectra + CHM
+Shrub	Shrub	2	Genus (23)	spectra + CHM
+Shrub	Symphoricarpos	0	Genus (23)	spectra + CHM
+Shrub	Veratrum	1	Genus (23)	spectra + CHM
+Shrub	Wyethia	0	Genus (23)	spectra + CHM
+Symphoricarpos	Abies	0	Genus (23)	spectra + CHM
+Symphoricarpos	Artemisia	1	Genus (23)	spectra + CHM
+Symphoricarpos	Caltha	0	Genus (23)	spectra + CHM
+Symphoricarpos	Corydalis	0	Genus (23)	spectra + CHM
+Symphoricarpos	Dasiphora	2	Genus (23)	spectra + CHM
+Symphoricarpos	Delphinium	0	Genus (23)	spectra + CHM
+Symphoricarpos	Festuca	0	Genus (23)	spectra + CHM
+Symphoricarpos	Frasera	0	Genus (23)	spectra + CHM
+Symphoricarpos	Ligusticum	1	Genus (23)	spectra + CHM
+Symphoricarpos	Lupinus	0	Genus (23)	spectra + CHM
+Symphoricarpos	Meadow	2	Genus (23)	spectra + CHM
+Symphoricarpos	Osmorhiza	0	Genus (23)	spectra + CHM
+Symphoricarpos	Picea	0	Genus (23)	spectra + CHM
+Symphoricarpos	Pinus	0	Genus (23)	spectra + CHM
+Symphoricarpos	Populus	0	Genus (23)	spectra + CHM
+Symphoricarpos	Potentilla	0	Genus (23)	spectra + CHM
+Symphoricarpos	Ribes	0	Genus (23)	spectra + CHM
+Symphoricarpos	Salix	0	Genus (23)	spectra + CHM
+Symphoricarpos	Sambucus	0	Genus (23)	spectra + CHM
+Symphoricarpos	Shrub	0	Genus (23)	spectra + CHM
+Symphoricarpos	Symphoricarpos	0	Genus (23)	spectra + CHM
+Symphoricarpos	Veratrum	0	Genus (23)	spectra + CHM
+Symphoricarpos	Wyethia	1	Genus (23)	spectra + CHM
+Veratrum	Abies	0	Genus (23)	spectra + CHM
+Veratrum	Artemisia	0	Genus (23)	spectra + CHM
+Veratrum	Caltha	2	Genus (23)	spectra + CHM
+Veratrum	Corydalis	1	Genus (23)	spectra + CHM
+Veratrum	Dasiphora	0	Genus (23)	spectra + CHM
+Veratrum	Delphinium	0	Genus (23)	spectra + CHM
+Veratrum	Festuca	0	Genus (23)	spectra + CHM
+Veratrum	Frasera	1	Genus (23)	spectra + CHM
+Veratrum	Ligusticum	4	Genus (23)	spectra + CHM
+Veratrum	Lupinus	0	Genus (23)	spectra + CHM
+Veratrum	Meadow	0	Genus (23)	spectra + CHM
+Veratrum	Osmorhiza	0	Genus (23)	spectra + CHM
+Veratrum	Picea	0	Genus (23)	spectra + CHM
+Veratrum	Pinus	0	Genus (23)	spectra + CHM
+Veratrum	Populus	2	Genus (23)	spectra + CHM
+Veratrum	Potentilla	0	Genus (23)	spectra + CHM
+Veratrum	Ribes	0	Genus (23)	spectra + CHM
+Veratrum	Salix	1	Genus (23)	spectra + CHM
+Veratrum	Sambucus	0	Genus (23)	spectra + CHM
+Veratrum	Shrub	2	Genus (23)	spectra + CHM
+Veratrum	Symphoricarpos	0	Genus (23)	spectra + CHM
+Veratrum	Veratrum	10	Genus (23)	spectra + CHM
+Veratrum	Wyethia	0	Genus (23)	spectra + CHM
+Wyethia	Abies	0	Genus (23)	spectra + CHM
+Wyethia	Artemisia	1	Genus (23)	spectra + CHM
+Wyethia	Caltha	0	Genus (23)	spectra + CHM
+Wyethia	Corydalis	0	Genus (23)	spectra + CHM
+Wyethia	Dasiphora	0	Genus (23)	spectra + CHM
+Wyethia	Delphinium	0	Genus (23)	spectra + CHM
+Wyethia	Festuca	0	Genus (23)	spectra + CHM
+Wyethia	Frasera	1	Genus (23)	spectra + CHM
+Wyethia	Ligusticum	2	Genus (23)	spectra + CHM
+Wyethia	Lupinus	7	Genus (23)	spectra + CHM
+Wyethia	Meadow	0	Genus (23)	spectra + CHM
+Wyethia	Osmorhiza	0	Genus (23)	spectra + CHM
+Wyethia	Picea	0	Genus (23)	spectra + CHM
+Wyethia	Pinus	0	Genus (23)	spectra + CHM
+Wyethia	Populus	3	Genus (23)	spectra + CHM
+Wyethia	Potentilla	0	Genus (23)	spectra + CHM
+Wyethia	Ribes	0	Genus (23)	spectra + CHM
+Wyethia	Salix	2	Genus (23)	spectra + CHM
+Wyethia	Sambucus	0	Genus (23)	spectra + CHM
+Wyethia	Shrub	0	Genus (23)	spectra + CHM
+Wyethia	Symphoricarpos	2	Genus (23)	spectra + CHM
+Wyethia	Veratrum	0	Genus (23)	spectra + CHM
+Wyethia	Wyethia	12	Genus (23)	spectra + CHM
+Abies	Abies	5	Tree species (4)	spectra
+Abies	Picea	9	Tree species (4)	spectra
+Abies	Pinus	2	Tree species (4)	spectra
+Abies	Populus	0	Tree species (4)	spectra
+Picea	Abies	0	Tree species (4)	spectra
+Picea	Picea	62	Tree species (4)	spectra
+Picea	Pinus	0	Tree species (4)	spectra
+Picea	Populus	1	Tree species (4)	spectra
+Pinus	Abies	0	Tree species (4)	spectra
+Pinus	Picea	5	Tree species (4)	spectra
+Pinus	Pinus	10	Tree species (4)	spectra
+Pinus	Populus	0	Tree species (4)	spectra
+Populus	Abies	0	Tree species (4)	spectra
+Populus	Picea	0	Tree species (4)	spectra
+Populus	Pinus	0	Tree species (4)	spectra
+Populus	Populus	29	Tree species (4)	spectra
+Abies	Abies	4	Tree species (4)	spectra + CHM
+Abies	Picea	11	Tree species (4)	spectra + CHM
+Abies	Pinus	1	Tree species (4)	spectra + CHM
+Abies	Populus	0	Tree species (4)	spectra + CHM
+Picea	Abies	0	Tree species (4)	spectra + CHM
+Picea	Picea	60	Tree species (4)	spectra + CHM
+Picea	Pinus	2	Tree species (4)	spectra + CHM
+Picea	Populus	1	Tree species (4)	spectra + CHM
+Pinus	Abies	0	Tree species (4)	spectra + CHM
+Pinus	Picea	5	Tree species (4)	spectra + CHM
+Pinus	Pinus	10	Tree species (4)	spectra + CHM
+Pinus	Populus	0	Tree species (4)	spectra + CHM
+Populus	Abies	0	Tree species (4)	spectra + CHM
+Populus	Picea	0	Tree species (4)	spectra + CHM
+Populus	Pinus	0	Tree species (4)	spectra + CHM
+Populus	Populus	29	Tree species (4)	spectra + CHM

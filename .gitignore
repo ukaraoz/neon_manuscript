@@ -5,3 +5,22 @@ results/er_genome_traits/gtdbtk/
 results/er_genome_traits/*_tree/
 results/er_genome_traits/coxl_forms/
 results/er_genome_traits/variance_curve/*.rds
+# AlphaEarth embeddings: source repo is private and unlicensed; not published here until cleared
+data/alphaearth/*.csv
+
+# ESS-DIVE 1602034 classified vegetation map (130 MB zip + extracted GeoTIFF; over GitHub's file limit)
+data/ER18/raw/essdive/1602034_veg_classification/Classification_map*
+
+# 13-group scheme visual: local only, not for GitHub
+results/plant_grouping/13_groups_scheme.pdf
+results/plant_grouping/13_groups_scheme.png
+results/plant_grouping/13_groups_explainer.html
+results/plant_grouping/13_groups_matrix.html
+results/plant_grouping/13_groups_matrix.png
+
+# Literature PDFs (publisher copyright; local only)
+references/*.pdf
+
+# genome trait matrices over GitHub's 100 MB limit (sizes and md5 in results/er_genome_traits/README.md)
+results/er_genome_traits/genome_traits_full.tsv
+results/er_genome_traits/genome_traits_final_wabundance.tsv

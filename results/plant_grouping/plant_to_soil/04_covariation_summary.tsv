@@ -1,0 +1,29 @@
+leaf_set	n	analysis	statistic	value	p
+"Leaf traits (6), all sites"	383	"Mantel"	"Pearson r of distances"	0.2078	0.001
+"Leaf traits (6), all sites"	383	"Mantel"	"Spearman r of distances"	0.1971	0.001
+"Leaf traits (6), all sites"	383	"Co-inertia"	"RV"	0.1165	0.001
+"Leaf traits (6), all sites"	383	"Co-inertia"	"Standardized RV"	29.0025	NA
+"Leaf traits (6), all sites"	383	"Co-inertia"	"Share of co-inertia, axis 1"	0.9294	NA
+"Leaf traits (6), all sites"	383	"Co-inertia"	"Share of co-inertia, axis 2"	0.0445	NA
+"Leaf traits (6), all sites"	383	"Co-inertia"	"Correlation of paired axis-1 scores"	0.5338	NA
+"Leaf traits (6), all sites"	383	"Regularized CCA"	"First canonical r, in-sample"	0.6417	NA
+"Leaf traits (6), all sites"	383	"Regularized CCA"	"First canonical r, cross-validated"	0.5878	0.001
+"Leaf traits (6), all sites"	383	"Regularized CCA"	"Shrinkage leaf"	0	NA
+"Leaf traits (6), all sites"	383	"Regularized CCA"	"Shrinkage soil"	0	NA
+"Leaf traits (6), all sites"	383	"Sparse CCA"	"First canonical r"	0.5185	NA
+"Leaf traits (6), all sites"	383	"Sparse CCA"	"Leaf traits kept"	4	NA
+"Leaf traits (6), all sites"	383	"Sparse CCA"	"Soil variables kept"	11	NA
+"Leaf traits (7), d15N sites"	301	"Mantel"	"Pearson r of distances"	0.1513	0.002
+"Leaf traits (7), d15N sites"	301	"Mantel"	"Spearman r of distances"	0.0954	0.007
+"Leaf traits (7), d15N sites"	301	"Co-inertia"	"RV"	0.0881	0.001
+"Leaf traits (7), d15N sites"	301	"Co-inertia"	"Standardized RV"	14.9306	NA
+"Leaf traits (7), d15N sites"	301	"Co-inertia"	"Share of co-inertia, axis 1"	0.665	NA
+"Leaf traits (7), d15N sites"	301	"Co-inertia"	"Share of co-inertia, axis 2"	0.2425	NA
+"Leaf traits (7), d15N sites"	301	"Co-inertia"	"Correlation of paired axis-1 scores"	0.4818	NA
+"Leaf traits (7), d15N sites"	301	"Regularized CCA"	"First canonical r, in-sample"	0.651	NA
+"Leaf traits (7), d15N sites"	301	"Regularized CCA"	"First canonical r, cross-validated"	0.5715	0.001
+"Leaf traits (7), d15N sites"	301	"Regularized CCA"	"Shrinkage leaf"	0.2	NA
+"Leaf traits (7), d15N sites"	301	"Regularized CCA"	"Shrinkage soil"	0	NA
+"Leaf traits (7), d15N sites"	301	"Sparse CCA"	"First canonical r"	0.5502	NA
+"Leaf traits (7), d15N sites"	301	"Sparse CCA"	"Leaf traits kept"	6	NA
+"Leaf traits (7), d15N sites"	301	"Sparse CCA"	"Soil variables kept"	8	NA

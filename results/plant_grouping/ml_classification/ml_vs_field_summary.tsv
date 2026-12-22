@@ -1,0 +1,13 @@
+quantity	value
+"sites with coordinates"	427
+"sites on the map"	427
+"sites that are classifier reference points"	427
+"sites with a field vegetation type"	427
+"type agrees with field (pixel)"	0.909
+"type agrees with field (3 x 3 majority)"	0.951
+"type agrees with field, reference points only (pixel)"	0.909
+"sites whose field genus is a map genus class"	334
+"genus agrees (pixel), of those"	0.79
+"map pixel is non vegetation"	4
+"map pixel is unclassified (code 0)"	10
+"map pixel unclassified, 3 x 3 window classified"	8

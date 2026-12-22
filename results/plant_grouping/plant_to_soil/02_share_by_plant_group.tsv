@@ -1,0 +1,79 @@
+variable	label	group	n	group_mean	overall_mean	share	direction	r2
+"bd"	"Bulk density"	"AM forb"	142	1.115	0.9958	0.07	"above"	0.2536
+"bd"	"Bulk density"	"AM graminoid"	12	0.9525	0.9958	8e-04	"below"	0.2536
+"bd"	"Bulk density"	"Aspen"	28	1.058	0.9958	0.0037	"above"	0.2536
+"bd"	"Bulk density"	"Deciduous AM shrub"	36	1.06	0.9958	0.0051	"above"	0.2536
+"bd"	"Bulk density"	"EcM shrub"	70	0.8364	0.9958	0.0616	"below"	0.2536
+"bd"	"Bulk density"	"ErM shrub"	7	1.14	0.9958	0.005	"above"	0.2536
+"bd"	"Bulk density"	"Evergreen AM shrub"	9	0.9078	0.9958	0.0024	"below"	0.2536
+"bd"	"Bulk density"	"Fir"	13	0.9354	0.9958	0.0016	"below"	0.2536
+"bd"	"Bulk density"	"N-fixing forb"	17	1.166	0.9958	0.0171	"above"	0.2536
+"bd"	"Bulk density"	"NM graminoid"	5	0.716	0.9958	0.0136	"below"	0.2536
+"bd"	"Bulk density"	"Non-/facultatively mycorrhizal forb"	12	1.038	0.9958	8e-04	"above"	0.2536
+"bd"	"Bulk density"	"Pine"	9	0.9622	0.9958	4e-04	"below"	0.2536
+"bd"	"Bulk density"	"Spruce"	53	0.7985	0.9958	0.0715	"below"	0.2536
+"vwc"	"Water content"	"AM forb"	140	-0.7247	-0.7118	0.0013	"below"	0.2456
+"vwc"	"Water content"	"AM graminoid"	12	-0.735	-0.7118	4e-04	"below"	0.2456
+"vwc"	"Water content"	"Aspen"	28	-0.8257	-0.7118	0.0208	"below"	0.2456
+"vwc"	"Water content"	"Deciduous AM shrub"	36	-0.7615	-0.7118	0.0051	"below"	0.2456
+"vwc"	"Water content"	"EcM shrub"	70	-0.5202	-0.7118	0.1472	"above"	0.2456
+"vwc"	"Water content"	"ErM shrub"	7	-0.7258	-0.7118	1e-04	"below"	0.2456
+"vwc"	"Water content"	"Evergreen AM shrub"	9	-0.8357	-0.7118	0.0079	"below"	0.2456
+"vwc"	"Water content"	"Fir"	13	-0.7392	-0.7118	6e-04	"below"	0.2456
+"vwc"	"Water content"	"N-fixing forb"	16	-0.8405	-0.7118	0.0152	"below"	0.2456
+"vwc"	"Water content"	"NM graminoid"	5	-0.4937	-0.7118	0.0136	"above"	0.2456
+"vwc"	"Water content"	"Non-/facultatively mycorrhizal forb"	11	-0.6609	-0.7118	0.0016	"above"	0.2456
+"vwc"	"Water content"	"Pine"	9	-0.9357	-0.7118	0.0259	"below"	0.2456
+"vwc"	"Water content"	"Spruce"	54	-0.7554	-0.7118	0.0059	"below"	0.2456
+"doc"	"Extractable org. C"	"AM forb"	144	1.737	1.805	0.0191	"below"	0.147
+"doc"	"Extractable org. C"	"AM graminoid"	11	1.847	1.805	6e-04	"above"	0.147
+"doc"	"Extractable org. C"	"Aspen"	29	1.839	1.805	0.001	"above"	0.147
+"doc"	"Extractable org. C"	"Deciduous AM shrub"	37	1.674	1.805	0.0185	"below"	0.147
+"doc"	"Extractable org. C"	"EcM shrub"	70	1.766	1.805	0.0031	"below"	0.147
+"doc"	"Extractable org. C"	"ErM shrub"	7	1.731	1.805	0.0011	"below"	0.147
+"doc"	"Extractable org. C"	"Evergreen AM shrub"	9	1.904	1.805	0.0026	"above"	0.147
+"doc"	"Extractable org. C"	"Fir"	14	1.994	1.805	0.0147	"above"	0.147
+"doc"	"Extractable org. C"	"N-fixing forb"	17	1.773	1.805	5e-04	"below"	0.147
+"doc"	"Extractable org. C"	"NM graminoid"	5	1.915	1.805	0.0018	"above"	0.147
+"doc"	"Extractable org. C"	"Non-/facultatively mycorrhizal forb"	12	1.762	1.805	6e-04	"below"	0.147
+"doc"	"Extractable org. C"	"Pine"	9	2.092	1.805	0.0218	"above"	0.147
+"doc"	"Extractable org. C"	"Spruce"	54	2.002	1.805	0.0617	"above"	0.147
+"no3"	"Nitrate"	"AM forb"	144	0.1357	-0.1391	0.0629	"above"	0.2479
+"no3"	"Nitrate"	"AM graminoid"	11	0.1422	-0.1391	0.005	"above"	0.2479
+"no3"	"Nitrate"	"Aspen"	29	-0.3527	-0.1391	0.0077	"below"	0.2479
+"no3"	"Nitrate"	"Deciduous AM shrub"	37	0.1627	-0.1391	0.0195	"above"	0.2479
+"no3"	"Nitrate"	"EcM shrub"	70	-0.3911	-0.1391	0.0257	"below"	0.2479
+"no3"	"Nitrate"	"ErM shrub"	7	-0.5734	-0.1391	0.0076	"below"	0.2479
+"no3"	"Nitrate"	"Evergreen AM shrub"	9	-0.1129	-0.1391	0	"above"	0.2479
+"no3"	"Nitrate"	"Fir"	14	-0.7623	-0.1391	0.0315	"below"	0.2479
+"no3"	"Nitrate"	"N-fixing forb"	17	0.1698	-0.1391	0.0094	"above"	0.2479
+"no3"	"Nitrate"	"NM graminoid"	5	-0.6873	-0.1391	0.0087	"below"	0.2479
+"no3"	"Nitrate"	"Non-/facultatively mycorrhizal forb"	12	0.2395	-0.1391	0.01	"above"	0.2479
+"no3"	"Nitrate"	"Pine"	9	-0.5594	-0.1391	0.0092	"below"	0.2479
+"no3"	"Nitrate"	"Spruce"	54	-0.5412	-0.1391	0.0506	"below"	0.2479
+"ph"	"pH"	"AM forb"	142	5.944	5.864	0.0068	"above"	0.0861
+"ph"	"pH"	"AM graminoid"	9	5.746	5.864	9e-04	"below"	0.0861
+"ph"	"pH"	"Aspen"	29	6.16	5.864	0.0189	"above"	0.0861
+"ph"	"pH"	"Deciduous AM shrub"	36	5.8	5.864	0.0011	"below"	0.0861
+"ph"	"pH"	"EcM shrub"	68	5.93	5.864	0.0022	"above"	0.0861
+"ph"	"pH"	"ErM shrub"	6	5.239	5.864	0.0173	"below"	0.0861
+"ph"	"pH"	"Evergreen AM shrub"	9	5.755	5.864	8e-04	"below"	0.0861
+"ph"	"pH"	"Fir"	13	5.678	5.864	0.0033	"below"	0.0861
+"ph"	"pH"	"N-fixing forb"	16	5.769	5.864	0.0011	"below"	0.0861
+"ph"	"pH"	"NM graminoid"	4	5.352	5.864	0.0077	"below"	0.0861
+"ph"	"pH"	"Non-/facultatively mycorrhizal forb"	11	5.552	5.864	0.0079	"below"	0.0861
+"ph"	"pH"	"Pine"	9	5.354	5.864	0.0173	"below"	0.0861
+"ph"	"pH"	"Spruce"	55	5.82	5.864	8e-04	"below"	0.0861
+"toc"	"TOC"	"AM forb"	140	0.6129	0.7088	0.0479	"below"	0.1743
+"toc"	"TOC"	"AM graminoid"	12	0.7117	0.7088	0	"above"	0.1743
+"toc"	"TOC"	"Aspen"	29	0.6866	0.7088	5e-04	"below"	0.1743
+"toc"	"TOC"	"Deciduous AM shrub"	37	0.6471	0.7088	0.0052	"below"	0.1743
+"toc"	"TOC"	"EcM shrub"	69	0.7645	0.7088	0.008	"above"	0.1743
+"toc"	"TOC"	"ErM shrub"	7	0.6817	0.7088	2e-04	"below"	0.1743
+"toc"	"TOC"	"Evergreen AM shrub"	9	0.7781	0.7088	0.0016	"above"	0.1743
+"toc"	"TOC"	"Fir"	14	0.7442	0.7088	7e-04	"above"	0.1743
+"toc"	"TOC"	"N-fixing forb"	17	0.635	0.7088	0.0035	"below"	0.1743
+"toc"	"TOC"	"NM graminoid"	5	0.901	0.7088	0.0069	"above"	0.1743
+"toc"	"TOC"	"Non-/facultatively mycorrhizal forb"	12	0.6204	0.7088	0.0035	"below"	0.1743
+"toc"	"TOC"	"Pine"	9	0.8245	0.7088	0.0045	"above"	0.1743
+"toc"	"TOC"	"Spruce"	57	0.9167	0.7088	0.0918	"above"	0.1743

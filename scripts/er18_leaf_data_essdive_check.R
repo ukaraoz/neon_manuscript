@@ -9,10 +9,10 @@
 ###   1618130     Plot locations and species cover (doi:10.15485/1618130): fractional_cover.csv, used to test whether
 ###               the repo's meadow LMA/LWC are cover-weighted means of the meadow species values
 ### Files downloaded from ESS-DIVE into data/ER18/raw/essdive/<package>/.
-### Output: results/plant_functional_groups/ml_classification/leaf_data_check/ (comparison tables)
+### Output: results/plant_grouping/ml_classification/leaf_data_check/ (comparison tables)
 suppressPackageStartupMessages(library(data.table))
 repo = "/Users/ukaraoz/Work/EastRiver/synthesis/scripts/neon_manuscript"; setwd(repo)
-E = "data/ER18/raw/essdive"; out = "results/plant_functional_groups/ml_classification/leaf_data_check"; dir.create(out, recursive = TRUE, showWarnings = FALSE)
+E = "data/ER18/raw/essdive"; out = "results/plant_grouping/ml_classification/leaf_data_check"; dir.create(out, recursive = TRUE, showWarnings = FALSE)
 wt = function(d, f) fwrite(d, file.path(out, f), sep = "\t", na = "NA")
 ours = fread("data/ER18/raw/NEON_LeafTraits_master_11.28.2023.csv")
 cn = fread(file.path(E, "1631278_foliar_cn/CN_Results_Foliar.csv"))

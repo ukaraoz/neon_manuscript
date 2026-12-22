@@ -3,7 +3,9 @@
 ###         data/ER18/ER_2018_NEON_plant-traits.tsv (make_er18_plant_traits.R: leaf habit, mycorrhizal type, N fixation
 ###           from FungalRoot and USDA PLANTS)
 ###         data/ER18/ER_2018_NEON_leaf-traits.csv (leaf properties measured on the sampled plant)
-### Output: results/plant_functional_groups/ (tables .tsv, figures .pdf and .png, run.source.json)
+### Output: results/plant_grouping/ (the groups: pft_rules.tsv, pft_taxa.tsv, plant_functional_groups.tsv;
+###         run.source.json) and results/plant_grouping/leaf_traits/ (part 2: variance_explained_by_resolution.tsv,
+###         figures 01-03 .pdf and .png)
 ###
 ### 1. Groups, built only from the documented traits by a fixed rule (pft_rules.tsv):
 ###    level 1  growth form: tree, shrub (subshrubs included), forb, graminoid
@@ -28,21 +30,26 @@
 ### All resolutions are compared on the same sites (all plant information present). Soil and microbial variables are
 ###   deliberately not used here: the groups are defined and checked on plant information only.
 ### Figures: 01 leaf traits by resolution (heatmap), 02 leaf-trait PCA by PFT, 03 cross-validated R2 by resolution.
+### Also tested (part 2, first column of figure 01): "ML class", the class of the machine-learning vegetation map
+###   (Falco et al., doi:10.15485/1602034) at the pixel under each site (results/plant_grouping/ml_classification/
+###   site_ml_classes.tsv, from scripts/er18_ml_classification_sites.R), on the compared sites that have one.
 
 suppressPackageStartupMessages({ library(data.table); library(ggplot2); library(jsonlite) })
 args = commandArgs(trailingOnly = FALSE); script = sub("^--file=", "", grep("^--file=", args, value = TRUE))
 repo = if (length(script)) dirname(dirname(normalizePath(script))) else "/Users/ukaraoz/Work/EastRiver/synthesis/scripts/neon_manuscript"
 inputs = c(vegetation = "data/ER18/ER_2018_NEON_vegetation.csv", plant_traits = "data/ER18/ER_2018_NEON_plant-traits.tsv",
-           leaf = "data/ER18/ER_2018_NEON_leaf-traits.csv")
-out_dir = file.path(repo, "results/plant_functional_groups"); dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+           leaf = "data/ER18/ER_2018_NEON_leaf-traits.csv",
+           ml_class = "results/plant_grouping/ml_classification/site_ml_classes.tsv")
+out_dir = file.path(repo, "results/plant_grouping"); dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+leaf_dir = file.path(out_dir, "leaf_traits"); dir.create(leaf_dir, showWarnings = FALSE)   # part 2 (leaf traits by resolution)
 min_sites = 15
 set.seed(1)
-wt = function(d, f) fwrite(d, file.path(out_dir, f), sep = "\t", na = "NA")
+wt = function(d, f, dir = out_dir) fwrite(d, file.path(dir, f), sep = "\t", na = "NA")
 ink = "#191919"; ink2 = "#666666"
 theme_set(theme_minimal(base_size = 11) + theme(text = element_text(colour = ink), axis.text = element_text(colour = ink2),
           plot.title = element_text(face = "bold", size = 13), plot.title.position = "plot", legend.position = "top"))
-save_fig = function(p, name, w, h) { ggsave(file.path(out_dir, paste0(name, ".pdf")), p, width = w, height = h)
-  ggsave(file.path(out_dir, paste0(name, ".png")), p, width = w, height = h, dpi = 200, bg = "white") }
+save_fig = function(p, name, w, h) { ggsave(file.path(leaf_dir, paste0(name, ".pdf")), p, width = w, height = h)   # all figures are part 2
+  ggsave(file.path(leaf_dir, paste0(name, ".png")), p, width = w, height = h, dpi = 200, bg = "white") }
 
 # ---- data -----------------------------------------------------------------------------------------------------
 veg = fread(file.path(repo, inputs["vegetation"]), data.table = FALSE)
@@ -116,6 +123,13 @@ pl$d15N = as.numeric(leaf$d15N[match(pl$SampleSiteCode, leaf$SampleSiteCode)])
 extra_lab = c(d15N = "Leaf d15N")
 d = pl[complete.cases(pl[, res_terms]), ]
 for (k in res_terms) d[[k]] = factor(d[[k]])
+# ML class: class of the machine-learning vegetation map (Falco et al., doi:10.15485/1602034) at the pixel under the site
+# (scripts/er18_ml_classification_sites.R). Not part of the site filter above: sites without coordinates or on an
+# unclassified pixel have no ML class and are left out of that resolution only, so the other resolutions keep their sites.
+mlc = fread(file.path(repo, inputs["ml_class"]), data.table = FALSE)
+d$ml_class = factor(mlc$ml_class[match(d$SampleSiteCode, mlc$SampleSiteCode)])
+d$ml_class[d$ml_class %in% "Unclassified"] = NA; d$ml_class = droplevels(d$ml_class)
+ml_terms = c("ML class" = "ml_class")
 d$pft = factor(d$pft, pft_levels)
 cat(sprintf("sites with every resolution: %d\n", nrow(d)))
 
@@ -125,13 +139,14 @@ cv_r2 = function(y, f, k = 10, reps = 20) {
                      p[is.na(p)] = mean(y[tr]); pred[!tr] = p }
     1 - sum((y - pred)^2) / sum((y - mean(y))^2) }))
 }
-explain = function(vars, labs, what) do.call(rbind, lapply(names(vars), function(v) do.call(rbind, lapply(names(res_terms), function(r) {
-  ok = !is.na(d[[v]]); y = d[[v]][ok]; f = droplevels(d[[res_terms[[r]]]][ok]); sm = summary(lm(y ~ f)); fs = sm$fstatistic
+explain = function(vars, labs, what, terms = res_terms) do.call(rbind, lapply(names(vars), function(v) do.call(rbind, lapply(names(terms), function(r) {
+  ok = !is.na(d[[v]]) & !is.na(d[[terms[[r]]]]); y = d[[v]][ok]; f = droplevels(d[[terms[[r]]]][ok]); sm = summary(lm(y ~ f)); fs = sm$fstatistic
   data.frame(set = what, variable = v, label = labs[[v]], resolution = r, groups = nlevels(f), n = length(y),
              adj_r2 = sm$adj.r.squared, p = unname(pf(fs[1], fs[2], fs[3], lower.tail = FALSE)), cv_r2 = cv_r2(y, f))
 }))))
-multi = function(cols, label, what) { dm = d[complete.cases(d[, cols]), ]; Y = scale(dm[, cols])
-  do.call(rbind, lapply(names(res_terms), function(r) { f = droplevels(dm[[res_terms[[r]]]]); rr = vegan::rda(Y ~ f)
+multi = function(cols, label, what, terms = res_terms) { dm0 = d[complete.cases(d[, cols]), ]
+  do.call(rbind, lapply(names(terms), function(r) { dm = dm0[!is.na(dm0[[terms[[r]]]]), ]; Y = scale(dm[, cols])
+    f = droplevels(dm[[terms[[r]]]]); rr = vegan::rda(Y ~ f)
     a = vegan::anova.cca(rr, permutations = 999)
     data.frame(set = what, variable = "all", label = label, resolution = r, groups = nlevels(f), n = nrow(dm),
                adj_r2 = vegan::RsquareAdj(rr)$adj.r.squared, p = a$`Pr(>F)`[1], cv_r2 = NA) })) }
@@ -139,18 +154,22 @@ multi = function(cols, label, what) { dm = d[complete.cases(d[, cols]), ]; Y = s
 # ---- 2. leaf traits ----------------------------------------------------------------------------------------------
 lt = rbind(multi(names(lf), "6 leaf traits (w/o d15N)", "leaf"),
            multi(setdiff(names(lf), "d13C"), "5 leaf traits (w/o d15N, d13C)", "leaf"), explain(lf_lab, lf_lab, "leaf"), explain(extra_lab, extra_lab, "leaf_extra"))
+# ML class computed after the rest, so the random folds and permutations of the other resolutions stay as before
+lt = rbind(lt, multi(names(lf), "6 leaf traits (w/o d15N)", "leaf", ml_terms),
+           multi(setdiff(names(lf), "d13C"), "5 leaf traits (w/o d15N, d13C)", "leaf", ml_terms),
+           explain(lf_lab, lf_lab, "leaf", ml_terms), explain(extra_lab, extra_lab, "leaf_extra", ml_terms))
 res = lt; res$q = p.adjust(res$p, "BH")
 wt(cbind(res[, 1:6], adj_r2 = round(res$adj_r2, 4), p = signif(res$p, 3), q = signif(res$q, 3), cv_r2 = round(res$cv_r2, 4)),
-   "variance_explained_by_resolution.tsv")
+   "variance_explained_by_resolution.tsv", dir = leaf_dir)
 
 # ---- figures -------------------------------------------------------------------------------------------------
 # figure 01 (left): adjusted R2 per leaf trait and resolution (numbers in %). Top rows: the 6 leaf traits together, and the 5
 # without d13C (redundancy analysis); bottom row, below the dashed line: leaf d15N, tested alone and not part of the 6. One text colour; the
 # fill scale is kept light enough for it. Significance (q) is in the table. Growth form is left out of
-# the figure (kept in the table and figure 03). Dotted vertical lines bracket the PFTs. Cross-validated values are in
+# the figure (kept in the table and figure 03). A dotted vertical line follows the PFT columns. Cross-validated values are in
 # variance_explained_by_resolution.tsv and figure 03.
-heat = function(x, drop = "Growth form") {
-  x = x[!x$resolution %in% drop, ]; keep = setdiff(names(res_terms), drop)
+heat = function(x, drop = "Growth form", lab_w = 4.0) {        # lab_w: width of the row labels, in tile columns
+  x = x[!x$resolution %in% drop, ]; keep = c(names(ml_terms), setdiff(names(res_terms), drop))   # ML class: first column
   first = unique(x$label[x$variable == "all"])
   core = x$variable != "all" & x$set != "leaf_extra"; sp = x[x$resolution == "Species" & core, ]
   extra = unique(x$label[x$set == "leaf_extra"])
@@ -161,75 +180,44 @@ heat = function(x, drop = "Growth form") {
   x$txt = ifelse(x$adj_r2 < 0.005, "0", sprintf("%.0f", 100 * x$adj_r2))
   ggplot(x, aes(col, label)) + geom_tile(aes(fill = pmax(adj_r2, 0)), colour = "white", linewidth = 0.6) +
     geom_text(aes(label = txt), colour = ink, size = 2.9) +
-    scale_fill_gradient(low = "#f4f7fb", high = "#6b9ee3", labels = scales::percent, name = "Adjusted R2",
+    scale_fill_gradient(low = "#f5f5f5", high = "#8a8a8a", labels = scales::percent, name = "Adjusted R2",
                         limits = c(0, max(x$adj_r2)), guide = guide_colourbar(barwidth = unit(0.7, "lines"), barheight = unit(6, "lines"))) +
-    geom_hline(yintercept = length(rows) - length(first) + 0.5, colour = ink, linewidth = 0.4) +
+    annotate("segment", x = 0.5 - lab_w, xend = length(keep) + 0.5, y = length(rows) - length(first) + 0.5,   # under the 2 multi-trait rows,
+             yend = length(rows) - length(first) + 0.5, colour = ink, linewidth = 0.9) +                        # extended under their labels
     geom_hline(yintercept = length(extra) + 0.5, colour = ink, linewidth = 0.4, linetype = "22") +
-    geom_vline(xintercept = match("PFT", keep) + c(-0.5, 2.5), colour = ink, linewidth = 0.3, linetype = "22") +
+    geom_vline(xintercept = match("PFT", keep) + 2.5, colour = ink, linewidth = 0.3, linetype = "22") +
+    coord_cartesian(xlim = c(0.4, length(keep) + 0.6), ylim = c(0.4, length(rows) + 0.6), expand = FALSE, clip = "off") +
     labs(x = NULL, y = NULL) +
     theme(axis.text.x = element_text(colour = ink, size = 9, face = "bold", angle = 45, hjust = 1, vjust = 1),
           axis.text.y = element_text(colour = ink, size = 9, face = "bold"),
           panel.grid = element_blank(), legend.position = "right", legend.box.spacing = unit(4, "pt"), legend.justification = "center", legend.title = element_text(size = 9, face = "bold"), legend.text = element_text(size = 8),
           aspect.ratio = length(rows) * 0.19 / (length(keep) * 0.36), plot.margin = margin(2, 2, 2, 2))
 }
-# right panel of figure 01: number of sites in each PFT and fine PFT group, as stacked bars. Every group is labelled:
-# inside its segment when it has >= lab_min sites, otherwise outside with a leader line (PFT to the left, fine PFT to
-# the right), outside labels spaced at least `gap` sites apart.
-dist = do.call(rbind, lapply(c("PFT", "Fine PFT"), function(r) { v = res_terms[[r]]
-  if (r == "Fine PFT") { t = table(paste(d$pft_fine, ifelse(d$level1 == "Tree", as.character(d$species), ""), sep = "|"))
-    k = do.call(rbind, strsplit(paste0(names(t), " "), "|", fixed = TRUE)); parent = k[, 1]; sp = trimws(k[, 2])
-  } else { t = table(droplevels(d[[v]])); parent = names(t); sp = rep("", length(t)) }
-  z = data.frame(resolution = sprintf("%s (%d groups)", r, nlevels(droplevels(d[[v]]))), parent = parent, species = sp, sites = as.integer(t))
-  z$parent_sites = ave(z$sites, z$parent, FUN = sum); z[order(-z$parent_sites, z$parent, -z$sites), ] }))
-dist$n_sp = ave(dist$species != "", dist$resolution, dist$parent, FUN = sum)
-dist$species[dist$n_sp < 2] = ""; dist = dist[!duplicated(paste(dist$resolution, dist$parent, dist$species)) | dist$species != "", ]
-dist$sites = ifelse(dist$species == "" & dist$n_sp == 1, dist$parent_sites, dist$sites)   # a one-species tree group stays whole
-dist$common = unname(tree_short[dist$species])
-dist$group = ifelse(dist$species == "", dist$parent, dist$common)
-dist$resolution = factor(dist$resolution, unique(dist$resolution))
-dist$top = ave(dist$sites, dist$resolution, FUN = cumsum); dist$bottom = dist$top - dist$sites; dist$mid = (dist$top + dist$bottom) / 2
-dist$shade = factor(ave(as.integer(factor(paste(dist$resolution, dist$parent), unique(paste(dist$resolution, dist$parent)))),
-                        dist$resolution, FUN = function(i) (i - min(i) + 1) %% 2))
-dist$x = as.integer(dist$resolution)
-# tree groups of fine PFT with more than one species: an outline around the group, its species stacked inside, and a
-# bracket on the right naming the group and its species
-tree_box = do.call(rbind, lapply(split(dist[dist$species != "", ], dist$parent[dist$species != ""]), function(z)
-  data.frame(x = z$x[1], n = sum(z$sites), bottom = min(z$bottom), top = max(z$top),
-             lab = sprintf("%s (%d):\n%s", z$parent[1], sum(z$sites), paste(sprintf("%s %d", z$common, z$sites), collapse = "\n")))))
-lab_min = 45                                               # segments of at least this many sites hold their label
-dist$lab = sprintf("%s (%d)", dist$group, dist$sites)
-inside = dist[dist$sites >= lab_min & dist$species == "", ]; inside$lab = sapply(seq_len(nrow(inside)), function(i)
-  paste(strwrap(inside$lab[i], 13), collapse = "\n"))
-outside = dist[dist$sites < lab_min & dist$species == "", ]; outside$lab = sub("Non-/facultatively mycorrhizal", "Non-/fac. mycorrhizal", outside$lab)
-bw = 0.4; gap = 22   # gap: vertical spacing of outside labels, in sites
-outside = do.call(rbind, lapply(split(outside, outside$x), function(o) { o = o[order(-o$mid), ]; o$ly = o$mid
-  for (i in seq_len(nrow(o))[-1]) o$ly[i] = min(o$ly[i], o$ly[i - 1] - gap); o }))
-outside$side = ifelse(outside$x == 1, -1, 1)                   # PFT labels to the left, fine PFT labels to the right
-outside$x0 = outside$x + outside$side * bw; outside$x1 = outside$x + outside$side * (bw + 0.12); outside$x2 = outside$x + outside$side * (bw + 0.2)
-p_dist = ggplot(dist) +
-  geom_rect(aes(xmin = x - bw, xmax = x + bw, ymin = bottom, ymax = top, fill = shade), colour = "white", linewidth = 0.5) +
-  geom_rect(data = tree_box, aes(xmin = x - bw, xmax = x + bw, ymin = bottom, ymax = top), fill = NA, colour = ink, linewidth = 0.6) +
-  geom_segment(data = tree_box, aes(x = x + bw + 0.06, xend = x + bw + 0.06, y = bottom + 1, yend = top - 1), colour = ink, linewidth = 0.5) +
-  geom_segment(data = tree_box, aes(x = x + bw + 0.02, xend = x + bw + 0.06, y = bottom + 1, yend = bottom + 1), colour = ink, linewidth = 0.5) +
-  geom_segment(data = tree_box, aes(x = x + bw + 0.02, xend = x + bw + 0.06, y = top - 1, yend = top - 1), colour = ink, linewidth = 0.5) +
-  geom_text(data = tree_box, aes(x = x + bw + 0.1, y = (bottom + top) / 2, label = lab), hjust = 0, size = 10 / .pt, fontface = "bold",
-            colour = ink, lineheight = 0.9) +
-  geom_text(data = inside, aes(x = x, y = mid, label = lab), size = 10 / .pt, fontface = "bold", colour = ink, lineheight = 0.85) +
-  geom_segment(data = outside, aes(x = x0, xend = x1, y = mid, yend = ly), colour = ink2, linewidth = 0.3) +
-  geom_segment(data = outside, aes(x = x1, xend = x2, y = ly, yend = ly), colour = ink2, linewidth = 0.3) +
-  geom_text(data = outside, aes(x = x2 + side * 0.03, y = ly, label = lab, hjust = ifelse(side < 0, 1, 0)), size = 10 / .pt, fontface = "bold", colour = ink) +
-  scale_fill_manual(values = c(`1` = "#b4b4b4", `0` = "#dcdcdc"), guide = "none") +
-  scale_x_continuous(breaks = 1:2, labels = sub(" \\((\\d+) groups\\)", "\n(\\1)", levels(dist$resolution))) +
-  scale_y_continuous(labels = function(b) paste0(round(100 * b / max(dist$top)), "%"), breaks = max(dist$top) * seq(0, 1, 0.25),
-                     expand = expansion(mult = c(0, 0.02))) +
-  coord_cartesian(xlim = c(-0.9, 2.45), clip = "off") +
-  labs(x = NULL, y = sprintf("Sites (%% of %d)", max(dist$top))) +
-  theme(panel.grid.major.x = element_blank(), panel.grid.minor = element_blank(),
-        axis.text.x = element_text(colour = ink, size = 12, face = "bold", lineheight = 0.85),
-        axis.text.y = element_text(colour = ink, size = 11, face = "bold"), axis.title.y = element_text(colour = ink, size = 12, face = "bold"),
-        plot.margin = margin(2, 150, 2, 2))
-p01 = patchwork::wrap_plots(heat(res), patchwork::plot_spacer(), p_dist, widths = c(1.2, 0.06, 1.35))
-save_fig(p01, "01_leaf_traits_by_resolution", 12, 5)
+# right panel of figure 01: share of the compared sites in each fine PFT + tree species group (13 groups), as vertical
+# bars in decreasing order, stacked and coloured by the field vegetation type of the sites (trees at the bottom); number of
+# sites on top. The split is also written to fine_pft_tree_by_vegetation.tsv.
+nm = function(g) sub("Non-/facultatively mycorrhizal", "Non-/fac. mycorrhizal", ifelse(g %in% names(tree_short), unname(tree_short[g]), g))
+fpt = as.data.frame(table(group = d$pft_fine_tree, vegetation = d$vegetation), responseName = "sites", stringsAsFactors = FALSE)
+fpt = fpt[fpt$sites > 0, ]; fpt$name = nm(fpt$group); fpt$pct = fpt$sites / nrow(d)
+wt(fpt[order(fpt$group, fpt$vegetation), c("name", "vegetation", "sites")], "fine_pft_tree_by_vegetation.tsv", dir = leaf_dir)
+tot_g = tapply(fpt$sites, fpt$name, sum); fpt$name = factor(fpt$name, names(sort(tot_g, decreasing = TRUE)))
+fpt$vegetation = factor(fpt$vegetation, c("Trees", "Shrubs", "Meadow"))
+top_g = data.frame(name = factor(names(tot_g), levels(fpt$name)), sites = as.integer(tot_g), pct = as.numeric(tot_g) / nrow(d))
+p_dist = ggplot(fpt, aes(name, pct)) + geom_col(aes(fill = vegetation), width = 0.72, position = position_stack(reverse = TRUE)) +   # trees at the bottom
+  geom_text(data = top_g, aes(label = sites), vjust = -0.4, size = 8.5 / .pt, fontface = "bold", colour = ink) +
+  scale_fill_manual(values = c(Trees = "#2CA02C", Shrubs = "#D62728", Meadow = "#1F77B4"), name = "Vegetation type") +
+  scale_y_continuous(labels = scales::percent, breaks = seq(0, 0.35, 0.05), expand = expansion(mult = c(0, 0.08))) +
+  labs(x = sprintf("Fine PFT + tree sp. (%d groups)", nlevels(fpt$name)), y = sprintf("Sites (%% of %d)", nrow(d))) +
+  theme(panel.grid = element_blank(), legend.position = c(0.72, 0.75), legend.title = element_text(size = 9, face = "bold"),
+        legend.text = element_text(size = 9, face = "bold"), legend.key.size = unit(0.8, "lines"),
+        axis.line.y = element_line(colour = ink, linewidth = 0.4), axis.ticks.y = element_line(colour = ink, linewidth = 0.4),
+        axis.line.x = element_line(colour = ink, linewidth = 0.4),
+        axis.text.x = element_text(colour = ink, size = 9, face = "bold", angle = 45, hjust = 1, vjust = 1),
+        axis.text.y = element_text(colour = ink, size = 9, face = "bold"), axis.title.y = element_text(colour = ink, size = 12, face = "bold"),
+        axis.title.x = element_text(colour = ink, size = 11, face = "bold", hjust = 0.5, margin = margin(6, 0, 0, 0)),
+        plot.margin = margin(2, 2, 2, 2))
+p01 = patchwork::wrap_plots(heat(res), patchwork::plot_spacer(), p_dist, widths = c(1.2, 0.12, 1.05))
+save_fig(p01, "01_leaf_traits_by_resolution", 12.5, 4)
 
 # figure 02: PCA of the 6 leaf traits, sites coloured by PFT with the trees split into their 4 species (9 groups).
 # Nine colours cannot all stay apart under colour blindness, so groups are also labelled directly and the marker shape

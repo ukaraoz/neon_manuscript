@@ -1,0 +1,13 @@
+variable	label	leaf_set	n	groups_only	leaf_only	shared	total
+"bd"	"Bulk density"	"Leaf traits (6)"	413	0.1276	-3e-04	0.1036	0.2309
+"bd"	"Bulk density"	"Leaf traits (7)"	324	0.1851	-0.0024	0.0411	0.2237
+"vwc"	"Water content"	"Leaf traits (6)"	410	0.2159	0.0109	0.0068	0.2337
+"vwc"	"Water content"	"Leaf traits (7)"	320	0.2406	0.0308	-0.0235	0.2479
+"doc"	"Extractable org. C"	"Leaf traits (6)"	418	0.0025	0.0033	0.1193	0.125
+"doc"	"Extractable org. C"	"Leaf traits (7)"	327	0.001	0.0038	0.0078	0.0125
+"no3"	"Nitrate"	"Leaf traits (6)"	418	0.1018	0.0945	0.1238	0.3201
+"no3"	"Nitrate"	"Leaf traits (7)"	327	0.1296	0.2727	0.0731	0.4754
+"ph"	"pH"	"Leaf traits (6)"	407	0.0554	0.0347	0.0029	0.0929
+"ph"	"pH"	"Leaf traits (7)"	316	0.0527	0.1172	0.0193	0.1892
+"toc"	"TOC"	"Leaf traits (6)"	417	0.037	0.0089	0.1128	0.1587
+"toc"	"TOC"	"Leaf traits (7)"	323	0.043	0.0016	0.02	0.0646
